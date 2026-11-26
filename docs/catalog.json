@@ -9431,12 +9431,12 @@
     {
      "n": "C1",
      "title": "Birthday",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Yer Blues",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
