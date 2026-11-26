@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-10-31",
+ "generated": "2026-11-26",
  "count": 166,
  "albums": [
   {
@@ -9366,7 +9366,7 @@
     {
      "n": "A5",
      "title": "Wild Honey Pie",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A6",
@@ -9466,12 +9466,12 @@
     {
      "n": "D1",
      "title": "Revolution 1",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "Honey Pie",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
@@ -9494,7 +9494,7 @@
      "heard": false
     }
    ],
-   "last_played": null,
+   "last_played": "2026-11-26",
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3"
