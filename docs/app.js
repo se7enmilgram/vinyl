@@ -86,29 +86,46 @@ fetch("catalog.json", { cache: "no-cache" })
   })
   .catch(() => { $("#count").textContent = "Couldn't load the catalog."; });
 
-// Now playing: the turntable's stream title, read from the public Livesets (Icecast) status. Hidden when not live.
-const STATUS = "https://djuplink.com/status-json.xsl";
-const MOUNT = "/7mg1.ogg";
-async function nowPlaying() {
-  const box = $("#now");
-  try {
-    const st = (await (await fetch(STATUS, { cache: "no-store" })).json()).icestats;
-    const src = [].concat(st.source || []).find((x) => (x.listenurl || "").endsWith(MOUNT));
-    if (!src) { box.hidden = true; return; }
-    const title = (src.title || "").trim();
-    let line = title ? "Between records" : "Live from the turntable", from = "", cover = "";
-    if (title && !/^(between records|unknown track)$/i.test(title)) {
-      line = title;
-      const [artist, song] = title.split(" - ");
-      const a = song && state.albums.find((x) => norm(x.artist).includes(norm(artist).split(" ")[0]) &&
-        x.tracks.some((t) => norm(t.title) === norm(song)));
-      if (a) { from = `from <i>${esc(a.title)}</i>`; cover = a.cover || ""; }
-    }
-    box.innerHTML = `${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
-      <div><div class="live">🔴 ON THE TURNTABLE NOW</div><div class="np">${esc(line)}</div>
-      <div class="from">${from ? from + " · " : ""}listen live →</div></div>`;
-    box.hidden = false;
-  } catch { box.hidden = true; }
+// Now playing + player: the turntable's own stream, exposed with a tiny now.json beside it.
+// Card shows only while a record is on; ▶ plays the live MP3 in the page (no library).
+const BASE = "https://chombo.tail051b6f.ts.net";
+const STREAM = BASE + "/live.mp3", NOW = BASE + "/now.json";
+const audio = new Audio();
+audio.preload = "none";
+let playing = false, lastNow = null;
+
+function setPlaying(on) {
+  playing = on;
+  if (on) { audio.src = STREAM + "?t=" + Date.now(); audio.play().catch(() => setPlaying(false)); }  // fresh = live, not stale buffer
+  else { audio.pause(); audio.removeAttribute("src"); audio.load(); }                          // stop downloading
+  drawNow();
 }
-setTimeout(nowPlaying, 500);
-setInterval(nowPlaying, 30000);
+audio.addEventListener("error", () => { if (playing) setPlaying(false); });
+
+function drawNow() {
+  const box = $("#now"), n = lastNow;
+  if (!playing && !(n && n.live)) { box.hidden = true; return; }
+  const p = n && n.playing && !/^unknown/i.test(p_title(n.playing)) ? n.playing : null;
+  let line = "Live from the turntable", from = "", cover = "";
+  if (p) {
+    line = `${p.artist} – ${p.title}`;
+    const a = state.albums.find((x) => norm(x.title) === norm(p.album) && norm(x.artist).includes(norm(p.artist).split(" ")[0]));
+    if (p.album) from = `from <i>${esc(p.album)}</i>`;
+    cover = (a && a.cover) || p.image || "";
+  }
+  box.innerHTML = `<button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
+    ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
+    <div><div class="live">🔴 ON THE TURNTABLE NOW</div><div class="np">${esc(line)}</div>
+    <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div>`;
+  box.querySelector(".play").onclick = () => setPlaying(!playing);
+  box.hidden = false;
+}
+function p_title(p) { return (p && p.title) || ""; }
+
+async function nowPlaying() {
+  try { lastNow = await (await fetch(NOW, { cache: "no-store" })).json(); }
+  catch { lastNow = null; }
+  drawNow();
+}
+setTimeout(nowPlaying, 300);
+setInterval(nowPlaying, 15000);
