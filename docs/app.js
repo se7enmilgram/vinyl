@@ -58,9 +58,10 @@ function open(id) {
       <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${a.kind === '7"' ? "45" : "LP"}</div>
       <div class="y">📍 ${where(a)}</div>
       ${a.last_played ? `<div class="y">Last played ${esc(a.last_played)}</div>` : ""}
-      ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}</div></div>
+      ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
     <ol>${tracks}</ol>`;
   $("#dlg").showModal();
+  if (typeof drawDialogButton === "function") drawDialogButton();
 }
 
 document.addEventListener("click", (e) => {
@@ -86,13 +87,27 @@ fetch("catalog.json", { cache: "no-cache" })
   })
   .catch(() => { $("#count").textContent = "Couldn't load the catalog."; });
 
-// Now playing + player: the turntable's own stream, exposed with a tiny now.json beside it.
-// Card shows only while a record is on; ▶ plays the live MP3 in the page (no library).
+// ---------- Live: now playing, player, listening-party requests ----------
+// State comes from the turntable over SSE: a full "state" event on every connection, then "delta"s.
+// The server completes each response after ~60 s; the browser reconnects and gets a fresh full state.
 const BASE = "https://chombo.tail051b6f.ts.net";
-const STREAM = BASE + "/live.mp3", NOW = BASE + "/now.json";
+const STREAM = BASE + "/live.mp3", API = BASE + "/api";
 const audio = new Audio();
 audio.preload = "none";
-let playing = false, lastNow = null;
+let playing = false;
+let live = null;                       // current server state; null = unknown / unreachable
+
+const voter = localStorage.vinylVoter ||
+  (localStorage.vinylVoter = crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36));
+function votedSet() {
+  try { const v = JSON.parse(localStorage.vinylVoted || "{}"); return v.p === live?.party_id ? v.ids : []; } catch { return []; }
+}
+const hasVoted = (id) => votedSet().includes(id);
+function markVoted(id) {
+  const ids = votedSet();
+  if (!ids.includes(id)) ids.push(id);
+  localStorage.vinylVoted = JSON.stringify({ p: live?.party_id, ids });
+}
 
 function setPlaying(on) {
   playing = on;
@@ -102,30 +117,105 @@ function setPlaying(on) {
 }
 audio.addEventListener("error", () => { if (playing) setPlaying(false); });
 
+function toast(msg) {
+  const t = $("#toast");
+  t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => (t.hidden = true), 3000);
+}
+
+async function send(path, id) {
+  try {
+    const r = await fetch(API + path, { method: "POST", headers: { "Content-Type": "application/json" },
+                                        body: JSON.stringify({ album: id, voter }) });
+    const j = await r.json();
+    if (j.ok) markVoted(id);
+    toast(j.message);
+    drawNow(); drawDialogButton();
+  } catch { toast("Couldn't reach the turntable."); }
+}
+
 function drawNow() {
-  const box = $("#now"), n = lastNow;
-  if (!playing && !(n && n.live)) { box.hidden = true; return; }
-  const p = n && n.playing && !/^unknown/i.test(p_title(n.playing)) ? n.playing : null;
-  let line = "Live from the turntable", from = "", cover = "";
+  const box = $("#now"), n = live;
+  const party = !!(n && n.party), on = !!(n && n.live);
+  if (!playing && !on && !party) { box.hidden = true; return; }
+  const p = on && n.playing && !/^unknown/i.test(n.playing.title || "") ? n.playing : null;
+  let line = on ? "Live from the turntable" : "Between records", from = "", cover = "";
   if (p) {
     line = `${p.artist} – ${p.title}`;
     const a = state.albums.find((x) => norm(x.title) === norm(p.album) && norm(x.artist).includes(norm(p.artist).split(" ")[0]));
     if (p.album) from = `from <i>${esc(p.album)}</i>`;
     cover = (a && a.cover) || p.image || "";
   }
-  box.innerHTML = `<button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
-    ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
-    <div><div class="live">🔴 ON THE TURNTABLE NOW</div><div class="np">${esc(line)}</div>
-    <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div>`;
+  const reqs = party ? n.requests.map((r) => {
+    const a = state.albums.find((x) => x.id === r.id), v = hasVoted(r.id);
+    return `<li><button class="rq" data-open="${esc(r.id)}">${a && a.cover ? `<img src="${esc(a.cover)}" alt="">` : "<span>💿</span>"}
+        <span><b>${esc(r.title)}</b><br><small>${esc(r.artist)}</small></span></button>
+      <button class="up" data-up="${esc(r.id)}" aria-pressed="${v}" ${v ? "disabled" : ""} aria-label="Upvote ${esc(r.title)}">▲ ${r.votes}</button></li>`;
+  }).join("") : "";
+  box.innerHTML = `<div class="nowtop">
+      <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
+      ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
+      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}</div><div class="np">${esc(line)}</div>
+      <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div></div>
+    ${party ? `<div class="reqs"><div class="rh">Requests</div>
+      ${reqs ? `<ol>${reqs}</ol>` : `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
   box.querySelector(".play").onclick = () => setPlaying(!playing);
   box.hidden = false;
 }
-function p_title(p) { return (p && p.title) || ""; }
 
-async function nowPlaying() {
-  try { lastNow = await (await fetch(NOW, { cache: "no-store" })).json(); }
-  catch { lastNow = null; }
-  drawNow();
+// The "Request" button inside an open record dialog follows live state too.
+function drawDialogButton() {
+  const slot = $("#dlg .reqslot");
+  if (!slot) return;
+  const id = slot.dataset.id;
+  if (!live || !live.party) { slot.innerHTML = ""; return; }
+  const r = live.requests.find((x) => x.id === id), v = hasVoted(id);
+  slot.innerHTML = `<button class="reqbtn" data-req="${esc(id)}" ${v ? "disabled" : ""}>${
+    v ? (r ? `✓ You're in (${r.votes} vote${r.votes === 1 ? "" : "s"})` : "✓ Requested") :
+    r ? `▲ Upvote this request (${r.votes})` : "🙋 Request this record"}</button>`;
 }
-setTimeout(nowPlaying, 300);
-setInterval(nowPlaying, 15000);
+
+function applyDelta(d) {
+  Object.assign(live, d.set || {});
+  if (d.requests) {
+    const m = new Map(live.requests.map((r) => [r.id, r]));
+    (d.requests.remove || []).forEach((id) => m.delete(id));
+    (d.requests.upsert || []).forEach((r) => m.set(r.id, r));
+    live.requests = [...m.values()].sort((a, b) => b.votes - a.votes || a.at - b.at);
+  }
+}
+
+let es = null, lastMsg = 0, backoff = 2000, retryTimer = null;
+function seen() { lastMsg = Date.now(); backoff = 2000; }
+function connect() {
+  clearTimeout(retryTimer);
+  if (es) es.close();
+  lastMsg = Date.now();                                   // give the new connection a full watchdog window
+  es = new EventSource(API + "/events");
+  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); });
+  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); drawNow(); drawDialogButton(); } seen(); });
+  es.addEventListener("ping", seen);
+  es.onerror = () => {
+    // CONNECTING = the planned ~60 s cycle or a blip: the browser retries by itself (server says retry: 2000).
+    // CLOSED = the browser gave up (HTTP error / bad response): retry ourselves with backoff.
+    if (es.readyState === EventSource.CLOSED) {
+      retryTimer = setTimeout(connect, backoff);
+      backoff = Math.min(backoff * 2, 60000);
+    }
+  };
+}
+// Watchdog: pings arrive every 15 s; 45 s of silence = dead connection (sleeping phone, dropped NAT).
+setInterval(() => {
+  if (Date.now() - lastMsg > 45000) { live = null; drawNow(); drawDialogButton(); connect(); }
+}, 10000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - lastMsg > 20000) connect(); });
+
+document.addEventListener("click", (e) => {
+  const up = e.target.closest("[data-up]");
+  if (up) return send("/vote", up.dataset.up);
+  const req = e.target.closest("[data-req]");
+  if (req) return send("/request", req.dataset.req);
+  const o = e.target.closest("[data-open]");
+  if (o) return open(o.dataset.open);
+});
+connect();
