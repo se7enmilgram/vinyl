@@ -477,6 +477,11 @@ def publish(c, dry=False):
         return False
     git("commit", "-q", "-m", f"Catalog: {cat['count']} records")
     git("push", "-q", "origin", "main")
+    try:                                    # private Forgejo mirror (chombo); never blocks publishing
+        subprocess.run(["git", "-C", str(REPO), "push", "-q", "forgejo", "main"], check=True,
+                       capture_output=True, text=True, timeout=60)
+    except Exception as e:
+        print(f"forgejo mirror push failed: {e}", file=sys.stderr)
     print(f"published {cat['count']} records")
     return True
 
