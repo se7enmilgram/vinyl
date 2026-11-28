@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-26",
+ "generated": "2026-11-27",
  "count": 166,
  "albums": [
   {
@@ -4623,7 +4623,7 @@
      "heard": true
     }
    ],
-   "last_played": "2026-11-26",
+   "last_played": "2026-11-27",
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 15.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cddab6fa-4c6a-404e-a78f-2e996fe53d40"
