@@ -155,7 +155,8 @@ function drawNow() {
   box.innerHTML = `<div class="nowtop">
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
-      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}</div><div class="np">${esc(line)}</div>
+      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}${
+        n && n.listeners ? ` <span class="ln">· 🎧 ${n.listeners} listening</span>` : ""}</div><div class="np">${esc(line)}</div>
       <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div></div>
     ${party ? `<div class="reqs"><div class="rh">Requests</div>
       ${reqs ? `<ol>${reqs}</ol>` : `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
