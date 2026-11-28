@@ -1938,17 +1938,17 @@
     {
      "n": "1",
      "title": "GOD TiNNiTUS",
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "HUNTR SHAFR",
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "GOD iMAG3",
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
@@ -1986,7 +1986,7 @@
      "heard": false
     }
    ],
-   "last_played": null,
+   "last_played": "2026-11-27",
    "shelf": "Metal rack — newer records",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3983e82c-8989-4aea-bf24-800db810d663"
