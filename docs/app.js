@@ -82,7 +82,7 @@ fetch("catalog.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((cat) => {
     state.albums = cat.albums;
-    $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a>`;
+    $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a> · <a href="https://db-ip.com" style="color:inherit">IP Geolocation by DB-IP</a>`;
     render();
   })
   .catch(() => { $("#count").textContent = "Couldn't load the catalog."; });
@@ -134,6 +134,14 @@ async function send(path, id) {
   } catch { toast("Couldn't reach the turntable."); }
 }
 
+// "🎧 3 listening — New Mexico ×2, Hesse, DE" (coarse GeoIP from the turntable; never IPs)
+function listenersText(n) {
+  if (!n || !n.listeners) return "";
+  const w = (n.where || []).map((x) => (x.n > 1 ? `${x.place} ×${x.n}` : x.place));
+  const shown = w.slice(0, 4).join(", ") + (w.length > 4 ? ` +${w.length - 4} more` : "");
+  return ` <span class="ln">· 🎧 ${n.listeners} listening${shown ? " — " + esc(shown) : ""}</span>`;
+}
+
 function drawNow() {
   const box = $("#now"), n = live;
   const party = !!(n && n.party), on = !!(n && n.live);
@@ -155,8 +163,7 @@ function drawNow() {
   box.innerHTML = `<div class="nowtop">
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
-      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}${
-        n && n.listeners ? ` <span class="ln">· 🎧 ${n.listeners} listening</span>` : ""}</div><div class="np">${esc(line)}</div>
+      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
       <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div></div>
     ${party ? `<div class="reqs"><div class="rh">Requests</div>
       ${reqs ? `<ol>${reqs}</ol>` : `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
