@@ -134,12 +134,22 @@ async function send(path, id) {
   } catch { toast("Couldn't reach the turntable."); }
 }
 
-// "🎧 3 listening — New Mexico ×2, Hesse, DE" (coarse GeoIP from the turntable; never IPs)
+// "🎧 3 listening" opens a live-updating popup of coarse listener places (GeoIP on the turntable; never IPs).
 function listenersText(n) {
   if (!n || !n.listeners) return "";
-  const w = (n.where || []).map((x) => (x.n > 1 ? `${x.place} ×${x.n}` : x.place));
-  const shown = w.slice(0, 4).join(", ") + (w.length > 4 ? ` +${w.length - 4} more` : "");
-  return ` <span class="ln">· 🎧 ${n.listeners} listening${shown ? " — " + esc(shown) : ""}</span>`;
+  return ` <button class="ln" type="button" data-listeners>· 🎧 ${n.listeners} listening</button>`;
+}
+
+function drawListenersDialog(open = false) {
+  const dlg = $("#dlg");
+  if (!open && !(dlg.open && dlg.querySelector(".listeners"))) return;   // only refresh our own popup
+  const n = live, total = (n && n.listeners) || 0, where = (n && n.where) || [];
+  const rows = where.map((x) => `<li><span>${esc(x.place)}</span><b>${x.n}</b></li>`).join("");
+  dlg.innerHTML = `<button class="close" aria-label="Close">×</button>
+    <div class="listeners"><h2>🎧 ${total} listening now</h2>
+      ${rows ? `<ul class="places">${rows}</ul>` : `<p class="from">${total ? "Locations unavailable." : "Nobody is listening right now."}</p>`}
+      <p class="from">Approximate locations, based on IP address. Addresses are never shown.</p></div>`;
+  if (open && !dlg.open) dlg.showModal();
 }
 
 function drawNow() {
@@ -200,8 +210,8 @@ function connect() {
   if (es) es.close();
   lastMsg = Date.now();                                   // give the new connection a full watchdog window
   es = new EventSource(API + "/events");
-  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); });
-  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); drawNow(); drawDialogButton(); } seen(); });
+  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); drawListenersDialog(); });
+  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); drawNow(); drawDialogButton(); drawListenersDialog(); } seen(); });
   es.addEventListener("ping", seen);
   es.onerror = () => {
     // CONNECTING = the planned ~60 s cycle or a blip: the browser retries by itself (server says retry: 2000).
@@ -219,6 +229,7 @@ setInterval(() => {
 document.addEventListener("visibilitychange", () => { if (!document.hidden && Date.now() - lastMsg > 20000) connect(); });
 
 document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-listeners]")) return drawListenersDialog(true);
   const up = e.target.closest("[data-up]");
   if (up) return send("/vote", up.dataset.up);
   const req = e.target.closest("[data-req]");

@@ -65,7 +65,13 @@
   .now .play { flex:none; width:2.6rem; height:2.6rem; border-radius:50%; border:0; background:var(--accent); color:#fff;
                font-size:1rem; cursor:pointer; }
   .now .live { color:var(--accent); font-weight:700; font-size:.8rem; letter-spacing:.04em; }
-  .now .live .ln { color:var(--muted); font-weight:600; letter-spacing:0; }
+  .now .live .ln { color:var(--muted); font:inherit; font-weight:600; letter-spacing:0; background:none; border:0; padding:0;
+                   cursor:pointer; text-decoration:underline dotted; text-underline-offset:.2em; }
+  .listeners { padding:1rem 1.2rem 1.1rem; }
+  .listeners h2 { margin:0 0 .6rem; font-size:1.15rem; }
+  .places { list-style:none; margin:0 0 .8rem; padding:0; }
+  .places li { display:flex; justify-content:space-between; gap:1rem; padding:.4rem 0; border-bottom:1px solid var(--line); }
+  .places b { color:var(--accent); }
   .now .np { font-weight:600; }
   .now .from { color:var(--muted); font-size:.88rem; }
   footer { color:var(--muted); font-size:.82rem; text-align:center; padding:1rem; }
@@ -97,6 +103,6 @@
 <dialog id="dlg"></dialog>
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 <footer id="foot"></footer>
-<script src="app.js?v=aaea594e1a"></script>
+<script src="app.js?v=d1eebd208f"></script>
 </body>
 </html>
