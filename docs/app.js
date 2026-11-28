@@ -109,13 +109,73 @@ function markVoted(id) {
   localStorage.vinylVoted = JSON.stringify({ p: live?.party_id, ids });
 }
 
-function setPlaying(on) {
-  playing = on;
-  if (on) { audio.src = STREAM + "?t=" + Date.now(); audio.play().catch(() => setPlaying(false)); }  // fresh = live, not stale buffer
-  else { audio.pause(); audio.removeAttribute("src"); audio.load(); }                          // stop downloading
+// Player. `playing` = the listener wants audio. If the stream drops (error, server closed it, or silent stall),
+// reconnect with backoff (~1, 2, 4, 8, then 15 s, jittered) at the live point; give up after GIVE_UP_MS.
+const GIVE_UP_MS = 60000, STALL_MS = 8000;
+const rc = { timer: null, attempt: 0, since: 0 };       // reconnect state
+let reconnecting = false, lastTime = 0, lastAdvance = 0;
+let resumeUntil = 0;   // after giving up, live-feed (SSE) recovery may resume playback until this time
+const RESUME_WINDOW_MS = 5 * 60000;
+
+function startStream() {
+  audio.src = STREAM + "?t=" + Date.now();                // fresh URL = live point, not a stale buffer
+  lastTime = 0; lastAdvance = Date.now();
+  audio.play().catch((e) => {
+    if (e && e.name === "NotAllowedError") { stopStream(); toast("Tap ▶ to resume."); }   // needs a fresh gesture
+    else streamTrouble();
+  });
+}
+function stopStream() {
+  playing = reconnecting = false;
+  clearTimeout(rc.timer); rc.timer = null; rc.attempt = 0;
+  audio.pause(); audio.removeAttribute("src"); audio.load(); // stop downloading
   drawNow();
 }
-audio.addEventListener("error", () => { if (playing) setPlaying(false); });
+function setPlaying(on) {
+  resumeUntil = 0;                                        // an explicit ▶/■ overrides any pending auto-resume
+  if (!on) return stopStream();
+  playing = true; reconnecting = false; rc.attempt = 0;
+  startStream();
+  drawNow();
+}
+function streamTrouble() {
+  if (!playing || rc.timer) return;                       // not ours to fix / retry already scheduled
+  if (!reconnecting) { reconnecting = true; rc.since = Date.now(); drawNow(); }
+  if (Date.now() - rc.since > GIVE_UP_MS) {
+    stopStream();
+    resumeUntil = Date.now() + RESUME_WINDOW_MS;
+    toast("Lost the stream. It'll resume when the connection's back, or press ▶.");
+    return;
+  }
+  const delay = Math.min(1000 * 2 ** rc.attempt, 15000) * (0.8 + Math.random() * 0.4);
+  rc.attempt++;
+  audio.pause(); audio.removeAttribute("src"); audio.load();
+  rc.timer = setTimeout(() => { rc.timer = null; if (playing) startStream(); }, delay);
+}
+audio.addEventListener("error", streamTrouble);
+audio.addEventListener("ended", streamTrouble);            // a live stream only "ends" when the connection closed
+audio.addEventListener("playing", () => {
+  if (reconnecting) { reconnecting = false; rc.attempt = 0; drawNow(); }
+  lastAdvance = Date.now();
+});
+// The live feed (SSE) and the stream share one path (Funnel → turntable): when the feed comes back,
+// the stream very likely can too. Called on every SSE "state" (connect); a no-op unless we're in trouble.
+function sseRecovered() {
+  if (playing && reconnecting) {                          // retrying: try now instead of waiting out the backoff
+    clearTimeout(rc.timer); rc.timer = null; rc.attempt = 0;
+    startStream();
+  } else if (!playing && Date.now() < resumeUntil) {      // gave up recently: pick up where the listener left off
+    resumeUntil = 0; playing = true; reconnecting = true; rc.since = Date.now(); rc.attempt = 0;
+    startStream(); drawNow();
+  }
+}
+
+// Silent stalls (dead TCP through a proxy often raises no error): position stops advancing.
+setInterval(() => {
+  if (!playing || rc.timer || audio.paused && !reconnecting) return;
+  if (audio.currentTime !== lastTime) { lastTime = audio.currentTime; lastAdvance = Date.now(); return; }
+  if (Date.now() - lastAdvance > STALL_MS) streamTrouble();
+}, 2000);
 
 function toast(msg) {
   const t = $("#toast");
@@ -174,7 +234,7 @@ function drawNow() {
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
       <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
-      <div class="from">${from ? from + " · " : ""}${playing ? "listening" : "press ▶ to listen"}</div></div></div>
+      <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening") : "press ▶ to listen"}</div></div></div>
     ${party ? `<div class="reqs"><div class="rh">Requests</div>
       ${reqs ? `<ol>${reqs}</ol>` : `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
   box.querySelector(".play").onclick = () => setPlaying(!playing);
@@ -203,24 +263,30 @@ function applyDelta(d) {
   }
 }
 
-let es = null, lastMsg = 0, backoff = 2000, retryTimer = null;
-function seen() { lastMsg = Date.now(); backoff = 2000; }
-function connect() {
+// We own reconnection instead of trusting EventSource's built-in retry: browsers differ, and Chrome was seen
+// going silent (no error, no open) on a retry after an outage. Every error — including the server's planned
+// ~60 s cycle end — closes the source and reconnects with backoff (~1 s doubling to 30 s, jittered);
+// an attempt that hasn't delivered "state" within 10 s is treated as stuck.
+let es = null, lastMsg = 0, backoff = 1000, retryTimer = null, openTimer = null;
+function seen() { lastMsg = Date.now(); backoff = 1000; clearTimeout(openTimer); openTimer = null; }
+function retryLater() {
+  if (es) { es.onerror = null; es.close(); es = null; }
+  clearTimeout(openTimer); openTimer = null;
   clearTimeout(retryTimer);
-  if (es) es.close();
+  retryTimer = setTimeout(connect, backoff * (0.8 + Math.random() * 0.4));
+  backoff = Math.min(backoff * 2, 30000);
+}
+function connect() {
+  clearTimeout(retryTimer); retryTimer = null;
+  if (es) { es.onerror = null; es.close(); }
   lastMsg = Date.now();                                   // give the new connection a full watchdog window
   es = new EventSource(API + "/events");
-  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); drawListenersDialog(); });
+  clearTimeout(openTimer);
+  openTimer = setTimeout(retryLater, 10000);              // no full state within 10 s: this attempt is stuck
+  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); drawListenersDialog(); sseRecovered(); });
   es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); drawNow(); drawDialogButton(); drawListenersDialog(); } seen(); });
   es.addEventListener("ping", seen);
-  es.onerror = () => {
-    // CONNECTING = the planned ~60 s cycle or a blip: the browser retries by itself (server says retry: 2000).
-    // CLOSED = the browser gave up (HTTP error / bad response): retry ourselves with backoff.
-    if (es.readyState === EventSource.CLOSED) {
-      retryTimer = setTimeout(connect, backoff);
-      backoff = Math.min(backoff * 2, 60000);
-    }
-  };
+  es.onerror = retryLater;
 }
 // Watchdog: pings arrive every 15 s; 45 s of silence = dead connection (sleeping phone, dropped NAT).
 setInterval(() => {
