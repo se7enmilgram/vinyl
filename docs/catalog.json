@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-01",
- "count": 273,
+ "count": 274,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -14919,6 +14919,80 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 17.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cb1c5a19-7cce-3409-b8b3-9a06193a8faf"
+  },
+  {
+   "id": "rg:610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
+   "kind": "LP",
+   "artist": "Wu-Tang Clan",
+   "title": "Enter the Wu‐Tang (36 Chambers)",
+   "year": "1993",
+   "cover": "covers/610fb60f-900a-3c42-ac7d-f6b6aa8035f9.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Bring da Ruckus",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Shame on a Nigga",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Clan in da Front",
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Wu‐Tang: 7th Chamber",
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Can It Be All So Simple / Intermission",
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Protect Ya Neck",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Da Mystery of Chessboxin’",
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "Wu‐Tang Clan Ain’t Nuthing ta F’ Wit",
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "C.R.E.A.M.",
+     "heard": true
+    },
+    {
+     "n": "B4",
+     "title": "Method Man",
+     "heard": true
+    },
+    {
+     "n": "B5",
+     "title": "Tearz",
+     "heard": true
+    },
+    {
+     "n": "B6",
+     "title": "Wu‐Tang: 7th Chamber, Part II",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-01",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9"
   }
  ]
 }
