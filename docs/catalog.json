@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "count": 273,
  "albums": [
   {
@@ -1756,7 +1756,7 @@
    "artist": "Chic",
    "title": "Everybody Dance / You Can Get By",
    "year": "1978",
-   "cover": null,
+   "cover": "covers/45-7766c0f8d7bb.jpg",
    "tracks": [
     {
      "n": "A",
@@ -2642,7 +2642,7 @@
    "artist": "Dan-I",
    "title": "Monkey Chop / Roller (Do It) Boogie",
    "year": "1979",
-   "cover": null,
+   "cover": "covers/45-c299ba7a7688.jpg",
    "tracks": [
     {
      "n": "A",
@@ -3271,7 +3271,7 @@
    "artist": "Dorothy Moore",
    "title": "I Believe You / Love Me",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/45-6bf58afa1f48.jpg",
    "tracks": [
     {
      "n": "A",
@@ -6469,7 +6469,7 @@
    "artist": "La Belle Epoque",
    "title": "Black Is Black",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/45-a610bc9d0adb.jpg",
    "tracks": [
     {
      "n": "A",
@@ -7173,7 +7173,7 @@
    "artist": "Lou Rawls",
    "title": "You'll Never Find Another Love Like Mine / Let's Fall in Love All Over Again",
    "year": "1976",
-   "cover": null,
+   "cover": "covers/45-21ca176224d2.jpg",
    "tracks": [
     {
      "n": "A",
@@ -7476,7 +7476,7 @@
    "artist": "Manhattans",
    "title": "Hurt / We'll Have Forever to Love",
    "year": "1976",
-   "cover": null,
+   "cover": "covers/45-e57a3761a5d0.jpg",
    "tracks": [
     {
      "n": "A",
@@ -12688,7 +12688,7 @@
    "artist": "The Chakachas",
    "title": "Jungle Fever / Cha Ka Cha",
    "year": "1972",
-   "cover": null,
+   "cover": "covers/45-5cf5e8977556.jpg",
    "tracks": [
     {
      "n": "A",
@@ -13000,7 +13000,7 @@
    "artist": "The Javells featuring Nosmo King",
    "title": "Goodbye Nothin' to Say",
    "year": "1974",
-   "cover": null,
+   "cover": "covers/45-45c095a7a262.jpg",
    "tracks": [
     {
      "n": "A",
@@ -13262,7 +13262,7 @@
    "artist": "The Moments",
    "title": "Jack in the Box / Love on a Two-Way Street",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/45-718b70a66df5.jpg",
    "tracks": [
     {
      "n": "A",
@@ -13665,7 +13665,7 @@
    "artist": "The Real Thing",
    "title": "Can't Get By Without You / (He's Just A) Moneymaker",
    "year": "1976",
-   "cover": null,
+   "cover": "covers/45-9e1df804561e.jpg",
    "tracks": [
     {
      "n": "A",
