@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-30",
- "count": 211,
+ "count": 246,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -63,6 +63,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9fec57ed-2bf4-3ac9-844b-6d0a67fd2910"
   },
   {
+   "id": "rg:89ff416f-e2af-46bb-9f92-11bbaac08329",
+   "kind": "7\"",
+   "artist": "A Taste of Honey",
+   "title": "Boogie Oogie Oogie / World Spin",
+   "year": "1978",
+   "cover": "covers/89ff416f-e2af-46bb-9f92-11bbaac08329.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Boogie Oogie Oogie",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "World Spin",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 54.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/89ff416f-e2af-46bb-9f92-11bbaac08329"
+  },
+  {
+   "id": "rg:c175a817-4aed-3ad4-960c-1383184fcd35",
+   "kind": "7\"",
+   "artist": "ABBA",
+   "title": "Take a Chance on Me / I'm a Marionette",
+   "year": "1978",
+   "cover": "covers/c175a817-4aed-3ad4-960c-1383184fcd35.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Take a Chance on Me",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I'm a Marionette",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 53.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/c175a817-4aed-3ad4-960c-1383184fcd35"
+  },
+  {
    "id": "rg:f30734f4-333c-344c-98e9-71174cc5ebde",
    "kind": "LP",
    "artist": "AC/DC",
@@ -120,6 +168,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f30734f4-333c-344c-98e9-71174cc5ebde"
+  },
+  {
+   "id": "rg:a9b3e2a7-7aaa-4cea-a374-ed94f604df22",
+   "kind": "7\"",
+   "artist": "Al Hudson & the Partners",
+   "title": "You Can Do It / Happy Feet",
+   "year": "1979",
+   "cover": "covers/a9b3e2a7-7aaa-4cea-a374-ed94f604df22.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You Can Do It",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Happy Feet",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 49.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a9b3e2a7-7aaa-4cea-a374-ed94f604df22"
   },
   {
    "id": "rg:95130ea4-73cc-38a9-8380-b5fbe2b59ac4",
@@ -395,6 +467,78 @@
    "shelf": "45s crate",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f3cc5901-8895-3a8c-ab57-c3485e78ea93"
+  },
+  {
+   "id": "rg:37f711b7-0502-3152-a52e-007aef9bcdb2",
+   "kind": "7\"",
+   "artist": "Bee Gees",
+   "title": "Too Much Heaven / Rest Your Love on Me",
+   "year": "1978",
+   "cover": "covers/37f711b7-0502-3152-a52e-007aef9bcdb2.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Too Much Heaven",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Rest Your Love on Me",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 72.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/37f711b7-0502-3152-a52e-007aef9bcdb2"
+  },
+  {
+   "id": "rg:2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5",
+   "kind": "7\"",
+   "artist": "Bee Gees",
+   "title": "Tragedy / Until",
+   "year": "1979",
+   "cover": "covers/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Tragedy",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Until",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 48.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5"
+  },
+  {
+   "id": "single:billy paul|bring the family back",
+   "kind": "7\"",
+   "artist": "Billy Paul",
+   "title": "Bring the Family Back / It's Critical",
+   "year": "1979",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Bring the Family Back",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "It's Critical",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 58.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:2781e862-a085-33fe-8660-9ef5c39dd9e2",
@@ -973,6 +1117,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d"
   },
   {
+   "id": "rg:1a204092-bf1d-4c30-889c-d795ad7e462a",
+   "kind": "7\"",
+   "artist": "Boney M",
+   "title": "Rivers of Babylon / Brown Girl in the Ring",
+   "year": "1978",
+   "cover": "covers/1a204092-bf1d-4c30-889c-d795ad7e462a.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Rivers of Babylon",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Brown Girl in the Ring",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 55.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1a204092-bf1d-4c30-889c-d795ad7e462a"
+  },
+  {
    "id": "rg:1a705632-bf99-4901-bee2-3334719cf6bd",
    "kind": "7\"",
    "artist": "Boney M",
@@ -1485,6 +1653,30 @@
    "shelf": "45s crate",
    "shelf_pos": 46.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3557b8a2-6652-4bcb-8eba-acedd291c42d"
+  },
+  {
+   "id": "rg:64310585-7ca3-418d-8123-4caee2779124",
+   "kind": "7\"",
+   "artist": "Chic",
+   "title": "I Want Your Love / (Funny) Bone",
+   "year": "1978",
+   "cover": "covers/64310585-7ca3-418d-8123-4caee2779124.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Want Your Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "(Funny) Bone",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 75.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
   },
   {
    "id": "rg:a8187372-cdb3-3988-8923-619923f2d246",
@@ -2144,6 +2336,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/5495ff00-06c2-3361-9284-ed729209dffc"
   },
   {
+   "id": "single:crown heights affair|galaxy of love",
+   "kind": "7\"",
+   "artist": "Crown Heights Affair",
+   "title": "Galaxy of Love / Cherry",
+   "year": "1978",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Galaxy of Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Cherry",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 63.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:3983e82c-8989-4aea-bf24-800db810d663",
    "kind": "LP",
    "artist": "DAMAG3",
@@ -2275,6 +2491,30 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 33.0,
    "musicbrainz": "https://musicbrainz.org/release-group/95cc2c8a-1e35-30ff-a8e2-3f07bc02c134"
+  },
+  {
+   "id": "rg:6854d058-0b7c-342c-a9e2-729819e11f5a",
+   "kind": "7\"",
+   "artist": "Dan Hartman",
+   "title": "Instant Replay",
+   "year": "1978",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Instant Replay",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Instant Replay (Replayed)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 59.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/6854d058-0b7c-342c-a9e2-729819e11f5a"
   },
   {
    "id": "rg:9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6",
@@ -2882,6 +3122,78 @@
    "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
   },
   {
+   "id": "rg:7ab7f66b-1217-4369-b000-8d2bbdc7ff41",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire",
+   "title": "Fantasy / Be Ever Wonderful",
+   "year": "1977",
+   "cover": "covers/7ab7f66b-1217-4369-b000-8d2bbdc7ff41.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Fantasy",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Be Ever Wonderful",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 56.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/7ab7f66b-1217-4369-b000-8d2bbdc7ff41"
+  },
+  {
+   "id": "rg:db82fb52-f246-36dc-910a-ba709ed22dea",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire",
+   "title": "September / Can't Hide Love",
+   "year": "1978",
+   "cover": "covers/db82fb52-f246-36dc-910a-ba709ed22dea.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "September",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Can't Hide Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 73.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/db82fb52-f246-36dc-910a-ba709ed22dea"
+  },
+  {
+   "id": "rg:32985b9f-6e29-4180-8416-af34c66c3bc5",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire with The Emotions",
+   "title": "Boogie Wonderland",
+   "year": "1979",
+   "cover": "covers/32985b9f-6e29-4180-8416-af34c66c3bc5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Boogie Wonderland",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Boogie Wonderland (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 60.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/32985b9f-6e29-4180-8416-af34c66c3bc5"
+  },
+  {
    "id": "rg:b6e1a652-1378-4e67-9104-04e458e7d2a4",
    "kind": "LP",
    "artist": "Ella Fitzgerald and The Paul Smith Quartet",
@@ -3038,6 +3350,30 @@
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 21.0,
    "musicbrainz": "https://musicbrainz.org/release-group/80df0f1b-4ce7-348a-aa1b-0d31ebff111a"
+  },
+  {
+   "id": "rg:c837e1d7-c5e5-4853-b83b-291d8a235fb8",
+   "kind": "7\"",
+   "artist": "Eruption",
+   "title": "I Can't Stand the Rain / Be Yourself",
+   "year": "1977",
+   "cover": "covers/c837e1d7-c5e5-4853-b83b-291d8a235fb8.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Can't Stand the Rain",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Be Yourself",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 79.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/c837e1d7-c5e5-4853-b83b-291d8a235fb8"
   },
   {
    "id": "rg:736e4474-91a8-4063-a579-d96f2d9a71b3",
@@ -3600,6 +3936,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/723f1ee5-790b-4e2e-9252-2db26b81c7e9"
   },
   {
+   "id": "rg:9f83fa77-e307-4653-8449-235e2fbc3601",
+   "kind": "7\"",
+   "artist": "Gary's Gang",
+   "title": "Let's Lovedance Tonight / Showtime",
+   "year": "1979",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Let's Lovedance Tonight",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Showtime",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 52.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/9f83fa77-e307-4653-8449-235e2fbc3601"
+  },
+  {
    "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
    "kind": "7\"",
    "artist": "Gloria Gaynor",
@@ -4017,6 +4377,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 18.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2ece6f20-db6e-39b3-a370-28e6011cddcf"
+  },
+  {
+   "id": "rg:b8f45c04-5a39-40cb-8b2d-98202d54bae2",
+   "kind": "7\"",
+   "artist": "Heatwave",
+   "title": "Boogie Nights / All You Do Is Dial",
+   "year": "1976",
+   "cover": "covers/b8f45c04-5a39-40cb-8b2d-98202d54bae2.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Boogie Nights",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "All You Do Is Dial",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 51.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/b8f45c04-5a39-40cb-8b2d-98202d54bae2"
   },
   {
    "id": "rg:e4948903-1c05-419e-b110-de87fa09b0d1",
@@ -4938,6 +5322,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9876b182-fc23-4f19-ba29-0732aeca4e5d"
   },
   {
+   "id": "rg:006190c7-69cb-4bd1-8f78-4e4d97000fe4",
+   "kind": "7\"",
+   "artist": "Jimmy Ruffin",
+   "title": "Tell Me What You Want / Going Home",
+   "year": "1974",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Tell Me What You Want",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Going Home",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 83.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/006190c7-69cb-4bd1-8f78-4e4d97000fe4"
+  },
+  {
    "id": "rg:ca43d00b-4a01-3008-b457-b8188b758f8c",
    "kind": "7\"",
    "artist": "John Paul Young",
@@ -5034,6 +5442,30 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 40.0,
    "musicbrainz": "https://musicbrainz.org/release-group/39e2e75e-03b5-3428-a856-84c4c2c639a4"
+  },
+  {
+   "id": "rg:057ac0a7-ead4-4c4a-a950-b82608db70bf",
+   "kind": "7\"",
+   "artist": "John Travolta & Olivia Newton-John",
+   "title": "Summer Nights / Rock 'n' Roll Party Queen",
+   "year": "1978",
+   "cover": "covers/057ac0a7-ead4-4c4a-a950-b82608db70bf.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Summer Nights",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Rock 'n' Roll Party Queen",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 74.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/057ac0a7-ead4-4c4a-a950-b82608db70bf"
   },
   {
    "id": "rg:cddab6fa-4c6a-404e-a78f-2e996fe53d40",
@@ -6439,6 +6871,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/d4e71ed8-a7fe-3a44-9047-317ef789fd24"
   },
   {
+   "id": "rg:1d47216b-7c68-4a10-97b7-d9a21ca14845",
+   "kind": "7\"",
+   "artist": "Love Unlimited",
+   "title": "It May Be Winter Outside (But in My Heart It's Spring) / I Love You So, Never Gonna Let You Go",
+   "year": "1974",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "It May Be Winter Outside (But in My Heart It's Spring)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Love You So, Never Gonna Let You Go",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 76.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1d47216b-7c68-4a10-97b7-d9a21ca14845"
+  },
+  {
    "id": "rg:261b884c-b560-4cb1-bc3c-de192a3d6f69",
    "kind": "LP",
    "artist": "Luciano Pavarotti, Kurt Herbert Adler, National Philharmonic",
@@ -7658,6 +8114,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a7b29384-fc3f-3e12-80a7-d01173004dde"
   },
   {
+   "id": "rg:fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347",
+   "kind": "7\"",
+   "artist": "Odyssey",
+   "title": "Native New Yorker / Ever Lovin' Sam",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Native New Yorker",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Ever Lovin' Sam",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 57.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347"
+  },
+  {
    "id": "rg:99cc4789-b12d-354d-adf5-1dc8e9130f6d",
    "kind": "LP",
    "artist": "Om",
@@ -7797,6 +8277,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 16.0,
    "musicbrainz": "https://musicbrainz.org/release-group/d2f108a7-0614-35e8-922f-4d8d5ebc5d93"
+  },
+  {
+   "id": "rg:2ad85f5f-7625-4484-bdb5-686d559bc46e",
+   "kind": "7\"",
+   "artist": "Patrick Juvet",
+   "title": "I Love America / Got a Feeling",
+   "year": "1978",
+   "cover": "covers/2ad85f5f-7625-4484-bdb5-686d559bc46e.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Love America",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Got a Feeling",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 61.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
   },
   {
    "id": "rg:63b88b90-71f4-3ca9-86a4-3de315734e13",
@@ -8148,6 +8652,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/ebafce35-df95-4b8c-aa89-a1f37b17e460"
   },
   {
+   "id": "single:roberta kelly|trouble maker",
+   "kind": "7\"",
+   "artist": "Roberta Kelly",
+   "title": "Trouble-Maker / Think I'm Gonna Break Someone's Heart Tonight",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Trouble-Maker",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Think I'm Gonna Break Someone's Heart Tonight",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 77.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:4993edc8-cc25-3e7d-9ec5-51280c337fec",
    "kind": "LP",
    "artist": "Roger McGuinn",
@@ -8207,6 +8735,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/4993edc8-cc25-3e7d-9ec5-51280c337fec"
   },
   {
+   "id": "rg:bedfe7bd-cf13-3b58-9121-ea3c28821d08",
+   "kind": "7\"",
+   "artist": "Rose Royce",
+   "title": "Wishing on a Star / Funk Factory",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Wishing on a Star",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Funk Factory",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 62.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/bedfe7bd-cf13-3b58-9121-ea3c28821d08"
+  },
+  {
    "id": "single:rufus|tell me something good",
    "kind": "7\"",
    "artist": "Rufus",
@@ -8229,6 +8781,30 @@
    "shelf": "45s crate",
    "shelf_pos": 14.0,
    "musicbrainz": null
+  },
+  {
+   "id": "rg:9dca969b-6660-44d3-a56d-981ad38202e4",
+   "kind": "7\"",
+   "artist": "Samantha Sang",
+   "title": "Emotions / When Love Is Gone",
+   "year": "1977",
+   "cover": "covers/9dca969b-6660-44d3-a56d-981ad38202e4.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Emotions",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "When Love Is Gone",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 78.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/9dca969b-6660-44d3-a56d-981ad38202e4"
   },
   {
    "id": "rg:ea8ee7e6-297a-33ab-bbee-803c6f4785e4",
@@ -8507,6 +9083,30 @@
    "shelf": "45s crate",
    "shelf_pos": 35.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2"
+  },
+  {
+   "id": "rg:09da6e7c-516f-4472-a681-9f429668f67c",
+   "kind": "7\"",
+   "artist": "Stacy Lattisaw",
+   "title": "Jump to the Beat / You Don't Love Me Anymore",
+   "year": "1980",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Jump to the Beat",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "You Don't Love Me Anymore",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 64.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/09da6e7c-516f-4472-a681-9f429668f67c"
   },
   {
    "id": "rg:8588c5a5-b491-37a4-8d51-2227346a072e",
@@ -9004,6 +9604,30 @@
    "shelf": "45s crate",
    "shelf_pos": 40.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c4689413-2d7d-41f4-8cc4-1b4f66410861"
+  },
+  {
+   "id": "single:tavares|dont take away the music",
+   "kind": "7\"",
+   "artist": "Tavares",
+   "title": "Don't Take Away the Music (Part 1)",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Don't Take Away the Music (Part 1)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Don't Take Away the Music (Part 2)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 71.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:bb46777f-f2ab-347f-abc1-1f9cb1903882",
@@ -11579,6 +12203,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/38bb6153-0263-48de-af21-11a1a8479508"
   },
   {
+   "id": "single:the chantelles|runaway",
+   "kind": "7\"",
+   "artist": "The Chantelles",
+   "title": "Runaway",
+   "year": "1975",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Runaway",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Runaway (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 67.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:5f917a6b-702d-39be-bedb-9ada6118638d",
    "kind": "LP",
    "artist": "The Doors",
@@ -11626,6 +12274,54 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 3.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5f917a6b-702d-39be-bedb-9ada6118638d"
+  },
+  {
+   "id": "single:the drifters|hello happiness",
+   "kind": "7\"",
+   "artist": "The Drifters",
+   "title": "Hello Happiness / I Can't Get Away From You",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hello Happiness",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Can't Get Away From You",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 70.0,
+   "musicbrainz": null
+  },
+  {
+   "id": "rg:06b788d1-0f50-4205-8b75-b5a9581e65fc",
+   "kind": "7\"",
+   "artist": "The Emotions",
+   "title": "Best of My Love / A Feeling Is",
+   "year": "1977",
+   "cover": "covers/06b788d1-0f50-4205-8b75-b5a9581e65fc.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Best of My Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "A Feeling Is",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 66.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/06b788d1-0f50-4205-8b75-b5a9581e65fc"
   },
   {
    "id": "rg:873aea21-603e-49d2-9b18-328ae623a671",
@@ -11819,6 +12515,54 @@
    "musicbrainz": null
   },
   {
+   "id": "single:the manhattans|hurt",
+   "kind": "7\"",
+   "artist": "The Manhattans",
+   "title": "Hurt / We'll Have Forever to Love",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hurt",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "We'll Have Forever to Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 80.0,
+   "musicbrainz": null
+  },
+  {
+   "id": "single:the manhattans|crazy",
+   "kind": "7\"",
+   "artist": "The Manhattans",
+   "title": "Crazy / Love Is Gonna Find You",
+   "year": "1983",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Crazy",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Love Is Gonna Find You",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 69.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:605124dd-0f2a-382b-a8ba-720658c1fe45",
    "kind": "LP",
    "artist": "The Mars Volta",
@@ -11935,6 +12679,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 15.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2fc1b956-f452-3eaa-a7b5-306c3f5d974f"
+  },
+  {
+   "id": "single:the moments|dolly my love",
+   "kind": "7\"",
+   "artist": "The Moments",
+   "title": "Dolly My Love / More Dolly",
+   "year": "1975",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Dolly My Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "More Dolly",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 50.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:0ec57ce0-987b-3ea4-b3de-ba1db6488b4b",
@@ -12139,6 +12907,30 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/0ec57ce0-987b-3ea4-b3de-ba1db6488b4b"
+  },
+  {
+   "id": "rg:df387403-3c72-3883-a7d0-bf39de9c18d6",
+   "kind": "7\"",
+   "artist": "The Nolans",
+   "title": "I'm in the Mood for Dancing / Let's Make Love",
+   "year": "1979",
+   "cover": "covers/df387403-3c72-3883-a7d0-bf39de9c18d6.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I'm in the Mood for Dancing",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Let's Make Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 65.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/df387403-3c72-3883-a7d0-bf39de9c18d6"
   },
   {
    "id": "rg:980bdc5e-01eb-4e82-8bae-71849e2f7c28",
@@ -12577,6 +13369,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/5af1e80b-0b2b-47b8-91df-6a0acced76b5"
   },
   {
+   "id": "rg:1f7b2e26-9ff0-4a2e-b613-4dc3ad9fc0d1",
+   "kind": "7\"",
+   "artist": "The Trammps",
+   "title": "Hold Back the Night / Tom's Song",
+   "year": "1975",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hold Back the Night",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Tom's Song",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 68.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1f7b2e26-9ff0-4a2e-b613-4dc3ad9fc0d1"
+  },
+  {
    "id": "rg:65465e58-5843-4f37-968c-b794023baf7e",
    "kind": "7\"",
    "artist": "The Trammps",
@@ -13007,6 +13823,30 @@
    "shelf": "45s crate",
    "shelf_pos": 34.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
+  },
+  {
+   "id": "single:voyage|from east to west",
+   "kind": "7\"",
+   "artist": "Voyage",
+   "title": "From East to West / Scots Machine",
+   "year": "1978",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "From East to West",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Scots Machine",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 82.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:b93cd475-3dcb-3284-a9ab-e0e4f724b85c",
