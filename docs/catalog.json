@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-30",
- "count": 183,
+ "count": 186,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1035,6 +1035,30 @@
    "shelf": "Metal rack — newer records",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6d5e05f2-5e64-35bb-8600-c3a58ce23673"
+  },
+  {
+   "id": "single:buddy miles|them changes",
+   "kind": "7\"",
+   "artist": "Buddy Miles",
+   "title": "Them Changes / The Way I Feel Tonight",
+   "year": null,
+   "cover": "covers/45-ac98a65c0bf5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Them Changes",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "The Way I Feel Tonight",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 4.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:e1215ac9-8513-4f5d-a3c3-a14f0651c038",
@@ -7837,6 +7861,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/4993edc8-cc25-3e7d-9ec5-51280c337fec"
   },
   {
+   "id": "single:rufus|tell me something good",
+   "kind": "7\"",
+   "artist": "Rufus",
+   "title": "Tell Me Something Good / Smokin' Room",
+   "year": "1974",
+   "cover": "covers/45-8d6e44c227ee.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Tell Me Something Good",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Smokin' Room",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 14.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:ea8ee7e6-297a-33ab-bbee-803c6f4785e4",
    "kind": "LP",
    "artist": "Santana",
@@ -7948,6 +7996,30 @@
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/63a36b5d-ab1c-499c-b236-f9015b35e2e4"
+  },
+  {
+   "id": "single:second hand audio|dance to the beat",
+   "kind": "7\"",
+   "artist": "Second Hand Audio",
+   "title": "Dance to the Beat / Treacherous Love",
+   "year": null,
+   "cover": "covers/45-bf65add456d2.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Dance to the Beat",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Treacherous Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 11.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:499a8142-b8a7-3ab1-a3db-641a41860afb",
