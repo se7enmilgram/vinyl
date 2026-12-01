@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-30",
- "count": 186,
+ "count": 211,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -973,6 +973,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d"
   },
   {
+   "id": "rg:1a705632-bf99-4901-bee2-3334719cf6bd",
+   "kind": "7\"",
+   "artist": "Boney M",
+   "title": "Gotta Go Home / El Lute",
+   "year": "1979",
+   "cover": "covers/1a705632-bf99-4901-bee2-3334719cf6bd.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Gotta Go Home",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "El Lute",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 47.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1a705632-bf99-4901-bee2-3334719cf6bd"
+  },
+  {
    "id": "rg:6d5e05f2-5e64-35bb-8600-c3a58ce23673",
    "kind": "LP",
    "artist": "Boz Scaggs",
@@ -1061,6 +1085,30 @@
    "musicbrainz": null
   },
   {
+   "id": "rg:ba57a465-b9ab-37b7-91c1-4b5d308524e7",
+   "kind": "7\"",
+   "artist": "Carl Carlton",
+   "title": "She's a Bad Mama Jama (She's Built, She's Stacked) / This Feeling's Rated X-Tra",
+   "year": "1981",
+   "cover": "covers/ba57a465-b9ab-37b7-91c1-4b5d308524e7.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "She's a Bad Mama Jama (She's Built, She's Stacked)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "This Feeling's Rated X-Tra",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 21.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ba57a465-b9ab-37b7-91c1-4b5d308524e7"
+  },
+  {
    "id": "rg:e1215ac9-8513-4f5d-a3c3-a14f0651c038",
    "kind": "7\"",
    "artist": "Carl Douglas",
@@ -1083,6 +1131,30 @@
    "shelf": "45s crate",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e1215ac9-8513-4f5d-a3c3-a14f0651c038"
+  },
+  {
+   "id": "rg:db4de86c-a9fd-4051-a15a-f5a357d2cc70",
+   "kind": "7\"",
+   "artist": "Carl Douglas",
+   "title": "Kung Fu Fighting / Gamblin’ Man",
+   "year": "1974",
+   "cover": "covers/db4de86c-a9fd-4051-a15a-f5a357d2cc70.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Kung Fu Fighting",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Gamblin’ Man",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 22.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/db4de86c-a9fd-4051-a15a-f5a357d2cc70"
   },
   {
    "id": "rg:418678e7-2807-3bed-a305-11b4181e533e",
@@ -1389,6 +1461,30 @@
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f718b53e-5dda-4dfc-bfb3-9bbe1cb97bbd"
+  },
+  {
+   "id": "rg:3557b8a2-6652-4bcb-8eba-acedd291c42d",
+   "kind": "7\"",
+   "artist": "Champs Boys",
+   "title": "Tubular Bells / Fleur",
+   "year": "1976",
+   "cover": "covers/3557b8a2-6652-4bcb-8eba-acedd291c42d.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Tubular Bells",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Fleur",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 46.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/3557b8a2-6652-4bcb-8eba-acedd291c42d"
   },
   {
    "id": "rg:a8187372-cdb3-3988-8923-619923f2d246",
@@ -2309,6 +2405,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261"
   },
   {
+   "id": "rg:cc20006b-59a4-4dac-8a50-9ce7309e40b3",
+   "kind": "7\"",
+   "artist": "Dee D. Jackson",
+   "title": "Automatic Lover / Didn't Think You'd Do It",
+   "year": "1978",
+   "cover": "covers/cc20006b-59a4-4dac-8a50-9ce7309e40b3.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Automatic Lover",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Didn't Think You'd Do It",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 29.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/cc20006b-59a4-4dac-8a50-9ce7309e40b3"
+  },
+  {
    "id": "rg:ab4706d3-5e4c-4f87-a373-bf8e6de1931f",
    "kind": "LP",
    "artist": "Def3",
@@ -2920,6 +3040,40 @@
    "musicbrainz": "https://musicbrainz.org/release-group/80df0f1b-4ce7-348a-aa1b-0d31ebff111a"
   },
   {
+   "id": "rg:736e4474-91a8-4063-a579-d96f2d9a71b3",
+   "kind": "7\"",
+   "artist": "FDEL",
+   "title": "How Lucky Am I (feat. Lyrics Born) / Superstar (feat. Lightheaded)",
+   "year": "2015",
+   "cover": "covers/45-12bb70c367c0.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "How Lucky Am I (feat. Lyrics Born)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Superstar (feat. Lightheaded)",
+     "heard": false
+    },
+    {
+     "n": "C",
+     "title": "Take It Easy (feat. Natalie Pa'apa'a)",
+     "heard": false
+    },
+    {
+     "n": "D",
+     "title": "Get Live",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 23.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/736e4474-91a8-4063-a579-d96f2d9a71b3"
+  },
+  {
    "id": "rg:6b5d9bf1-f496-34b5-9488-7df2533d6208",
    "kind": "LP",
    "artist": "Fleetwood Mac",
@@ -3164,6 +3318,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 24.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1833c951-a01f-3b37-9b37-15e180e69bc8"
+  },
+  {
+   "id": "rg:1e5f923a-006f-43f5-bfd0-6254fe27c1aa",
+   "kind": "7\"",
+   "artist": "Four Tops",
+   "title": "Keeper of the Castle / Jubilee With Soul",
+   "year": "1972",
+   "cover": "covers/1e5f923a-006f-43f5-bfd0-6254fe27c1aa.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Keeper of the Castle",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Jubilee With Soul",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 33.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1e5f923a-006f-43f5-bfd0-6254fe27c1aa"
   },
   {
    "id": "rg:32bedf9b-b7cc-3dd7-8836-b2a913245c28",
@@ -3913,6 +4091,54 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 5.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e4948903-1c05-419e-b110-de87fa09b0d1"
+  },
+  {
+   "id": "rg:6f1d53f0-5425-3231-92d6-bc1bf2c37595",
+   "kind": "7\"",
+   "artist": "Hot Chocolate",
+   "title": "You Sexy Thing / A Warm Smile",
+   "year": "1975",
+   "cover": "covers/6f1d53f0-5425-3231-92d6-bc1bf2c37595.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You Sexy Thing",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "A Warm Smile",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 25.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/6f1d53f0-5425-3231-92d6-bc1bf2c37595"
+  },
+  {
+   "id": "rg:785bd42d-d624-42a2-a7de-d269ad2c4e0f",
+   "kind": "7\"",
+   "artist": "Hot Chocolate",
+   "title": "I'll Put You Together Again / West End of Park Lane",
+   "year": "1978",
+   "cover": "covers/785bd42d-d624-42a2-a7de-d269ad2c4e0f.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I'll Put You Together Again",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "West End of Park Lane",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 24.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/785bd42d-d624-42a2-a7de-d269ad2c4e0f"
   },
   {
    "id": "rg:cb02a4a7-3ba3-330a-a61b-c3f73ca6e017",
@@ -4712,6 +4938,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9876b182-fc23-4f19-ba29-0732aeca4e5d"
   },
   {
+   "id": "rg:ca43d00b-4a01-3008-b457-b8188b758f8c",
+   "kind": "7\"",
+   "artist": "John Paul Young",
+   "title": "Love Is in the Air / Won't Let This Feeling Go By",
+   "year": "1977",
+   "cover": "covers/ca43d00b-4a01-3008-b457-b8188b758f8c.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Love Is in the Air",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Won't Let This Feeling Go By",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 45.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ca43d00b-4a01-3008-b457-b8188b758f8c"
+  },
+  {
    "id": "rg:39e2e75e-03b5-3428-a856-84c4c2c639a4",
    "kind": "LP",
    "artist": "John Prine",
@@ -5258,6 +5508,54 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 25.0,
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
+  },
+  {
+   "id": "rg:23b29f62-6452-33d3-86a6-e38bc51f888d",
+   "kind": "7\"",
+   "artist": "KC & the Sunshine Band",
+   "title": "Get Down Tonight / You Don't Know",
+   "year": "1975",
+   "cover": "covers/23b29f62-6452-33d3-86a6-e38bc51f888d.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Get Down Tonight",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "You Don't Know",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 38.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/23b29f62-6452-33d3-86a6-e38bc51f888d"
+  },
+  {
+   "id": "rg:a1374867-00a6-3a09-854c-e7eb614298e7",
+   "kind": "7\"",
+   "artist": "KC & the Sunshine Band",
+   "title": "(Shake, Shake, Shake) Shake Your Booty / Boogie Shoes",
+   "year": "1976",
+   "cover": "covers/a1374867-00a6-3a09-854c-e7eb614298e7.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "(Shake, Shake, Shake) Shake Your Booty",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Boogie Shoes",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 27.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a1374867-00a6-3a09-854c-e7eb614298e7"
   },
   {
    "id": "rg:dac553a2-f49d-3b3a-b5ad-0164c0a58299",
@@ -6397,6 +6695,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/f51bb1a7-446f-4319-9140-03c4d06fd4a0"
   },
   {
+   "id": "rg:820a1cef-8fbc-332a-b553-a8c7eeaa2e86",
+   "kind": "7\"",
+   "artist": "Mankind",
+   "title": "Dr. Who / Time Traveller",
+   "year": "1978",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Dr. Who",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Time Traveller",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 42.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/820a1cef-8fbc-332a-b553-a8c7eeaa2e86"
+  },
+  {
    "id": "rg:81e9ea0b-e334-35b3-9d10-f9a5f8bea5ae",
    "kind": "LP",
    "artist": "Marty Robbins",
@@ -7389,6 +7711,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/fa40eee0-5e14-35e5-9454-47bfb6377320"
   },
   {
+   "id": "single:page three|hold on to love",
+   "kind": "7\"",
+   "artist": "Page Three",
+   "title": "Hold On to Love / Oh My Baby",
+   "year": "1977",
+   "cover": "covers/45-3ec184c99c72.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hold On to Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Oh My Baby",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 36.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:d2f108a7-0614-35e8-922f-4d8d5ebc5d93",
    "kind": "LP",
    "artist": "Pat Benatar",
@@ -8022,6 +8368,30 @@
    "musicbrainz": null
   },
   {
+   "id": "rg:ff016440-1dce-37a0-90ae-3fd74fd64225",
+   "kind": "7\"",
+   "artist": "Shirley & Company",
+   "title": "Shame, Shame, Shame / More \"Shame\"",
+   "year": "1975",
+   "cover": "covers/ff016440-1dce-37a0-90ae-3fd74fd64225.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Shame, Shame, Shame",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "More \"Shame\"",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 39.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ff016440-1dce-37a0-90ae-3fd74fd64225"
+  },
+  {
    "id": "rg:499a8142-b8a7-3ab1-a3db-641a41860afb",
    "kind": "LP",
    "artist": "Simon & Garfunkel",
@@ -8113,6 +8483,30 @@
    "shelf": "45s crate",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9311be15-c401-43fa-aa98-1b6e7bb5c78b"
+  },
+  {
+   "id": "rg:6351ac1d-26ac-4c7a-8cfe-2e69a62003f2",
+   "kind": "7\"",
+   "artist": "Sister Sledge",
+   "title": "We Are Family / Easier to Love",
+   "year": "1979",
+   "cover": "covers/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "We Are Family",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Easier to Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 35.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2"
   },
   {
    "id": "rg:8588c5a5-b491-37a4-8d51-2227346a072e",
@@ -8586,6 +8980,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 29.0,
    "musicbrainz": "https://musicbrainz.org/release-group/efaf6489-dcd2-3b63-91a3-7b71c9d1f062"
+  },
+  {
+   "id": "rg:c4689413-2d7d-41f4-8cc4-1b4f66410861",
+   "kind": "7\"",
+   "artist": "Sylvester",
+   "title": "You Make Me Feel (Mighty Real) / Was It Something I Said",
+   "year": "1978",
+   "cover": "covers/c4689413-2d7d-41f4-8cc4-1b4f66410861.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You Make Me Feel (Mighty Real)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Was It Something I Said",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 40.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/c4689413-2d7d-41f4-8cc4-1b4f66410861"
   },
   {
    "id": "rg:bb46777f-f2ab-347f-abc1-1f9cb1903882",
@@ -11353,6 +11771,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/70a3b013-4dd3-3868-9380-30ebd3cf958a"
   },
   {
+   "id": "single:the manhattan transfer|chanson damour",
+   "kind": "7\"",
+   "artist": "The Manhattan Transfer",
+   "title": "Chanson d'Amour / Popsicle Toes",
+   "year": "1976",
+   "cover": "covers/45-7ad7b7d1319e.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Chanson d'Amour",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Popsicle Toes",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 44.0,
+   "musicbrainz": null
+  },
+  {
+   "id": "single:the manhattan transfer|who what when where why",
+   "kind": "7\"",
+   "artist": "The Manhattan Transfer",
+   "title": "Who, What, When, Where, Why / In a Mellow Tone",
+   "year": "1978",
+   "cover": "covers/45-aab2880d7197.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Who, What, When, Where, Why",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "In a Mellow Tone",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 43.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:605124dd-0f2a-382b-a8ba-720658c1fe45",
    "kind": "LP",
    "artist": "The Mars Volta",
@@ -11754,6 +12220,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/980bdc5e-01eb-4e82-8bae-71849e2f7c28"
   },
   {
+   "id": "rg:acf27390-2c75-411c-a5ab-169ce345898c",
+   "kind": "7\"",
+   "artist": "The Peppers",
+   "title": "Pepper Box / Pinch of Salt",
+   "year": "1973",
+   "cover": "covers/acf27390-2c75-411c-a5ab-169ce345898c.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Pepper Box",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Pinch of Salt",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 31.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/acf27390-2c75-411c-a5ab-169ce345898c"
+  },
+  {
+   "id": "rg:6e1c8668-8989-40ec-8af8-2a6c1bd01abc",
+   "kind": "7\"",
+   "artist": "The Players Association",
+   "title": "Turn the Music Up! / Goin' to the Disco",
+   "year": "1979",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Turn the Music Up!",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Goin' to the Disco",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 30.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/6e1c8668-8989-40ec-8af8-2a6c1bd01abc"
+  },
+  {
    "id": "rg:3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
    "kind": "LP",
    "artist": "The Rolling Stones",
@@ -12015,6 +12529,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/ab653f59-f7a2-3278-83e4-244530175b26"
   },
   {
+   "id": "rg:5dbfeca8-e231-405b-8a02-d913b0c8f2ea",
+   "kind": "7\"",
+   "artist": "The Stylistics",
+   "title": "You Make Me Feel Brand New / Only for the Children",
+   "year": "1973",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You Make Me Feel Brand New",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Only for the Children",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 37.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/5dbfeca8-e231-405b-8a02-d913b0c8f2ea"
+  },
+  {
+   "id": "rg:5af1e80b-0b2b-47b8-91df-6a0acced76b5",
+   "kind": "7\"",
+   "artist": "The Three Degrees",
+   "title": "Woman in Love / Out of Love Again",
+   "year": "1978",
+   "cover": "covers/5af1e80b-0b2b-47b8-91df-6a0acced76b5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Woman in Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Out of Love Again",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 32.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/5af1e80b-0b2b-47b8-91df-6a0acced76b5"
+  },
+  {
    "id": "rg:65465e58-5843-4f37-968c-b794023baf7e",
    "kind": "7\"",
    "artist": "The Trammps",
@@ -12037,6 +12599,30 @@
    "shelf": "45s crate",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/65465e58-5843-4f37-968c-b794023baf7e"
+  },
+  {
+   "id": "single:the tymes|ms grace",
+   "kind": "7\"",
+   "artist": "The Tymes",
+   "title": "Ms. Grace / The Crutch",
+   "year": "1974",
+   "cover": "covers/45-018a7b1aed8a.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Ms. Grace",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "The Crutch",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 28.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:3b2ee045-63ac-41cd-a857-5c407b4949c5",
@@ -12397,6 +12983,30 @@
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 6.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1d247c61-91af-37e4-9ba3-f1629cd1dc81"
+  },
+  {
+   "id": "rg:4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4",
+   "kind": "7\"",
+   "artist": "Village People",
+   "title": "Can't Stop the Music / I Love You to Death",
+   "year": "1980",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Can't Stop the Music",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Love You to Death",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 34.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
   },
   {
    "id": "rg:b93cd475-3dcb-3284-a9ab-e0e4f724b85c",
