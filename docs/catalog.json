@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-11-27",
- "count": 166,
+ "generated": "2026-11-30",
+ "count": 183,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -371,6 +371,30 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a"
+  },
+  {
+   "id": "rg:f3cc5901-8895-3a8c-ab57-c3485e78ea93",
+   "kind": "7\"",
+   "artist": "Bee Gees",
+   "title": "Stayin' Alive / If I Can't Have You",
+   "year": "1977",
+   "cover": "covers/f3cc5901-8895-3a8c-ab57-c3485e78ea93.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Stayin' Alive",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "If I Can't Have You",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-10-31",
+   "shelf": "45s crate",
+   "shelf_pos": 10.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/f3cc5901-8895-3a8c-ab57-c3485e78ea93"
   },
   {
    "id": "rg:2781e862-a085-33fe-8660-9ef5c39dd9e2",
@@ -901,6 +925,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/c06066c5-f153-3e81-82b8-5b4d889f60d5"
   },
   {
+   "id": "rg:e62aa9e6-43ca-3e55-b172-8ecef322d25f",
+   "kind": "7\"",
+   "artist": "Boney M",
+   "title": "Mary's Boy Child – Oh My Lord / Dancing in the Streets",
+   "year": "1978",
+   "cover": "covers/e62aa9e6-43ca-3e55-b172-8ecef322d25f.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Mary's Boy Child – Oh My Lord",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Dancing in the Streets",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 19.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/e62aa9e6-43ca-3e55-b172-8ecef322d25f"
+  },
+  {
+   "id": "rg:607925d0-5bff-3ec7-b3c8-8c93c6d8d99d",
+   "kind": "7\"",
+   "artist": "Boney M",
+   "title": "Rasputin / Never Change Lovers in the Middle of the Night",
+   "year": "1978",
+   "cover": "covers/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Rasputin",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Never Change Lovers in the Middle of the Night",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-11-01",
+   "shelf": "45s crate",
+   "shelf_pos": 8.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d"
+  },
+  {
    "id": "rg:6d5e05f2-5e64-35bb-8600-c3a58ce23673",
    "kind": "LP",
    "artist": "Boz Scaggs",
@@ -963,6 +1035,30 @@
    "shelf": "Metal rack — newer records",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6d5e05f2-5e64-35bb-8600-c3a58ce23673"
+  },
+  {
+   "id": "rg:e1215ac9-8513-4f5d-a3c3-a14f0651c038",
+   "kind": "7\"",
+   "artist": "Carl Douglas",
+   "title": "Kung Fu Fighting / Gamblin' Man",
+   "year": "1974",
+   "cover": "covers/e1215ac9-8513-4f5d-a3c3-a14f0651c038.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Kung Fu Fighting",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Gamblin' Man",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 1.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/e1215ac9-8513-4f5d-a3c3-a14f0651c038"
   },
   {
    "id": "rg:418678e7-2807-3bed-a305-11b4181e533e",
@@ -2322,6 +2418,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/ee122b2e-bd56-4ef9-a884-b5b2548cd8a5"
   },
   {
+   "id": "rg:05cada21-1204-4312-8699-6002f113f0df",
+   "kind": "7\"",
+   "artist": "Detroit Spinners",
+   "title": "Medley: Cupid / I've Loved You for a Long Time / Pipedream",
+   "year": "1980",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Medley: Cupid / I've Loved You for a Long Time",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Pipedream",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 20.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df"
+  },
+  {
    "id": "rg:e13af55a-84e8-31d5-a4cd-f5681616235b",
    "kind": "LP",
    "artist": "Dolly Parton",
@@ -2592,6 +2712,30 @@
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 31.0,
    "musicbrainz": "https://musicbrainz.org/release-group/b0866510-7c36-32ed-a03a-f71798ece1ed"
+  },
+  {
+   "id": "rg:5059e0c2-ac7d-4317-a859-ea81a0d0f43a",
+   "kind": "7\"",
+   "artist": "Donna Summer",
+   "title": "I Feel Love / Can't We Just Sit Down (And Talk It Over)",
+   "year": "1977",
+   "cover": "covers/5059e0c2-ac7d-4317-a859-ea81a0d0f43a.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Feel Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Can't We Just Sit Down (And Talk It Over)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 15.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
   },
   {
    "id": "rg:b6e1a652-1378-4e67-9104-04e458e7d2a4",
@@ -3254,6 +3398,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/723f1ee5-790b-4e2e-9252-2db26b81c7e9"
   },
   {
+   "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
+   "kind": "7\"",
+   "artist": "Gloria Gaynor",
+   "title": "Reach Out I'll Be There / Searchin'",
+   "year": "1975",
+   "cover": "covers/8c998562-cd41-402e-9b67-ac130e1312ff.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Reach Out I'll Be There",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Searchin'",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 6.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/8c998562-cd41-402e-9b67-ac130e1312ff"
+  },
+  {
    "id": "rg:36febd65-206c-3f98-b6d5-f790ef8e313a",
    "kind": "LP",
    "artist": "Grace Slick",
@@ -3854,6 +4022,30 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 20.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2693a184-c0ef-4a7c-b0ef-d97317e520f4"
+  },
+  {
+   "id": "rg:1f83ade1-addc-3ca6-b3f6-1c45df676f3a",
+   "kind": "7\"",
+   "artist": "Ian Dury and the Blockheads",
+   "title": "Reasons to Be Cheerful, Part 3 / Common as Muck",
+   "year": "1979",
+   "cover": "covers/1f83ade1-addc-3ca6-b3f6-1c45df676f3a.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Reasons to Be Cheerful, Part 3",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Common as Muck",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 18.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/1f83ade1-addc-3ca6-b3f6-1c45df676f3a"
   },
   {
    "id": "rg:d43258b0-7f86-40f7-aeee-83b8ae4a0b3a",
@@ -5182,6 +5374,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/d88a20fe-80ea-33b0-a246-0413b77f4167"
   },
   {
+   "id": "rg:6c85ffba-ee47-3db3-a719-c0315c84b49b",
+   "kind": "7\"",
+   "artist": "Kool & the Gang",
+   "title": "Celebration / Morning Star",
+   "year": "1980",
+   "cover": "covers/6c85ffba-ee47-3db3-a719-c0315c84b49b.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Celebration",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Morning Star",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 5.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/6c85ffba-ee47-3db3-a719-c0315c84b49b"
+  },
+  {
    "id": "rg:a995c966-a779-4b73-9000-5aebc1f28f73",
    "kind": "LP",
    "artist": "Lead Belly",
@@ -6305,6 +6521,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/8adbf736-9f1e-4673-b683-81818f007012"
   },
   {
+   "id": "rg:06d15f53-80f2-46f3-a484-d46d02a09745",
+   "kind": "7\"",
+   "artist": "Marvin Gaye",
+   "title": "Let's Get It On / I Wish It Would Rain",
+   "year": "1973",
+   "cover": "covers/06d15f53-80f2-46f3-a484-d46d02a09745.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Let's Get It On",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Wish It Would Rain",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 16.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/06d15f53-80f2-46f3-a484-d46d02a09745"
+  },
+  {
+   "id": "rg:a2caf0c2-7036-424c-9fc5-0135a212b162",
+   "kind": "7\"",
+   "artist": "Marvin Gaye",
+   "title": "Got to Give It Up (Pt. I)",
+   "year": "1977",
+   "cover": "covers/a2caf0c2-7036-424c-9fc5-0135a212b162.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Got to Give It Up (Pt. I)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Got to Give It Up (Pt. II)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 17.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162"
+  },
+  {
    "id": "rg:c9bff180-434f-3c93-aba5-ff579e3976aa",
    "kind": "LP",
    "artist": "Men at Work",
@@ -6475,6 +6739,30 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 36.0,
    "musicbrainz": "https://musicbrainz.org/release-group/eb38ac21-b7a8-3c84-b69a-120b3e0d4356"
+  },
+  {
+   "id": "rg:a1a326ec-2200-3ae8-94ad-afa02219e0e8",
+   "kind": "7\"",
+   "artist": "Michael Jackson",
+   "title": "Rock With You / Working Day and Night",
+   "year": "1979",
+   "cover": "covers/a1a326ec-2200-3ae8-94ad-afa02219e0e8.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Rock With You",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Working Day and Night",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 3.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a1a326ec-2200-3ae8-94ad-afa02219e0e8"
   },
   {
    "id": "rg:f32fab67-77dd-3937-addc-9062e28e4c37",
@@ -7466,6 +7754,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/cfa15015-50a8-31e3-b559-bb6a75367025"
   },
   {
+   "id": "rg:ebafce35-df95-4b8c-aa89-a1f37b17e460",
+   "kind": "7\"",
+   "artist": "Rick James",
+   "title": "Super Freak (Part 1)",
+   "year": "1981",
+   "cover": "covers/ebafce35-df95-4b8c-aa89-a1f37b17e460.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Super Freak (Part 1)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Super Freak (Part 2)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 9.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ebafce35-df95-4b8c-aa89-a1f37b17e460"
+  },
+  {
    "id": "rg:4993edc8-cc25-3e7d-9ec5-51280c337fec",
    "kind": "LP",
    "artist": "Roger McGuinn",
@@ -7705,6 +8017,30 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 14.0,
    "musicbrainz": "https://musicbrainz.org/release-group/499a8142-b8a7-3ab1-a3db-641a41860afb"
+  },
+  {
+   "id": "rg:9311be15-c401-43fa-aa98-1b6e7bb5c78b",
+   "kind": "7\"",
+   "artist": "Sister Sledge",
+   "title": "He's the Greatest Dancer / Somebody Loves Me",
+   "year": "1978",
+   "cover": "covers/9311be15-c401-43fa-aa98-1b6e7bb5c78b.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "He's the Greatest Dancer",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Somebody Loves Me",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 12.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/9311be15-c401-43fa-aa98-1b6e7bb5c78b"
   },
   {
    "id": "rg:8588c5a5-b491-37a4-8d51-2227346a072e",
@@ -11607,6 +11943,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/ab653f59-f7a2-3278-83e4-244530175b26"
   },
   {
+   "id": "rg:65465e58-5843-4f37-968c-b794023baf7e",
+   "kind": "7\"",
+   "artist": "The Trammps",
+   "title": "Disco Inferno / That's Where the Happy People Go",
+   "year": "1976",
+   "cover": "covers/65465e58-5843-4f37-968c-b794023baf7e.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Disco Inferno",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "That's Where the Happy People Go",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 13.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/65465e58-5843-4f37-968c-b794023baf7e"
+  },
+  {
+   "id": "rg:3b2ee045-63ac-41cd-a857-5c407b4949c5",
+   "kind": "7\"",
+   "artist": "The Winstons",
+   "title": "Color Him Father / Amen, Brother",
+   "year": "1969",
+   "cover": "covers/3b2ee045-63ac-41cd-a857-5c407b4949c5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Color Him Father",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Amen, Brother",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-11-01",
+   "shelf": "45s crate",
+   "shelf_pos": 7.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/3b2ee045-63ac-41cd-a857-5c407b4949c5"
+  },
+  {
    "id": "rg:43a0e8b5-6059-397f-81e6-b8df5a648496",
    "kind": "LP",
    "artist": "Van Halen",
@@ -12143,6 +12527,30 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 8.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7c10af57-6f23-3e80-b9f0-b1a189c06b28"
+  },
+  {
+   "id": "rg:91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8",
+   "kind": "7\"",
+   "artist": "Wham!",
+   "title": "Careless Whisper",
+   "year": "1984",
+   "cover": "covers/91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Careless Whisper",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Careless Whisper (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 2.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8"
   },
   {
    "id": "rg:330a7050-5048-34d9-bf4c-555ed719880a",
