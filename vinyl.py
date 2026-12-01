@@ -22,6 +22,8 @@ SESSION_BREAK = 12 * 60      # no events this long = new side, even without a si
 FLIP_WINDOW = 10 * 60        # a 45's B-side within this of its A-side = same record
 AUTO_MIN_TRACKS = 4          # distinct album tracks in one session = confirmed, if side layout is unknown
 TZ = dt.timezone(dt.timedelta(hours=-6))
+FORTYFIVE = os.environ.get("VINYL_45S", "http://127.0.0.1:8097/accepted.json")   # label-photo intake app
+FORTYFIVE_SHELF = "45s crate"
 
 
 # ---------- text matching ----------
@@ -418,6 +420,51 @@ def build(c, verbose=True):
     return changed
 
 
+# ---------- 45s accepted in the fortyfive intake app ----------
+
+def pull_45s(c):
+    """Mirror singles accepted in the fortyfive app (label photos -> MusicBrainz) into the catalog as 7" records.
+    The app is the source of truth for these: removing one there removes it here. Never blocks a sync."""
+    try:
+        with urllib.request.urlopen(FORTYFIVE, timeout=10) as r:
+            feed = json.load(r)
+    except Exception as e:
+        print(f"  45s intake app unavailable ({e}); skipped", file=sys.stderr)
+        return []
+    changed, keys = [], set()
+    for r in feed:
+        rg = (r.get("musicbrainz") or {}).get("release_group")
+        if not rg:
+            continue
+        key = f"rg:{rg}"
+        keys.add(key)
+        old = c.execute("SELECT status, confirmed_by FROM records WHERE key=?", (key,)).fetchone()
+        if old and (old["status"] == "rejected" or (old["status"] == "confirmed" and old["confirmed_by"] != "fortyfive")):
+            continue                       # rejected by hand, or already owned via plays/import: leave it alone
+        a, b = r["a_side"], r.get("b_side") or ""
+        title = a + (f" / {b}" if b and not same(a, b) else "")
+        tracks = r.get("tracks") or [{"n": "A", "title": a}] + ([{"n": "B", "title": b}] if b else [])
+        if not old or old["status"] != "confirmed":
+            changed.append(f'45 added: {r["artist"]} — {title}')
+        c.execute("""INSERT INTO records (key, kind, artist, title, year, rgid, release_id, status, confirmed_by,
+                         reason, tracks, manual, shelf, shelf_pos)
+                     VALUES (?, '7"', ?, ?, ?, ?, ?, 'confirmed', 'fortyfive', 'label photos', ?, 1, ?, ?)
+                     ON CONFLICT(key) DO UPDATE SET kind='7"', artist=excluded.artist, title=excluded.title,
+                         year=excluded.year, release_id=excluded.release_id, status='confirmed',
+                         confirmed_by='fortyfive', reason='label photos', tracks=excluded.tracks, manual=1,
+                         shelf=excluded.shelf, shelf_pos=excluded.shelf_pos""",
+                  (key, r["artist"], title, r.get("year") or None, rg, r["musicbrainz"]["release"],
+                   json.dumps(tracks), FORTYFIVE_SHELF, r["id"]))
+    for old in c.execute("SELECT key, artist, title FROM records WHERE confirmed_by='fortyfive'").fetchall():
+        if old["key"] not in keys:         # removed in the app
+            c.execute("DELETE FROM records WHERE key=?", (old["key"],))
+            changed.append(f'45 removed: {old["artist"]} — {old["title"]}')
+    c.commit()
+    for line in changed:
+        print("  " + line)
+    return changed
+
+
 # ---------- publishing ----------
 
 def cover(rec):
@@ -508,6 +555,7 @@ def cmd_sync(a, c):
     if not a.no_pull:
         print(f"pulled {pull(c)} new events from FivePis")
     build(c)
+    pull_45s(c)
     if a.publish:
         publish(c)
 
