@@ -93,6 +93,13 @@ fetch("catalog.json", { cache: "no-cache" })
 // The server completes each response after ~60 s; the browser reconnects and gets a fresh full state.
 const BASE = "https://chombo.tail051b6f.ts.net";
 const STREAM = BASE + "/live.mp3", API = BASE + "/api";
+
+// One visit beacon per page load (random id in localStorage, no cookies) -> chombo /beacon -> Loki.
+try {
+  let v = localStorage.getItem("vb");
+  if (!v) { v = (crypto.randomUUID ? crypto.randomUUID() : String(Math.random()).slice(2)); localStorage.setItem("vb", v); }
+  navigator.sendBeacon(BASE + "/beacon", JSON.stringify({ v, p: location.pathname + location.hash, r: document.referrer }));
+} catch (e) { /* never break the page over a beacon */ }
 const audio = new Audio();
 audio.preload = "none";
 let playing = false;
