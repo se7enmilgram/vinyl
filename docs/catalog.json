@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-11-30",
- "count": 246,
+ "count": 273,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -85,6 +85,30 @@
    "shelf": "45s crate",
    "shelf_pos": 54.0,
    "musicbrainz": "https://musicbrainz.org/release-group/89ff416f-e2af-46bb-9f92-11bbaac08329"
+  },
+  {
+   "id": "rg:0d27ae53-b4e6-3a55-83e2-475c29f69799",
+   "kind": "7\"",
+   "artist": "ABBA",
+   "title": "Knowing Me, Knowing You / Happy Hawaii",
+   "year": "1977",
+   "cover": "covers/0d27ae53-b4e6-3a55-83e2-475c29f69799.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Knowing Me, Knowing You",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Happy Hawaii",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 93.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/0d27ae53-b4e6-3a55-83e2-475c29f69799"
   },
   {
    "id": "rg:c175a817-4aed-3ad4-960c-1383184fcd35",
@@ -192,6 +216,54 @@
    "shelf": "45s crate",
    "shelf_pos": 49.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a9b3e2a7-7aaa-4cea-a374-ed94f604df22"
+  },
+  {
+   "id": "rg:ce8dad34-2399-4a3c-8b48-bbe7b99a0f91",
+   "kind": "7\"",
+   "artist": "Andrea True Connection",
+   "title": "More, More, More (Pt. 1)",
+   "year": "1976",
+   "cover": "covers/ce8dad34-2399-4a3c-8b48-bbe7b99a0f91.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "More, More, More (Pt. 1)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "More, More, More (Pt. 2)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 111.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ce8dad34-2399-4a3c-8b48-bbe7b99a0f91"
+  },
+  {
+   "id": "rg:b84d3bab-ddac-3fb2-9c5d-0772b631007b",
+   "kind": "7\"",
+   "artist": "Anita Ward",
+   "title": "Ring My Bell / If I Could Feel That Old Feeling Again",
+   "year": "1979",
+   "cover": "covers/b84d3bab-ddac-3fb2-9c5d-0772b631007b.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Ring My Bell",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "If I Could Feel That Old Feeling Again",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 109.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/b84d3bab-ddac-3fb2-9c5d-0772b631007b"
   },
   {
    "id": "rg:95130ea4-73cc-38a9-8380-b5fbe2b59ac4",
@@ -443,6 +515,30 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a"
+  },
+  {
+   "id": "rg:ac69cc33-c08c-4752-a9d6-3b4e526ab1f3",
+   "kind": "7\"",
+   "artist": "Barry Manilow",
+   "title": "Copacabana (At the Copa) / Somewhere in the Night",
+   "year": "1978",
+   "cover": "covers/ac69cc33-c08c-4752-a9d6-3b4e526ab1f3.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Copacabana (At the Copa)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Somewhere in the Night",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 94.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/ac69cc33-c08c-4752-a9d6-3b4e526ab1f3"
   },
   {
    "id": "rg:f3cc5901-8895-3a8c-ab57-c3485e78ea93",
@@ -1655,6 +1751,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/3557b8a2-6652-4bcb-8eba-acedd291c42d"
   },
   {
+   "id": "single:chic|everybody dance",
+   "kind": "7\"",
+   "artist": "Chic",
+   "title": "Everybody Dance / You Can Get By",
+   "year": "1978",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Everybody Dance",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "You Can Get By",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 97.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:64310585-7ca3-418d-8123-4caee2779124",
    "kind": "7\"",
    "artist": "Chic",
@@ -2517,6 +2637,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/6854d058-0b7c-342c-a9e2-729819e11f5a"
   },
   {
+   "id": "single:dan i|monkey chop",
+   "kind": "7\"",
+   "artist": "Dan-I",
+   "title": "Monkey Chop / Roller (Do It) Boogie",
+   "year": "1979",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Monkey Chop",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Roller (Do It) Boogie",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 95.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6",
    "kind": "LP",
    "artist": "David Allan Coe",
@@ -3122,6 +3266,54 @@
    "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
   },
   {
+   "id": "single:dorothy moore|i believe you",
+   "kind": "7\"",
+   "artist": "Dorothy Moore",
+   "title": "I Believe You / Love Me",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Believe You",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Love Me",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 116.0,
+   "musicbrainz": null
+  },
+  {
+   "id": "rg:73aa0699-f10c-43a4-b43b-6732a515866e",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire",
+   "title": "Shining Star / Yearnin' Learnin'",
+   "year": "1975",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Shining Star",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Yearnin' Learnin'",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 104.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/73aa0699-f10c-43a4-b43b-6732a515866e"
+  },
+  {
    "id": "rg:7ab7f66b-1217-4369-b000-8d2bbdc7ff41",
    "kind": "7\"",
    "artist": "Earth, Wind & Fire",
@@ -3144,6 +3336,30 @@
    "shelf": "45s crate",
    "shelf_pos": 56.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7ab7f66b-1217-4369-b000-8d2bbdc7ff41"
+  },
+  {
+   "id": "rg:cf2edded-6c1f-4894-bc07-de83c2030562",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire",
+   "title": "Serpentine Fire",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Serpentine Fire",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Serpentine Fire (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 106.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/cf2edded-6c1f-4894-bc07-de83c2030562"
   },
   {
    "id": "rg:db82fb52-f246-36dc-910a-ba709ed22dea",
@@ -3170,6 +3386,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/db82fb52-f246-36dc-910a-ba709ed22dea"
   },
   {
+   "id": "rg:a7a31779-ea19-4aac-b117-a49abae4301f",
+   "kind": "7\"",
+   "artist": "Earth, Wind & Fire",
+   "title": "Let's Groove",
+   "year": "1981",
+   "cover": "covers/a7a31779-ea19-4aac-b117-a49abae4301f.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Let's Groove",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Let's Groove (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 90.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a7a31779-ea19-4aac-b117-a49abae4301f"
+  },
+  {
    "id": "rg:32985b9f-6e29-4180-8416-af34c66c3bc5",
    "kind": "7\"",
    "artist": "Earth, Wind & Fire with The Emotions",
@@ -3192,6 +3432,30 @@
    "shelf": "45s crate",
    "shelf_pos": 60.0,
    "musicbrainz": "https://musicbrainz.org/release-group/32985b9f-6e29-4180-8416-af34c66c3bc5"
+  },
+  {
+   "id": "rg:75fc9859-b9d5-4b12-85de-ddcd79e74198",
+   "kind": "7\"",
+   "artist": "East L.A. Car Pool",
+   "title": "Like They Say in L.A. / Linda Chicana",
+   "year": "1975",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Like They Say in L.A.",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Linda Chicana",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 117.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/75fc9859-b9d5-4b12-85de-ddcd79e74198"
   },
   {
    "id": "rg:b6e1a652-1378-4e67-9104-04e458e7d2a4",
@@ -4477,6 +4741,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/e4948903-1c05-419e-b110-de87fa09b0d1"
   },
   {
+   "id": "rg:e8b3fe0b-7eb9-3888-9ced-49f48ea1a873",
+   "kind": "7\"",
+   "artist": "Hot Chocolate",
+   "title": "Cheri Babe / Sexy Lady",
+   "year": "1974",
+   "cover": "covers/e8b3fe0b-7eb9-3888-9ced-49f48ea1a873.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Cheri Babe",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Sexy Lady",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 114.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/e8b3fe0b-7eb9-3888-9ced-49f48ea1a873"
+  },
+  {
    "id": "rg:6f1d53f0-5425-3231-92d6-bc1bf2c37595",
    "kind": "7\"",
    "artist": "Hot Chocolate",
@@ -5346,6 +5634,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/006190c7-69cb-4bd1-8f78-4e4d97000fe4"
   },
   {
+   "id": "rg:59941a1a-3551-32a6-a1d6-4057ad5f0c27",
+   "kind": "7\"",
+   "artist": "John Miles",
+   "title": "Music / Putting My New Song Together",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Music",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Putting My New Song Together",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 115.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/59941a1a-3551-32a6-a1d6-4057ad5f0c27"
+  },
+  {
    "id": "rg:ca43d00b-4a01-3008-b457-b8188b758f8c",
    "kind": "7\"",
    "artist": "John Paul Young",
@@ -6152,6 +6464,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/6c85ffba-ee47-3db3-a719-c0315c84b49b"
   },
   {
+   "id": "single:la belle epoque|black is black",
+   "kind": "7\"",
+   "artist": "La Belle Epoque",
+   "title": "Black Is Black",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Black Is Black",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Black Is Black",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 84.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:a995c966-a779-4b73-9000-5aebc1f28f73",
    "kind": "LP",
    "artist": "Lead Belly",
@@ -6832,6 +7168,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/2efe5386-c16f-3d7c-b908-dcfde4474284"
   },
   {
+   "id": "single:lou rawls|youll never find another love like mine",
+   "kind": "7\"",
+   "artist": "Lou Rawls",
+   "title": "You'll Never Find Another Love Like Mine / Let's Fall in Love All Over Again",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You'll Never Find Another Love Like Mine",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Let's Fall in Love All Over Again",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 108.0,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:d4e71ed8-a7fe-3a44-9047-317ef789fd24",
    "kind": "LP",
    "artist": "Lou Reed",
@@ -6869,6 +7229,30 @@
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 35.0,
    "musicbrainz": "https://musicbrainz.org/release-group/d4e71ed8-a7fe-3a44-9047-317ef789fd24"
+  },
+  {
+   "id": "rg:696e960f-b7b0-4d7e-b535-b86c702c6d94",
+   "kind": "7\"",
+   "artist": "Love Unlimited",
+   "title": "Walkin' in the Rain with the One I Love / I Should Have Known",
+   "year": "1972",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Walkin' in the Rain with the One I Love",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Should Have Known",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 99.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/696e960f-b7b0-4d7e-b535-b86c702c6d94"
   },
   {
    "id": "rg:1d47216b-7c68-4a10-97b7-d9a21ca14845",
@@ -7085,6 +7469,30 @@
    "shelf": "Metal rack — newer records",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e52282d9-3b38-420e-bf3c-9d911ffde3e1"
+  },
+  {
+   "id": "single:manhattans|hurt",
+   "kind": "7\"",
+   "artist": "Manhattans",
+   "title": "Hurt / We'll Have Forever to Love",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hurt",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "We'll Have Forever to Love",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 110.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:f51bb1a7-446f-4319-9140-03c4d06fd4a0",
@@ -8628,6 +9036,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/cfa15015-50a8-31e3-b559-bb6a75367025"
   },
   {
+   "id": "rg:abede259-3471-4a45-9054-f1b48a1ce487",
+   "kind": "7\"",
+   "artist": "Raydio",
+   "title": "You Can't Change That / Me",
+   "year": "1979",
+   "cover": "covers/abede259-3471-4a45-9054-f1b48a1ce487.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You Can't Change That",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Me",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 89.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/abede259-3471-4a45-9054-f1b48a1ce487"
+  },
+  {
    "id": "rg:ebafce35-df95-4b8c-aa89-a1f37b17e460",
    "kind": "7\"",
    "artist": "Rick James",
@@ -8735,6 +9167,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/4993edc8-cc25-3e7d-9ec5-51280c337fec"
   },
   {
+   "id": "rg:de0fd880-7f91-4c2c-a01e-921707da8edb",
+   "kind": "7\"",
+   "artist": "Rose Royce",
+   "title": "Car Wash / Water",
+   "year": "1976",
+   "cover": "covers/de0fd880-7f91-4c2c-a01e-921707da8edb.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Car Wash",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Water",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 100.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/de0fd880-7f91-4c2c-a01e-921707da8edb"
+  },
+  {
    "id": "rg:bedfe7bd-cf13-3b58-9121-ea3c28821d08",
    "kind": "7\"",
    "artist": "Rose Royce",
@@ -8757,6 +9213,30 @@
    "shelf": "45s crate",
    "shelf_pos": 62.0,
    "musicbrainz": "https://musicbrainz.org/release-group/bedfe7bd-cf13-3b58-9121-ea3c28821d08"
+  },
+  {
+   "id": "rg:98fe95f7-f869-4490-abae-0372e6c5e603",
+   "kind": "7\"",
+   "artist": "Rose Royce",
+   "title": "Is It Love You're After / You Can't Run From Yourself",
+   "year": "1979",
+   "cover": "covers/98fe95f7-f869-4490-abae-0372e6c5e603.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Is It Love You're After",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "You Can't Run From Yourself",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 105.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/98fe95f7-f869-4490-abae-0372e6c5e603"
   },
   {
    "id": "single:rufus|tell me something good",
@@ -12203,6 +12683,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/38bb6153-0263-48de-af21-11a1a8479508"
   },
   {
+   "id": "single:the chakachas|jungle fever",
+   "kind": "7\"",
+   "artist": "The Chakachas",
+   "title": "Jungle Fever / Cha Ka Cha",
+   "year": "1972",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Jungle Fever",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Cha Ka Cha",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 118.0,
+   "musicbrainz": null
+  },
+  {
    "id": "single:the chantelles|runaway",
    "kind": "7\"",
    "artist": "The Chantelles",
@@ -12322,6 +12826,30 @@
    "shelf": "45s crate",
    "shelf_pos": 66.0,
    "musicbrainz": "https://musicbrainz.org/release-group/06b788d1-0f50-4205-8b75-b5a9581e65fc"
+  },
+  {
+   "id": "rg:a4355766-1e1e-4457-9ed8-dcf6d82caa7f",
+   "kind": "7\"",
+   "artist": "The Gibson Brothers",
+   "title": "Que Sera Mi Vida (If You Should Go) / Heaven",
+   "year": "1979",
+   "cover": "covers/a4355766-1e1e-4457-9ed8-dcf6d82caa7f.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Que Sera Mi Vida (If You Should Go)",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Heaven",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 85.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/a4355766-1e1e-4457-9ed8-dcf6d82caa7f"
   },
   {
    "id": "rg:873aea21-603e-49d2-9b18-328ae623a671",
@@ -12465,6 +12993,30 @@
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/70a3b013-4dd3-3868-9380-30ebd3cf958a"
+  },
+  {
+   "id": "single:the javells featuring nosmo king|goodbye nothin to say",
+   "kind": "7\"",
+   "artist": "The Javells featuring Nosmo King",
+   "title": "Goodbye Nothin' to Say",
+   "year": "1974",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Goodbye Nothin' to Say",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Nothin' to Say",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 96.0,
+   "musicbrainz": null
   },
   {
    "id": "single:the manhattan transfer|chanson damour",
@@ -12702,6 +13254,30 @@
    "last_played": null,
    "shelf": "45s crate",
    "shelf_pos": 50.0,
+   "musicbrainz": null
+  },
+  {
+   "id": "single:the moments|jack in the box",
+   "kind": "7\"",
+   "artist": "The Moments",
+   "title": "Jack in the Box / Love on a Two-Way Street",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Jack in the Box",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Love on a Two-Way Street",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 92.0,
    "musicbrainz": null
   },
   {
@@ -13012,6 +13588,30 @@
    "musicbrainz": "https://musicbrainz.org/release-group/980bdc5e-01eb-4e82-8bae-71849e2f7c28"
   },
   {
+   "id": "rg:5db94f8b-d397-4a99-aabf-dfecb28697e7",
+   "kind": "7\"",
+   "artist": "The O'Jays",
+   "title": "Use Ta Be My Girl / This Time Baby",
+   "year": "1978",
+   "cover": "covers/5db94f8b-d397-4a99-aabf-dfecb28697e7.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Use Ta Be My Girl",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "This Time Baby",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 91.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/5db94f8b-d397-4a99-aabf-dfecb28697e7"
+  },
+  {
    "id": "rg:acf27390-2c75-411c-a5ab-169ce345898c",
    "kind": "7\"",
    "artist": "The Peppers",
@@ -13058,6 +13658,30 @@
    "shelf": "45s crate",
    "shelf_pos": 30.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6e1c8668-8989-40ec-8af8-2a6c1bd01abc"
+  },
+  {
+   "id": "single:the real thing|cant get by without you",
+   "kind": "7\"",
+   "artist": "The Real Thing",
+   "title": "Can't Get By Without You / (He's Just A) Moneymaker",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Can't Get By Without You",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "(He's Just A) Moneymaker",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 101.0,
+   "musicbrainz": null
   },
   {
    "id": "rg:3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
@@ -13591,6 +14215,30 @@
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/36338d76-f764-32fb-b11b-4ea68588865a"
+  },
+  {
+   "id": "rg:260d1c96-2062-423f-a123-c51431aea99a",
+   "kind": "7\"",
+   "artist": "Van McCoy & the Soul City Symphony",
+   "title": "The Hustle / Hey Girl, Come and Get It",
+   "year": "1975",
+   "cover": "covers/260d1c96-2062-423f-a123-c51431aea99a.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "The Hustle",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Hey Girl, Come and Get It",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "shelf": "45s crate",
+   "shelf_pos": 88.0,
+   "musicbrainz": "https://musicbrainz.org/release-group/260d1c96-2062-423f-a123-c51431aea99a"
   },
   {
    "id": "rg:65f493da-825e-3c4d-b012-3a4177c7f4ac",
