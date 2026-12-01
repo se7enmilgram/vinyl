@@ -67,7 +67,7 @@ CREATE TABLE IF NOT EXISTS mb_cache (url TEXT PRIMARY KEY, body TEXT, fetched TE
 CREATE TABLE IF NOT EXISTS records (
     id INTEGER PRIMARY KEY,
     key TEXT UNIQUE,             -- rg:<mbid> / single:<…> / unresolved:<…>
-    kind TEXT,                   -- LP | 7"
+    kind TEXT,                   -- LP | 7" | 12"
     artist TEXT, title TEXT, year TEXT,
     rgid TEXT, release_id TEXT,
     status TEXT DEFAULT 'pending',   -- pending | confirmed | rejected
@@ -402,7 +402,8 @@ def build(c, verbose=True):
         c.execute("""INSERT INTO records (key, kind, artist, title, year, rgid, release_id, status, confirmed_by,
                          reason, tracks, heard, first_heard, last_played)
                      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)
-                     ON CONFLICT(key) DO UPDATE SET kind=excluded.kind, artist=excluded.artist, title=excluded.title,
+                     ON CONFLICT(key) DO UPDATE SET kind=CASE WHEN records.manual THEN records.kind ELSE excluded.kind END,
+                         artist=excluded.artist, title=excluded.title,
                          year=excluded.year, rgid=excluded.rgid, release_id=excluded.release_id,
                          status=excluded.status, confirmed_by=excluded.confirmed_by,
                          reason=COALESCE(records.reason, excluded.reason), tracks=excluded.tracks,
@@ -600,6 +601,13 @@ def cmd_set(a, c, status):
             c.execute("UPDATE records SET kind='7\"' WHERE id=?", (i,))
         print(f"{i}: {status}" if cur.rowcount else f"{i}: no such record")
     c.commit()
+
+
+
+def cmd_kind(a, c):
+    cur = c.execute("UPDATE records SET kind=?, manual=1 WHERE id=?", (a.kind, a.id))   # manual: sync won't revert it
+    c.commit()
+    print(f"{a.id}: {a.kind}" if cur.rowcount else f"{a.id}: no such record")
 
 
 ALIASES = {"first": "1", "1st": "1", "one": "1", "second": "2", "2nd": "2", "two": "2", "three": "3",
@@ -821,6 +829,8 @@ def main():
     s = sp.add_parser("locate", help='put a record on a shelf: vinyl locate ID "Shelf" | --after ID')
     s.add_argument("id", type=int); s.add_argument("shelf", nargs="?"); s.add_argument("--after", type=int)
     s.set_defaults(f=cmd_locate)
+    s = sp.add_parser("kind", help='set a record format: vinyl kind ID LP|7"|12"')
+    s.add_argument("id", type=int); s.add_argument("kind", choices=["LP", '7"', '12"']); s.set_defaults(f=cmd_kind)
     sp.add_parser("retrack", help="re-pick tracklists after a release-selection fix").set_defaults(f=cmd_retrack)
     s = sp.add_parser("have", help="do I have this song/artist?"); s.add_argument("query"); s.set_defaults(f=cmd_have)
     s = sp.add_parser("publish", help="write docs/catalog.json, commit, push"); s.add_argument("--dry-run", action="store_true")

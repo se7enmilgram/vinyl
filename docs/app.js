@@ -2,10 +2,11 @@
 const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const FMT = { '7"': "45", '12"': '12"' };   // badge text; LPs get none
 const state = { q: "", kind: "", sort: "artist", albums: [] };
 
 function art(a, cls = "") {
-  return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${a.kind === '7"' ? "🎵" : "💿"}</span>`;
+  return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${a.kind === "LP" ? "💿" : "🎵"}</span>`;
 }
 
 function render() {
@@ -28,11 +29,11 @@ function render() {
     : `${list.length} record${list.length === 1 ? "" : "s"}`;
   $("#songs").hidden = !songs.length;
   $("#songs").innerHTML = songs.slice(0, 50).map(({ t, a }) =>
-    `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${a.kind === '7"' ? " (45)" : ""}</span></li>`).join("");
+    `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${FMT[a.kind] ? ` (${FMT[a.kind]})` : ""}</span></li>`).join("");
   $("#grid").innerHTML = list.map((a) => `
     <button class="rec" data-id="${esc(a.id)}">
       <div class="art">${art(a)}</div>
-      <div class="meta"><div class="t">${esc(a.title)}${a.kind === '7"' ? '<span class="badge">45</span>' : ""}</div>
+      <div class="meta"><div class="t">${esc(a.title)}${FMT[a.kind] ? `<span class="badge">${esc(FMT[a.kind])}</span>` : ""}</div>
       <div class="a">${esc(a.artist)}</div><div class="y">${esc(a.year || "")}</div></div>
     </button>`).join("");
 }
@@ -55,7 +56,7 @@ function open(id) {
   $("#dlg").innerHTML = `
     <button class="close" aria-label="Close">×</button>
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
-      <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${a.kind === '7"' ? "45" : "LP"}</div>
+      <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${FMT[a.kind] || "LP"}</div>
       <div class="y">📍 ${where(a)}</div>
       ${a.last_played ? `<div class="y">Last played ${esc(a.last_played)}</div>` : ""}
       ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
