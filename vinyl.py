@@ -432,12 +432,23 @@ def pull_45s(c):
         print(f"  45s intake app unavailable ({e}); skipped", file=sys.stderr)
         return []
     changed, keys = [], set()
+    base = FORTYFIVE.rsplit("/", 1)[0]
     for r in feed:
-        rg = (r.get("musicbrainz") or {}).get("release_group")
-        if not rg:
-            continue
-        key = f"rg:{rg}"
+        mbz = r.get("musicbrainz") or {}
+        rg = mbz.get("release_group")
+        # no MusicBrainz match: filed as printed on the label (same key shape as a played, unresolved 45)
+        key = f"rg:{rg}" if rg else f"single:{norm(r['artist'])}|{norm(r['a_side'])}"
         keys.add(key)
+        if r.get("art"):                   # label crop from the photos: the cover for unmatched records
+            path = local_cover(key)
+            if not path.exists():
+                try:
+                    with urllib.request.urlopen(base + r["art"], timeout=20) as resp:
+                        data = resp.read()
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(data)
+                except Exception as e:
+                    print(f"  label art for {r['artist']} unavailable ({e})", file=sys.stderr)
         old = c.execute("SELECT status, confirmed_by FROM records WHERE key=?", (key,)).fetchone()
         if old and (old["status"] == "rejected" or (old["status"] == "confirmed" and old["confirmed_by"] != "fortyfive")):
             continue                       # rejected by hand, or already owned via plays/import: leave it alone
@@ -453,11 +464,12 @@ def pull_45s(c):
                          year=excluded.year, release_id=excluded.release_id, status='confirmed',
                          confirmed_by='fortyfive', reason='label photos', tracks=excluded.tracks, manual=1,
                          shelf=excluded.shelf, shelf_pos=excluded.shelf_pos""",
-                  (key, r["artist"], title, r.get("year") or None, rg, r["musicbrainz"]["release"],
+                  (key, r["artist"], title, r.get("year") or None, rg, mbz.get("release"),
                    json.dumps(tracks), FORTYFIVE_SHELF, r["id"]))
     for old in c.execute("SELECT key, artist, title FROM records WHERE confirmed_by='fortyfive'").fetchall():
         if old["key"] not in keys:         # removed in the app
             c.execute("DELETE FROM records WHERE key=?", (old["key"],))
+            local_cover(old["key"]).unlink(missing_ok=True)
             changed.append(f'45 removed: {old["artist"]} — {old["title"]}')
     c.commit()
     for line in changed:
@@ -467,8 +479,17 @@ def pull_45s(c):
 
 # ---------- publishing ----------
 
+def local_cover(key):
+    """Our own cover image for a record (a label crop from the 45s photos), by catalog key."""
+    return DOCS / "covers" / f"45-{hashlib.sha1(key.encode()).hexdigest()[:12]}.jpg"
+
+
 def cover(rec):
-    """Fetch a 250px front cover from the Cover Art Archive into docs/covers; return its site path."""
+    """Fetch a 250px front cover from the Cover Art Archive into docs/covers; return its site path.
+    A local cover (label photo) wins."""
+    local = local_cover(rec["key"])
+    if local.exists():
+        return f"covers/{local.name}"
     if not rec["rgid"]:
         return None
     path = DOCS / "covers" / f"{rec['rgid']}.jpg"
