@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "count": 274,
  "albums": [
   {
@@ -14989,7 +14989,7 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-01",
+   "last_played": "2026-12-02",
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9"
