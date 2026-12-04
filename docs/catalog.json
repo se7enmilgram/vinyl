@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-04",
- "count": 276,
+ "count": 277,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -14555,6 +14555,65 @@
    "shelf": "45s crate",
    "shelf_pos": 34.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
+  },
+  {
+   "id": "rg:ac908ab8-92fd-3545-a531-e7f7cae5bd9f",
+   "kind": "LP",
+   "artist": "Violent Femmes",
+   "title": "Hallowed Ground",
+   "year": "1984",
+   "cover": "covers/ac908ab8-92fd-3545-a531-e7f7cae5bd9f.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Country Death Song",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "I Hear the Rain",
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Never Tell",
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "Jesus Walking on the Water",
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "I Know It’s True but I’m Sorry to Say",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Hallowed Ground",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Sweet Misery Blues",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Black Girls",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "It’s Gonna Rain",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-04",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/ac908ab8-92fd-3545-a531-e7f7cae5bd9f"
   },
   {
    "id": "rg:c03aba2b-48ad-384b-b48a-de669eeffde7",
