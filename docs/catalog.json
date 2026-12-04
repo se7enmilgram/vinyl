@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-04",
- "count": 275,
+ "count": 276,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1347,6 +1347,90 @@
    "shelf": "45s crate",
    "shelf_pos": 4.0,
    "musicbrainz": null
+  },
+  {
+   "id": "rg:3bd5a388-774f-3b47-b3f8-5b3463cbcb13",
+   "kind": "LP",
+   "artist": "CAKE",
+   "title": "Fashion Nugget",
+   "year": "1996",
+   "cover": "covers/3bd5a388-774f-3b47-b3f8-5b3463cbcb13.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Frank Sinatra",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "The Distance",
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Friend Is a Four Letter Word",
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "Open Book",
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "Daria",
+     "heard": true
+    },
+    {
+     "n": "A6",
+     "title": "Race Car Ya-Yas",
+     "heard": true
+    },
+    {
+     "n": "A7",
+     "title": "I Will Survive",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Stickshifts and Safetybelts",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Perhaps, Perhaps, Perhaps",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "It’s Coming Down",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Nugget",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "She'll Come Back to Me",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Italian Leather Sofa",
+     "heard": false
+    },
+    {
+     "n": "B7",
+     "title": "Sad Songs and Waltzes",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-04",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/3bd5a388-774f-3b47-b3f8-5b3463cbcb13"
   },
   {
    "id": "rg:ba57a465-b9ab-37b7-91c1-4b5d308524e7",
