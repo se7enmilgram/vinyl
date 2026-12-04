@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-03",
- "count": 274,
+ "generated": "2026-12-04",
+ "count": 275,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -14471,6 +14471,135 @@
    "shelf": "45s crate",
    "shelf_pos": 34.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
+  },
+  {
+   "id": "rg:c03aba2b-48ad-384b-b48a-de669eeffde7",
+   "kind": "LP",
+   "artist": "Violent Femmes",
+   "title": "Add It Up (1981–1993)",
+   "year": "1993",
+   "cover": "covers/c03aba2b-48ad-384b-b48a-de669eeffde7.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Intro",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Waiting for the Bus",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Blister in the Sun",
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Gone Daddy Gone",
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Gordon’s Message",
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Gimme the Car",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Country Death Song",
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "Black Girls",
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "Jesus Walking on the Water",
+     "heard": true
+    },
+    {
+     "n": "B4",
+     "title": "36‐24‐36",
+     "heard": true
+    },
+    {
+     "n": "B5",
+     "title": "I Held Her in My Arms",
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "I Hate the TV",
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "America Is",
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Old Mother Reagan",
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "Degradation",
+     "heard": false
+    },
+    {
+     "n": "C5",
+     "title": "Dance, Motherfucker, Dance!",
+     "heard": false
+    },
+    {
+     "n": "C6",
+     "title": "Lies (live)",
+     "heard": false
+    },
+    {
+     "n": "C7",
+     "title": "American Music",
+     "heard": false
+    },
+    {
+     "n": "C8",
+     "title": "Out the Window",
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Kiss Off (live)",
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Add It Up (live)",
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Vancouver (live)",
+     "heard": false
+    },
+    {
+     "n": "D4",
+     "title": "Johnny (live)",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-04",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/c03aba2b-48ad-384b-b48a-de669eeffde7"
   },
   {
    "id": "single:voyage|from east to west",
