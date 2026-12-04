@@ -14731,12 +14731,12 @@
     {
      "n": "D3",
      "title": "Vancouver (live)",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "Johnny (live)",
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-04",
