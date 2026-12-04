@@ -14488,17 +14488,17 @@
     {
      "n": "A2",
      "title": "Waiting for the Bus",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Blister in the Sun",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Gone Daddy Gone",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
@@ -14508,7 +14508,7 @@
     {
      "n": "A6",
      "title": "Gimme the Car",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -14533,7 +14533,7 @@
     {
      "n": "B5",
      "title": "I Held Her in My Arms",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
