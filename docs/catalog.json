@@ -2971,17 +2971,17 @@
     {
      "n": "1",
      "title": "Fill Your Soul",
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "Small World",
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "Serenity",
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
@@ -3029,7 +3029,7 @@
      "heard": false
     }
    ],
-   "last_played": null,
+   "last_played": "2026-12-05",
    "shelf": "Metal rack — newer records",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ab4706d3-5e4c-4f87-a373-bf8e6de1931f"
