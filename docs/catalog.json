@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-05",
- "count": 278,
+ "count": 279,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -3180,6 +3180,80 @@
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/e13af55a-84e8-31d5-a4cd-f5681616235b"
+  },
+  {
+   "id": "rg:f38880ec-e8ac-4b2e-8293-f289e4be31fd",
+   "kind": "LP",
+   "artist": "Dolly Parton",
+   "title": "A Holly Dolly Christmas",
+   "year": "2020",
+   "cover": "covers/f38880ec-e8ac-4b2e-8293-f289e4be31fd.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Holly Jolly Christmas",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "Christmas Is",
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Cuddle Up, Cozy Down Christmas",
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "Christmas on the Square",
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "Circle of Love",
+     "heard": true
+    },
+    {
+     "n": "A6",
+     "title": "All I Want for Christmas Is You",
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "Comin’ Home for Christmas",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Christmas Where We Are",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Pretty Paper",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "I Saw Mommy Kissing Santa Claus",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "You Are My Christmas",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Mary, Did You Know?",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-05",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/f38880ec-e8ac-4b2e-8293-f289e4be31fd"
   },
   {
    "id": "rg:f58199d9-1c73-4922-900c-8e258ee022c7",
