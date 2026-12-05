@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-04",
- "count": 277,
+ "generated": "2026-12-05",
+ "count": 278,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -2743,6 +2743,70 @@
    "shelf": "45s crate",
    "shelf_pos": 95.0,
    "musicbrainz": null
+  },
+  {
+   "id": "rg:bf263855-1a85-3038-91c2-881becf5fb24",
+   "kind": "LP",
+   "artist": "Das EFX",
+   "title": "Dead Serious",
+   "year": "1992",
+   "cover": "covers/bf263855-1a85-3038-91c2-881becf5fb24.jpg",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Mic Checka",
+     "heard": true
+    },
+    {
+     "n": "2",
+     "title": "Jussummen",
+     "heard": true
+    },
+    {
+     "n": "3",
+     "title": "They Want EFX",
+     "heard": true
+    },
+    {
+     "n": "4",
+     "title": "Looseys",
+     "heard": true
+    },
+    {
+     "n": "5",
+     "title": "Dum Dums",
+     "heard": true
+    },
+    {
+     "n": "6",
+     "title": "East Coast",
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "If Only",
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Brooklyn to T‐Neck",
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Klap Ya Handz",
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Straight Out the Sewer",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-05",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/bf263855-1a85-3038-91c2-881becf5fb24"
   },
   {
    "id": "rg:9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6",
