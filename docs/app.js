@@ -3,7 +3,20 @@ const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const FMT = { '7"': "45", '12"': '12"' };   // badge text; LPs get none
-const state = { q: "", kind: "", sort: "artist", albums: [] };
+const state = { q: "", kind: "", sort: "artist", albums: [], recent: new Map() };   // recent: id -> ms (RSS)
+
+// "Recently played" = the turntable's RSS feed (exact times, live) first; catalog.json's last_played date
+// (refreshed by the 5-min sync) covers records that have scrolled out of the feed, or a feed that's unreachable.
+const playedAt = (a) => state.recent.get(a.id) ?? (a.last_played ? Date.parse(a.last_played + "T00:00") : 0);
+function playedText(a) {
+  const t = state.recent.get(a.id);
+  if (!t) return a.last_played ? esc(a.last_played) : "";
+  const d = new Date(t), now = new Date(), day = 864e5;
+  const time = d.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  const ago = Math.round((new Date(now.toDateString()) - new Date(d.toDateString())) / day);
+  return ago === 0 ? `today, ${time}` : ago === 1 ? `yesterday, ${time}` :
+    d.toLocaleDateString([], { weekday: ago < 7 ? "long" : undefined, month: "short", day: "numeric" }) + `, ${time}`;
+}
 
 function art(a, cls = "") {
   return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${a.kind === "LP" ? "💿" : "🎵"}</span>`;
@@ -21,7 +34,7 @@ function render() {
     });
   }
   list.sort(state.sort === "recent"
-    ? (x, y) => (y.last_played || "").localeCompare(x.last_played || "")
+    ? (x, y) => playedAt(y) - playedAt(x)
     : (x, y) => norm(x.artist).localeCompare(norm(y.artist)) || (x.year || "").localeCompare(y.year || ""));
 
   $("#count").textContent = q
@@ -58,7 +71,7 @@ function open(id) {
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
       <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${FMT[a.kind] || "LP"}</div>
       <div class="y">📍 ${where(a)}</div>
-      ${a.last_played ? `<div class="y">Last played ${esc(a.last_played)}</div>` : ""}
+      ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}
       ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
     <ol>${tracks}</ol>`;
   $("#dlg").showModal();
@@ -83,6 +96,7 @@ fetch("catalog.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((cat) => {
     state.albums = cat.albums;
+    if (typeof loadRecent === "function") loadRecent();
     $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a> · <a href="https://db-ip.com" style="color:inherit">IP Geolocation by DB-IP</a>`;
     render();
   })
@@ -291,8 +305,8 @@ function connect() {
   es = new EventSource(API + "/events");
   clearTimeout(openTimer);
   openTimer = setTimeout(retryLater, 10000);              // no full state within 10 s: this attempt is stuck
-  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); drawNow(); drawDialogButton(); drawListenersDialog(); sseRecovered(); });
-  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); drawNow(); drawDialogButton(); drawListenersDialog(); } seen(); });
+  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); trackChanged(); drawNow(); drawDialogButton(); drawListenersDialog(); sseRecovered(); });
+  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); trackChanged(); drawNow(); drawDialogButton(); drawListenersDialog(); } seen(); });
   es.addEventListener("ping", seen);
   es.onerror = retryLater;
 }
@@ -312,3 +326,33 @@ document.addEventListener("click", (e) => {
   if (o) return open(o.dataset.open);
 });
 connect();
+
+// ---------- Recently played: composed from the turntable's RSS feed ----------
+// Each <item> names its catalog record in <vinyl:record>. Re-read on load, a few seconds after every new
+// track (vinyl-id logs the play before it announces it), and every 5 min. Last-Modified makes re-reads cheap.
+const RECENT = BASE + "/recent.rss", RSS_NS = "https://se7enmilgram.github.io/vinyl/#rss";
+let recentSig = "", lastTrack;
+async function loadRecent() {
+  try {
+    const r = await fetch(RECENT, { cache: "no-cache" });
+    if (!r.ok) return;
+    const doc = new DOMParser().parseFromString(await r.text(), "application/xml");
+    const m = new Map();
+    for (const it of doc.getElementsByTagName("item")) {
+      const id = it.getElementsByTagNameNS(RSS_NS, "record")[0]?.textContent;
+      const t = Date.parse(it.getElementsByTagName("pubDate")[0]?.textContent || "");
+      if (id && t && !(m.get(id) >= t)) m.set(id, t);
+    }
+    const sig = [...m].join();
+    if (sig === recentSig) return;
+    recentSig = sig;
+    state.recent = m;
+    if (state.sort === "recent" && state.albums.length) render();
+  } catch (e) { /* feed unreachable: catalog dates still sort */ }
+}
+function trackChanged() {
+  const k = live?.playing ? `${live.playing.artist}|${live.playing.title}` : "";
+  if (lastTrack !== undefined && k && k !== lastTrack) setTimeout(loadRecent, 3000);
+  lastTrack = k;
+}
+setInterval(loadRecent, 5 * 60000);
