@@ -1404,12 +1404,12 @@
     {
      "n": "B3",
      "title": "It’s Coming Down",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Nugget",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
