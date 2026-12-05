@@ -5,8 +5,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const FMT = { '7"': "45", '12"': '12"' };   // badge text; LPs get none
 const state = { q: "", kind: "", sort: "artist", albums: [], recent: new Map() };   // recent: id -> ms (RSS)
 
-// "Recently played" = the turntable's RSS feed (exact times, live) first; catalog.json's last_played date
-// (refreshed by the 5-min sync) covers records that have scrolled out of the feed, or a feed that's unreachable.
+// "Recently played" = the turntable's RSS feed (exact times, live) first; then last_played from plays.json
+// (live, rebuilt by the 5-min sync), else catalog.json's copy (refreshed in git about daily).
 const playedAt = (a) => state.recent.get(a.id) ?? (a.last_played ? Date.parse(a.last_played + "T00:00") : 0);
 function playedText(a) {
   const t = state.recent.get(a.id);
@@ -96,7 +96,7 @@ fetch("catalog.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((cat) => {
     state.albums = cat.albums;
-    if (typeof loadRecent === "function") loadRecent();
+    if (typeof loadRecent === "function") { loadPlays(); loadRecent(); }
     $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a> · <a href="https://db-ip.com" style="color:inherit">IP Geolocation by DB-IP</a>`;
     render();
   })
@@ -350,9 +350,29 @@ async function loadRecent() {
     if (state.sort === "recent" && state.albums.length) render();
   } catch (e) { /* feed unreachable: catalog dates still sort */ }
 }
+// Play data (last played, ♪ heard tracks) is served live (Funnel /plays.json) so plays don't need a git publish.
+// catalog.json still carries a (daily) copy, which stays the fallback when the feed is unreachable.
+let playsSig = "";
+async function loadPlays() {
+  try {
+    const r = await fetch(BASE + "/plays.json", { cache: "no-cache" });
+    if (!r.ok) return;
+    const p = await r.json(), sig = JSON.stringify(p.records);
+    if (sig === playsSig) return;
+    playsSig = sig;
+    for (const a of state.albums) {
+      const x = p.records[a.id];
+      if (!x) continue;
+      if (x.last_played && x.last_played > (a.last_played || "")) a.last_played = x.last_played;
+      if (x.ntracks === a.tracks.length) x.heard.forEach((i) => { a.tracks[i].heard = true; });
+    }
+    render();
+  } catch (e) { /* unreachable: catalog.json's copy stands */ }
+}
 function trackChanged() {
   const k = live?.playing ? `${live.playing.artist}|${live.playing.title}` : "";
   if (lastTrack !== undefined && k && k !== lastTrack) setTimeout(loadRecent, 3000);
   lastTrack = k;
 }
 setInterval(loadRecent, 5 * 60000);
+setInterval(loadPlays, 5 * 60000);

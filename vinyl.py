@@ -527,13 +527,47 @@ def export(c):
     return {"version": 1, "generated": dt.datetime.now(TZ).strftime("%Y-%m-%d"), "count": len(albums), "albums": albums}
 
 
+PLAYS = DB.parent / "plays.json"          # served live (Funnel /plays.json via vinyl-beacon); NOT in git
+PLAY_REFRESH_SECS = 24 * 3600              # play-only changes reach the pages repo at most this often
+
+
+def write_plays(cat):
+    """Play-derived fields (last played, heard tracks) for the page to overlay on catalog.json. Atomic write."""
+    recs = {}
+    for a in cat["albums"]:
+        heard = [i for i, t in enumerate(a["tracks"]) if t["heard"]]
+        if heard or a["last_played"]:
+            recs[a["id"]] = {"last_played": a["last_played"], "heard": heard, "ntracks": len(a["tracks"])}
+    body = {"version": 1, "generated": dt.datetime.now(TZ).isoformat(timespec="seconds"), "records": recs}
+    old = json.loads(PLAYS.read_text()) if PLAYS.exists() else {}
+    if old.get("records") == recs:
+        return False
+    tmp = PLAYS.with_suffix(".tmp")
+    tmp.write_text(json.dumps(body, ensure_ascii=False) + "\n")
+    os.replace(tmp, PLAYS)
+    return True
+
+
+def structure(cat):
+    """catalog.json minus everything that changes just because a record was played."""
+    return {**cat, "generated": None, "albums": [
+        {**{k: v for k, v in a.items() if k != "last_played"}, "tracks": [{k: v for k, v in t.items() if k != "heard"}
+                                                                          for t in a["tracks"]]}
+        for a in cat.get("albums", [])]}
+
+
 def publish(c, dry=False):
     cat = export(c)
     DOCS.mkdir(exist_ok=True)
+    write_plays(cat)
     path = DOCS / "catalog.json"
     old = json.loads(path.read_text()) if path.exists() else {}
     if {**old, "generated": None} == {**cat, "generated": None}:
         print("catalog unchanged; nothing to publish")
+        return False
+    plays_only = structure(old) == structure(cat)
+    if plays_only and path.exists() and time.time() - path.stat().st_mtime < PLAY_REFRESH_SECS:
+        print("only play data changed: served live via plays.json; pages repo refresh is daily")
         return False
     if dry:
         print(json.dumps(cat, indent=1)[:3000])
@@ -544,7 +578,7 @@ def publish(c, dry=False):
     if not git("status", "--porcelain", "docs").stdout.strip():
         print("no changes")
         return False
-    git("commit", "-q", "-m", f"Catalog: {cat['count']} records")
+    git("commit", "-q", "-m", f"Catalog: {cat['count']} records" + (" (daily play refresh)" if plays_only else ""))
     git("push", "-q", "origin", "main")
     try:                                    # private Forgejo mirror (chombo); never blocks publishing
         subprocess.run(["git", "-C", str(REPO), "push", "-q", "forgejo", "main"], check=True,
