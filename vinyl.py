@@ -83,7 +83,7 @@ CREATE TABLE IF NOT EXISTS records (
 
 def db():
     DB.parent.mkdir(parents=True, exist_ok=True)
-    c = sqlite3.connect(DB)
+    c = sqlite3.connect(DB, timeout=300)   # a sync can hold the write lock ~30 s (MusicBrainz); backups read it
     c.row_factory = sqlite3.Row
     c.executescript(SCHEMA)
     cols = {r[1] for r in c.execute("PRAGMA table_info(records)")}
