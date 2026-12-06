@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-05",
- "count": 281,
+ "generated": "2026-12-06",
+ "count": 282,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -6722,6 +6722,82 @@
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
   },
   {
+   "id": "discogs:21381187",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-06T14:06:17-07:00",
+   "artist": "Joy Division",
+   "title": "Live At University Of London Union February, The 8th 1980",
+   "year": "2021",
+   "cover": "covers/45-c06c485b7360.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Dead Souls",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "Glass",
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "A Means To An End",
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "Twenty Four Hours",
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "Passover",
+     "heard": true
+    },
+    {
+     "n": "A6",
+     "title": "Insight",
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "Colony",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "These Days",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Love Will Tear Us Apart",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Isolation",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "The Eternal",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Digital",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-06",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:23b29f62-6452-33d3-86a6-e38bc51f888d",
    "kind": "7\"",
    "rpm": 45,
@@ -7182,7 +7258,7 @@
     {
      "n": "D5",
      "title": "Sick Again",
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-05",
@@ -8245,30 +8321,30 @@
     {
      "n": "6",
      "title": "Just Another Fool",
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
      "title": "We Can Fly",
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "Travelin' On My Mind",
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "Bumpin' in the Voodoo",
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "Life Goes On",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": "2026-10-27",
+   "last_played": "2026-12-05",
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/f51bb1a7-446f-4319-9140-03c4d06fd4a0"
@@ -11360,80 +11436,80 @@
     {
      "n": "B1",
      "title": "Colours",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Zap!",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "The Noisy Eater",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Wildflower",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Harmony",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Live a Lifetime Love",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "Park Music",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Livin’ Underwater (Is Something Wild)",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "The Wozard of Iz",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C4",
      "title": "Over the Turnstiles",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C5",
      "title": "Sunshine",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
      "title": "Light Up",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "Kaleidoscopic Lovers",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
      "title": "Stepkids",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "Saturday Night Inside Out",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": "2026-10-31",
+   "last_played": "2026-12-05",
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e27e2c64-8e49-43d2-8468-c3b484cf11f0"
@@ -16154,7 +16230,7 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-04",
+   "last_played": "2026-12-05",
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9"
