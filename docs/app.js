@@ -6,7 +6,8 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const rpmOf = (a) => a.rpm || (a.kind === "LP" ? 33 : 45);
 const badge = (a) => rpmOf(a) === 45 ? "45" : "";
 const speed = (a) => rpmOf(a) === 45 ? "45 RPM" : "33⅓ RPM";
-const state = { q: "", rpm: "", sort: "artist", albums: [], recent: new Map() };   // recent: id -> ms (RSS)
+const state = { q: "", rpm: "", sort: "artist", visitors: false, albums: [], recent: new Map() };
+// visitor = a record a guest brought to play (not in the collection): hidden unless "Guests' records" is on.   // recent: id -> ms (RSS)
 
 // "Recently played" = the turntable's RSS feed (exact times, live) first; then last_played from plays.json
 // (live, rebuilt by the 5-min sync), else catalog.json's copy (refreshed in git about daily).
@@ -27,7 +28,7 @@ function art(a, cls = "") {
 
 function render() {
   const q = norm(state.q.trim());
-  let list = state.albums.filter((a) => !state.rpm || String(rpmOf(a)) === state.rpm);
+  let list = state.albums.filter((a) => (state.visitors || !a.visitor) && (!state.rpm || String(rpmOf(a)) === state.rpm));
   const songs = [];
   if (q) {
     list = list.filter((a) => {
@@ -51,7 +52,7 @@ function render() {
   $("#grid").innerHTML = list.map((a) => `
     <button class="rec" data-id="${esc(a.id)}">
       <div class="art">${art(a)}</div>
-      <div class="meta"><div class="t">${esc(a.title)}${badge(a) ? `<span class="badge">${badge(a)}</span>` : ""}</div>
+      <div class="meta"><div class="t">${esc(a.title)}${badge(a) ? `<span class="badge">${badge(a)}</span>` : ""}${a.visitor ? `<span class="badge">guest</span>` : ""}</div>
       <div class="a">${esc(a.artist)}</div><div class="y">${esc(a.year || "")}</div></div>
     </button>`).join("");
 }
@@ -75,7 +76,7 @@ function open(id) {
     <button class="close" aria-label="Close">×</button>
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
       <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${speed(a)}</div>
-      <div class="y">📍 ${where(a)}</div>
+      <div class="y">${a.visitor ? "👤 A guest brought this one to play: it isn't in the collection" : `📍 ${where(a)}`}</div>
       ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}
       ${a.added ? `<div class="y">Added ${esc(new Date(a.added).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }))}</div>` : ""}
       ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
@@ -88,6 +89,12 @@ document.addEventListener("click", (e) => {
   const rec = e.target.closest(".rec");
   if (rec) return open(rec.dataset.id);
   if (e.target.closest(".close") || e.target === $("#dlg")) return $("#dlg").close();
+  const vis = e.target.closest("[data-visitors]");
+  if (vis) {
+    state.visitors = !state.visitors;
+    vis.setAttribute("aria-pressed", state.visitors);
+    return render();
+  }
   const chip = e.target.closest(".chips button");
   if (chip) {
     chip.parentElement.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b === chip));
@@ -102,6 +109,9 @@ fetch("catalog.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((cat) => {
     state.albums = cat.albums;
+    const guests = cat.albums.filter((a) => a.visitor).length;
+    $("#visitors").hidden = !guests;                       // the toggle only appears once a guest record exists
+    if (guests) $("#visitors button").textContent = `Guests' records (${guests})`;
     if (typeof loadRecent === "function") { loadPlays(); loadRecent(); }
     $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a> · <a href="https://db-ip.com" style="color:inherit">IP Geolocation by DB-IP</a>`;
     render();
@@ -274,7 +284,7 @@ function drawDialogButton() {
   const slot = $("#dlg .reqslot");
   if (!slot) return;
   const id = slot.dataset.id;
-  if (!live || !live.party) { slot.innerHTML = ""; return; }
+  if (!live || !live.party || state.albums.find((x) => x.id === id)?.visitor) { slot.innerHTML = ""; return; }
   const r = live.requests.find((x) => x.id === id), v = hasVoted(id);
   slot.innerHTML = `<button class="reqbtn" data-req="${esc(id)}" ${v ? "disabled" : ""}>${
     v ? (r ? `✓ You're in (${r.votes} vote${r.votes === 1 ? "" : "s"})` : "✓ Requested") :

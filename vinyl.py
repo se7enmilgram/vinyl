@@ -95,6 +95,8 @@ def db():
         c.execute("ALTER TABLE records ADD COLUMN rpm INTEGER")
     if "added" not in cols:              # when it joined the catalog (first published); ISO with offset
         c.execute("ALTER TABLE records ADD COLUMN added TEXT")
+    if "visitor" not in cols:            # 1 = a guest brought it to play; we don't own it (hidden on the page)
+        c.execute("ALTER TABLE records ADD COLUMN visitor INTEGER NOT NULL DEFAULT 0")
     return c
 
 
@@ -533,6 +535,7 @@ def export(c):
         tracks = json.loads(r["tracks"]) or [{"n": None, "title": h} for h in heard]
         albums.append({
             "id": r["key"], "kind": r["kind"], "rpm": rpm_of(r), "added": r["added"],
+            **({"visitor": True} if r["visitor"] else {}),
             "artist": r["artist"], "title": r["title"], "year": r["year"],
             "cover": cover(r),
             "tracks": [{"n": t["n"], "title": t["title"], "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
@@ -612,7 +615,7 @@ def show_row(r, detail=False):
     tracks = json.loads(r["tracks"])
     have = f"{sum(any(same(h, t['title']) for h in heard) for t in tracks)}/{len(tracks)} tracks heard" if tracks else f"{len(heard)} heard"
     print(f"{r['id']:>4}  {r['status']:<9} {r['kind']:<3} {r['artist']} — {r['title']}"
-          f"{' (' + r['year'] + ')' if r['year'] else ''}  [{have}; last {(r['last_played'] or '')[:10]}]")
+          f"{' (' + r['year'] + ')' if r['year'] else ''}{'  [VISITOR]' if r['visitor'] else ''}  [{have}; last {(r['last_played'] or '')[:10]}]")
     if r["reason"]:
         print(f"{'':>16}auto: {r['reason']}")
     if detail:
@@ -652,6 +655,29 @@ def cmd_set(a, c, status):
         print(f"{i}: {status}" if cur.rowcount else f"{i}: no such record")
     c.commit()
 
+
+
+def cmd_visitor(a, c):
+    """Mark records a guest brought (not ours): kept for identification, hidden on the page, never requestable.
+    A pending record is confirmed at the same time, since it really was played."""
+    for i in a.ids:
+        r = c.execute("SELECT * FROM records WHERE id=?", (i,)).fetchone()
+        if not r:
+            print(f"{i}: no such record"); continue
+        c.execute("UPDATE records SET visitor=? WHERE id=?", (0 if a.off else 1, i))
+        note = ""
+        if not a.off and r["status"] != "confirmed":
+            c.execute("UPDATE records SET status='confirmed', confirmed_by='manual' WHERE id=?", (i,))
+            note = f" (was {r['status']}; now confirmed)"
+        print(f"{i}: {r['artist']} — {r['title']}: {'ours again' if a.off else 'VISITOR'}{note}")
+    c.commit()
+
+
+def cmd_visitors(a, c):
+    rows = c.execute("SELECT * FROM records WHERE visitor=1 ORDER BY added DESC").fetchall()
+    for r in rows:
+        show_row(r)
+    print(f"{len(rows)} visitor record(s)")
 
 
 def cmd_rpm(a, c):
@@ -887,6 +913,10 @@ def main():
     s.set_defaults(f=cmd_locate)
     s = sp.add_parser("kind", help='set a record format: vinyl kind ID LP|7"|12"')
     s.add_argument("id", type=int); s.add_argument("kind", choices=["LP", '7"', '12"']); s.set_defaults(f=cmd_kind)
+    s = sp.add_parser("visitor", help="mark records a guest brought (not ours): vinyl visitor ID... [--off]")
+    s.add_argument("ids", type=int, nargs="+"); s.add_argument("--off", action="store_true", help="it's ours after all")
+    s.set_defaults(f=cmd_visitor)
+    sp.add_parser("visitors", help="list visitor records").set_defaults(f=cmd_visitors)
     s = sp.add_parser("rpm", help="set a record's playing speed: vinyl rpm ID 33|45")
     s.add_argument("id", type=int); s.add_argument("rpm", type=int, choices=[33, 45]); s.set_defaults(f=cmd_rpm)
     sp.add_parser("retrack", help="re-pick tracklists after a release-selection fix").set_defaults(f=cmd_retrack)
