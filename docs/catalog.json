@@ -6,6 +6,8 @@
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "38 Special",
    "title": "Tour de Force",
    "year": "1983",
@@ -65,6 +67,8 @@
   {
    "id": "rg:89ff416f-e2af-46bb-9f92-11bbaac08329",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "A Taste of Honey",
    "title": "Boogie Oogie Oogie / World Spin",
    "year": "1978",
@@ -89,6 +93,8 @@
   {
    "id": "rg:0d27ae53-b4e6-3a55-83e2-475c29f69799",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "ABBA",
    "title": "Knowing Me, Knowing You / Happy Hawaii",
    "year": "1977",
@@ -113,6 +119,8 @@
   {
    "id": "rg:c175a817-4aed-3ad4-960c-1383184fcd35",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "ABBA",
    "title": "Take a Chance on Me / I'm a Marionette",
    "year": "1978",
@@ -137,6 +145,8 @@
   {
    "id": "rg:f30734f4-333c-344c-98e9-71174cc5ebde",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "AC/DC",
    "title": "Dirty Deeds Done Dirt Cheap",
    "year": "1976",
@@ -196,6 +206,8 @@
   {
    "id": "rg:a9b3e2a7-7aaa-4cea-a374-ed94f604df22",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Al Hudson & the Partners",
    "title": "You Can Do It / Happy Feet",
    "year": "1979",
@@ -220,6 +232,8 @@
   {
    "id": "rg:ce8dad34-2399-4a3c-8b48-bbe7b99a0f91",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Andrea True Connection",
    "title": "More, More, More (Pt. 1)",
    "year": "1976",
@@ -244,6 +258,8 @@
   {
    "id": "rg:b84d3bab-ddac-3fb2-9c5d-0772b631007b",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Anita Ward",
    "title": "Ring My Bell / If I Could Feel That Old Feeling Again",
    "year": "1979",
@@ -268,6 +284,8 @@
   {
    "id": "rg:95130ea4-73cc-38a9-8380-b5fbe2b59ac4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Arlo Guthrie",
    "title": "Alice's Restaurant",
    "year": "1967",
@@ -317,6 +335,8 @@
   {
    "id": "rg:7dedf449-ff09-3914-aed5-d7af9b5bf354",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Arlo Guthrie",
    "title": "Hobo's Lullaby",
    "year": "1972",
@@ -386,6 +406,8 @@
   {
    "id": "rg:d3fa9381-05a0-4423-a1f5-92377eccc08f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Asleep at the Wheel",
    "title": "Wheelin’ and Dealin’",
    "year": "1976",
@@ -450,6 +472,8 @@
   {
    "id": "rg:187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Barry Manilow",
    "title": "Tryin’ to Get the Feeling",
    "year": "1975",
@@ -519,6 +543,8 @@
   {
    "id": "rg:ac69cc33-c08c-4752-a9d6-3b4e526ab1f3",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Barry Manilow",
    "title": "Copacabana (At the Copa) / Somewhere in the Night",
    "year": "1978",
@@ -543,6 +569,8 @@
   {
    "id": "rg:f3cc5901-8895-3a8c-ab57-c3485e78ea93",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Bee Gees",
    "title": "Stayin' Alive / If I Can't Have You",
    "year": "1977",
@@ -567,6 +595,8 @@
   {
    "id": "rg:37f711b7-0502-3152-a52e-007aef9bcdb2",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Bee Gees",
    "title": "Too Much Heaven / Rest Your Love on Me",
    "year": "1978",
@@ -591,6 +621,8 @@
   {
    "id": "rg:2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Bee Gees",
    "title": "Tragedy / Until",
    "year": "1979",
@@ -615,6 +647,8 @@
   {
    "id": "single:billy paul|bring the family back",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Billy Paul",
    "title": "Bring the Family Back / It's Critical",
    "year": "1979",
@@ -639,6 +673,8 @@
   {
    "id": "rg:2781e862-a085-33fe-8660-9ef5c39dd9e2",
    "kind": "12\"",
+   "rpm": 45,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Blaze feat. Palmer Brown",
    "title": "Do You Remember House?",
    "year": "2002",
@@ -668,6 +704,8 @@
   {
    "id": "rg:cf3efe8c-3963-30c2-a9ba-a1b1117a5b1a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Blue Öyster Cult",
    "title": "Fire of Unknown Origin",
    "year": "1981",
@@ -727,6 +765,8 @@
   {
    "id": "rg:fb48b1dc-412f-36aa-8820-1023c08c46c6",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Bob Dylan",
    "title": "Highway 61 Revisited",
    "year": "1965",
@@ -786,6 +826,8 @@
   {
    "id": "rg:2ca28746-8987-3015-b54c-75b3aa8ca1a1",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Bob Dylan",
    "title": "Nashville Skyline",
    "year": "1969",
@@ -850,6 +892,8 @@
   {
    "id": "rg:699bebfe-b8f8-3e76-bf4d-0597910cd14d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Bob Dylan",
    "title": "Bob Dylan’s Greatest Hits, Vol. II",
    "year": "1971",
@@ -969,6 +1013,8 @@
   {
    "id": "rg:9c1b8072-eb1d-33d2-af8c-984d46e40902",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Bob Dylan",
    "title": "Blood on the Tracks",
    "year": "1975",
@@ -1033,6 +1079,8 @@
   {
    "id": "rg:c06066c5-f153-3e81-82b8-5b4d889f60d5",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Bob Wills and His Texas Playboys",
    "title": "For the Last Time",
    "year": "1974",
@@ -1167,6 +1215,8 @@
   {
    "id": "rg:e62aa9e6-43ca-3e55-b172-8ecef322d25f",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Boney M",
    "title": "Mary's Boy Child – Oh My Lord / Dancing in the Streets",
    "year": "1978",
@@ -1191,6 +1241,8 @@
   {
    "id": "rg:607925d0-5bff-3ec7-b3c8-8c93c6d8d99d",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Boney M",
    "title": "Rasputin / Never Change Lovers in the Middle of the Night",
    "year": "1978",
@@ -1215,6 +1267,8 @@
   {
    "id": "rg:1a204092-bf1d-4c30-889c-d795ad7e462a",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Boney M",
    "title": "Rivers of Babylon / Brown Girl in the Ring",
    "year": "1978",
@@ -1239,6 +1293,8 @@
   {
    "id": "rg:1a705632-bf99-4901-bee2-3334719cf6bd",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Boney M",
    "title": "Gotta Go Home / El Lute",
    "year": "1979",
@@ -1263,6 +1319,8 @@
   {
    "id": "rg:6d5e05f2-5e64-35bb-8600-c3a58ce23673",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Boz Scaggs",
    "title": "Silk Degrees",
    "year": "1976",
@@ -1327,6 +1385,8 @@
   {
    "id": "single:buddy miles|them changes",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:46:44Z",
    "artist": "Buddy Miles",
    "title": "Them Changes / The Way I Feel Tonight",
    "year": null,
@@ -1351,6 +1411,8 @@
   {
    "id": "rg:3bd5a388-774f-3b47-b3f8-5b3463cbcb13",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-04T19:19:14Z",
    "artist": "CAKE",
    "title": "Fashion Nugget",
    "year": "1996",
@@ -1435,6 +1497,8 @@
   {
    "id": "rg:ba57a465-b9ab-37b7-91c1-4b5d308524e7",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Carl Carlton",
    "title": "She's a Bad Mama Jama (She's Built, She's Stacked) / This Feeling's Rated X-Tra",
    "year": "1981",
@@ -1459,6 +1523,8 @@
   {
    "id": "rg:e1215ac9-8513-4f5d-a3c3-a14f0651c038",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Carl Douglas",
    "title": "Kung Fu Fighting / Gamblin' Man",
    "year": "1974",
@@ -1483,6 +1549,8 @@
   {
    "id": "rg:db4de86c-a9fd-4051-a15a-f5a357d2cc70",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Carl Douglas",
    "title": "Kung Fu Fighting / Gamblin’ Man",
    "year": "1974",
@@ -1507,6 +1575,8 @@
   {
    "id": "rg:418678e7-2807-3bed-a305-11b4181e533e",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Cat Stevens",
    "title": "Tea for the Tillerman",
    "year": "1970",
@@ -1576,6 +1646,8 @@
   {
    "id": "rg:412367b1-736e-3cce-8e86-6f8bc067be98",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Cat Stevens",
    "title": "Teaser and the Firecat",
    "year": "1971",
@@ -1640,6 +1712,8 @@
   {
    "id": "rg:70b1a098-51b5-3647-939e-84662aa1bf59",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Cat Stevens",
    "title": "Catch Bull at Four",
    "year": "1972",
@@ -1704,6 +1778,8 @@
   {
    "id": "rg:f718b53e-5dda-4dfc-bfb3-9bbe1cb97bbd",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:19:19Z",
    "artist": "Cerrone",
    "title": "The Best of Cerrone",
    "year": "2021",
@@ -1813,6 +1889,8 @@
   {
    "id": "rg:3557b8a2-6652-4bcb-8eba-acedd291c42d",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Champs Boys",
    "title": "Tubular Bells / Fleur",
    "year": "1976",
@@ -1837,6 +1915,8 @@
   {
    "id": "single:chic|everybody dance",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Chic",
    "title": "Everybody Dance / You Can Get By",
    "year": "1978",
@@ -1861,6 +1941,8 @@
   {
    "id": "rg:64310585-7ca3-418d-8123-4caee2779124",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Chic",
    "title": "I Want Your Love / (Funny) Bone",
    "year": "1978",
@@ -1885,6 +1967,8 @@
   {
    "id": "rg:a8187372-cdb3-3988-8923-619923f2d246",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Climax Blues Band",
    "title": "Gold Plated",
    "year": "1976",
@@ -1939,6 +2023,8 @@
   {
    "id": "rg:abbeeaed-40dc-32ae-9c9f-2dfcc8eddfc3",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T04:48:04Z",
    "artist": "Coil",
    "title": "Love's Secret Domain",
    "year": "1991",
@@ -2068,6 +2154,8 @@
   {
    "id": "rg:18da723e-aaac-3580-8076-f12dbe15081d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Connie Francis",
    "title": "Christmas in My Heart",
    "year": "1959",
@@ -2147,6 +2235,8 @@
   {
    "id": "rg:ef3bb050-a737-4736-8648-97583d888158",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Conway Twitty & Loretta Lynn",
    "title": "Louisiana Woman, Mississippi Man",
    "year": "1973",
@@ -2216,6 +2306,8 @@
   {
    "id": "rg:e6d2293c-5d19-40c7-b21a-3eacbbfbb705",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Conway Twitty & Loretta Lynn",
    "title": "Feelins’",
    "year": "1975",
@@ -2280,6 +2372,8 @@
   {
    "id": "rg:75e8d0ba-65bf-4efa-ba3f-88ff2b13c405",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Crazy Horse",
    "title": "Loose",
    "year": "1972",
@@ -2359,6 +2453,8 @@
   {
    "id": "rg:0411d11f-d310-3425-8f46-a16243d15763",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Creedence Clearwater Revival featuring John Fogerty",
    "title": "Chronicle: The 20 Greatest Hits",
    "year": "1976",
@@ -2473,6 +2569,8 @@
   {
    "id": "rg:5495ff00-06c2-3361-9284-ed729209dffc",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Crosby, Stills, Nash & Young",
    "title": "So Far",
    "year": "1974",
@@ -2542,6 +2640,8 @@
   {
    "id": "single:crown heights affair|galaxy of love",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Crown Heights Affair",
    "title": "Galaxy of Love / Cherry",
    "year": "1978",
@@ -2566,6 +2666,8 @@
   {
    "id": "rg:3983e82c-8989-4aea-bf24-800db810d663",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:19:19Z",
    "artist": "DAMAG3",
    "title": "BLiND",
    "year": "2025",
@@ -2630,6 +2732,8 @@
   {
    "id": "rg:95cc2c8a-1e35-30ff-a8e2-3f07bc02c134",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Dan Fogelberg",
    "title": "Souvenirs",
    "year": "1974",
@@ -2699,6 +2803,8 @@
   {
    "id": "rg:6854d058-0b7c-342c-a9e2-729819e11f5a",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Dan Hartman",
    "title": "Instant Replay",
    "year": "1978",
@@ -2723,6 +2829,8 @@
   {
    "id": "single:dan i|monkey chop",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Dan-I",
    "title": "Monkey Chop / Roller (Do It) Boogie",
    "year": "1979",
@@ -2747,6 +2855,8 @@
   {
    "id": "rg:bf263855-1a85-3038-91c2-881becf5fb24",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-05T19:49:34Z",
    "artist": "Das EFX",
    "title": "Dead Serious",
    "year": "1992",
@@ -2811,6 +2921,8 @@
   {
    "id": "rg:9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "David Allan Coe",
    "title": "Compass Point",
    "year": "1979",
@@ -2870,6 +2982,8 @@
   {
    "id": "rg:6c9ae3dd-32ad-472c-96be-69d0a3536261",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "David Bowie",
    "title": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
    "year": "1972",
@@ -2878,60 +2992,60 @@
     {
      "n": "A1",
      "title": "Five Years",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Soul Love",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Moonage Daydream",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Starman",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "It Ain’t Easy",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Lady Stardust",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Star",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Hang On to Yourself",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Ziggy Stardust",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Suffragette City",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Rock ’n’ Roll Suicide",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
+   "last_played": "2026-12-05",
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 8.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261"
@@ -2939,6 +3053,8 @@
   {
    "id": "rg:cc20006b-59a4-4dac-8a50-9ce7309e40b3",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Dee D. Jackson",
    "title": "Automatic Lover / Didn't Think You'd Do It",
    "year": "1978",
@@ -2963,6 +3079,8 @@
   {
    "id": "rg:ab4706d3-5e4c-4f87-a373-bf8e6de1931f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T23:41:38Z",
    "artist": "Def3",
    "title": "Small World",
    "year": "2017",
@@ -3016,12 +3134,12 @@
     {
      "n": "10",
      "title": "Prowl",
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "El Fin Del Mundo",
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
@@ -3037,6 +3155,8 @@
   {
    "id": "rg:ee122b2e-bd56-4ef9-a884-b5b2548cd8a5",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T23:41:38Z",
    "artist": "Def3 & Late Night Radio",
    "title": "Weddings & Funerals",
    "year": "2021",
@@ -3096,6 +3216,8 @@
   {
    "id": "rg:05cada21-1204-4312-8699-6002f113f0df",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Detroit Spinners",
    "title": "Medley: Cupid / I've Loved You for a Long Time / Pipedream",
    "year": "1980",
@@ -3120,6 +3242,8 @@
   {
    "id": "rg:e13af55a-84e8-31d5-a4cd-f5681616235b",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:34:53Z",
    "artist": "Dolly Parton",
    "title": "Jolene",
    "year": "1974",
@@ -3184,6 +3308,8 @@
   {
    "id": "rg:f38880ec-e8ac-4b2e-8293-f289e4be31fd",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-05T20:49:07Z",
    "artist": "Dolly Parton",
    "title": "A Holly Dolly Christmas",
    "year": "2020",
@@ -3258,6 +3384,8 @@
   {
    "id": "rg:f58199d9-1c73-4922-900c-8e258ee022c7",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:34:53Z",
    "artist": "Dolly Parton",
    "title": "Rockstar",
    "year": "2023",
@@ -3422,6 +3550,8 @@
   {
    "id": "rg:b0866510-7c36-32ed-a03a-f71798ece1ed",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Donna Summer",
    "title": "Love to Love You Baby",
    "year": "1975",
@@ -3466,6 +3596,8 @@
   {
    "id": "rg:5059e0c2-ac7d-4317-a859-ea81a0d0f43a",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Donna Summer",
    "title": "I Feel Love / Can't We Just Sit Down (And Talk It Over)",
    "year": "1977",
@@ -3490,6 +3622,8 @@
   {
    "id": "single:dorothy moore|i believe you",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Dorothy Moore",
    "title": "I Believe You / Love Me",
    "year": "1977",
@@ -3514,6 +3648,8 @@
   {
    "id": "rg:73aa0699-f10c-43a4-b43b-6732a515866e",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Earth, Wind & Fire",
    "title": "Shining Star / Yearnin' Learnin'",
    "year": "1975",
@@ -3538,6 +3674,8 @@
   {
    "id": "rg:7ab7f66b-1217-4369-b000-8d2bbdc7ff41",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Earth, Wind & Fire",
    "title": "Fantasy / Be Ever Wonderful",
    "year": "1977",
@@ -3562,6 +3700,8 @@
   {
    "id": "rg:cf2edded-6c1f-4894-bc07-de83c2030562",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Earth, Wind & Fire",
    "title": "Serpentine Fire",
    "year": "1977",
@@ -3586,6 +3726,8 @@
   {
    "id": "rg:db82fb52-f246-36dc-910a-ba709ed22dea",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Earth, Wind & Fire",
    "title": "September / Can't Hide Love",
    "year": "1978",
@@ -3610,6 +3752,8 @@
   {
    "id": "rg:a7a31779-ea19-4aac-b117-a49abae4301f",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Earth, Wind & Fire",
    "title": "Let's Groove",
    "year": "1981",
@@ -3634,6 +3778,8 @@
   {
    "id": "rg:32985b9f-6e29-4180-8416-af34c66c3bc5",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Earth, Wind & Fire with The Emotions",
    "title": "Boogie Wonderland",
    "year": "1979",
@@ -3658,6 +3804,8 @@
   {
    "id": "rg:75fc9859-b9d5-4b12-85de-ddcd79e74198",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "East L.A. Car Pool",
    "title": "Like They Say in L.A. / Linda Chicana",
    "year": "1975",
@@ -3682,6 +3830,8 @@
   {
    "id": "rg:b6e1a652-1378-4e67-9104-04e458e7d2a4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Ella Fitzgerald and The Paul Smith Quartet",
    "title": "Mack the Knife: Ella in Berlin",
    "year": "1960",
@@ -3741,6 +3891,8 @@
   {
    "id": "rg:80df0f1b-4ce7-348a-aa1b-0d31ebff111a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Elton John",
    "title": "Goodbye Yellow Brick Road",
    "year": "1973",
@@ -3840,6 +3992,8 @@
   {
    "id": "rg:c837e1d7-c5e5-4853-b83b-291d8a235fb8",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Eruption",
    "title": "I Can't Stand the Rain / Be Yourself",
    "year": "1977",
@@ -3864,6 +4018,8 @@
   {
    "id": "rg:736e4474-91a8-4063-a579-d96f2d9a71b3",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "FDEL",
    "title": "How Lucky Am I (feat. Lyrics Born) / Superstar (feat. Lightheaded)",
    "year": "2015",
@@ -3898,6 +4054,8 @@
   {
    "id": "rg:6b5d9bf1-f496-34b5-9488-7df2533d6208",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T04:48:04Z",
    "artist": "Fleetwood Mac",
    "title": "Fleetwood Mac",
    "year": "1975",
@@ -3967,6 +4125,8 @@
   {
    "id": "rg:416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Fleetwood Mac",
    "title": "Rumours",
    "year": "1977",
@@ -4036,6 +4196,8 @@
   {
    "id": "rg:7601dfa7-ecb9-33f6-a004-1a12fe72a1f2",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Foghat",
    "title": "Live",
    "year": "1977",
@@ -4080,6 +4242,8 @@
   {
    "id": "rg:1833c951-a01f-3b37-9b37-15e180e69bc8",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Foreigner",
    "title": "Double Vision",
    "year": "1978",
@@ -4144,6 +4308,8 @@
   {
    "id": "rg:1e5f923a-006f-43f5-bfd0-6254fe27c1aa",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Four Tops",
    "title": "Keeper of the Castle / Jubilee With Soul",
    "year": "1972",
@@ -4168,6 +4334,8 @@
   {
    "id": "rg:32bedf9b-b7cc-3dd7-8836-b2a913245c28",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Frank Sinatra with Billy May and His Orchestra",
    "title": "Come Dance With Me!",
    "year": "1959",
@@ -4242,6 +4410,8 @@
   {
    "id": "rg:e6cf268d-7212-48aa-a9fb-9251ee768a32",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Frankie Laine",
    "title": "Call of the Wild",
    "year": null,
@@ -4276,6 +4446,8 @@
   {
    "id": "rg:f3f67720-4dc2-3705-9a02-6ebdb447d2cb",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Frankie Laine",
    "title": "Frankie Laine's Greatest Hits",
    "year": "1958",
@@ -4350,6 +4522,8 @@
   {
    "id": "rg:723f1ee5-790b-4e2e-9252-2db26b81c7e9",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Frankie Laine",
    "title": "Hell Bent for Leather",
    "year": "1961",
@@ -4424,6 +4598,8 @@
   {
    "id": "rg:9f83fa77-e307-4653-8449-235e2fbc3601",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Gary's Gang",
    "title": "Let's Lovedance Tonight / Showtime",
    "year": "1979",
@@ -4448,6 +4624,8 @@
   {
    "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Gloria Gaynor",
    "title": "Reach Out I'll Be There / Searchin'",
    "year": "1975",
@@ -4472,6 +4650,8 @@
   {
    "id": "rg:36febd65-206c-3f98-b6d5-f790ef8e313a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Grace Slick",
    "title": "Manhole",
    "year": "1974",
@@ -4516,6 +4696,8 @@
   {
    "id": "rg:3db65123-ad4f-42b9-b789-ad86740fb326",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "GRiZ",
    "title": "Good Will Prevail",
    "year": "2016",
@@ -4524,70 +4706,70 @@
     {
      "n": "1",
      "title": "Wicked",
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "Can't Hold Me Down",
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "My Friends and I",
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
      "title": "I Don't Mind",
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
      "title": "Good Times Roll",
-     "heard": false
+     "heard": true
     },
     {
      "n": "6",
      "title": "Feelin' Fine",
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
      "title": "PS GFY",
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "What We've Become",
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "If There Ever Comes a Day",
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "Rather Be Free",
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "Gotta Push On",
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
      "title": "Before I Go",
-     "heard": false
+     "heard": true
     },
     {
      "n": "13",
      "title": "Driftin'",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
+   "last_played": "2026-12-05",
    "shelf": "Metal rack — newer records",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3db65123-ad4f-42b9-b789-ad86740fb326"
@@ -4595,6 +4777,8 @@
   {
    "id": "rg:7f88d56f-b24d-4db6-a5cc-3660a0e54757",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Hank Williams",
    "title": "24 Of Hank Williams’ Greatest Hits",
    "year": "1970",
@@ -4729,6 +4913,8 @@
   {
    "id": "rg:00ad370a-6a17-3036-a852-58b372a455b2",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Harry Belafonte",
    "title": "Jump Up Calypso",
    "year": "1961",
@@ -4803,6 +4989,8 @@
   {
    "id": "rg:2ece6f20-db6e-39b3-a370-28e6011cddcf",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Heart",
    "title": "Little Queen",
    "year": "1977",
@@ -4867,6 +5055,8 @@
   {
    "id": "rg:b8f45c04-5a39-40cb-8b2d-98202d54bae2",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Heatwave",
    "title": "Boogie Nights / All You Do Is Dial",
    "year": "1976",
@@ -4891,6 +5081,8 @@
   {
    "id": "rg:e4948903-1c05-419e-b110-de87fa09b0d1",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Henry Mancini and His Orchestra",
    "title": "The Versatile Henry Mancini and His Orchestra",
    "year": "1959",
@@ -4965,6 +5157,8 @@
   {
    "id": "rg:e8b3fe0b-7eb9-3888-9ced-49f48ea1a873",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Hot Chocolate",
    "title": "Cheri Babe / Sexy Lady",
    "year": "1974",
@@ -4989,6 +5183,8 @@
   {
    "id": "rg:6f1d53f0-5425-3231-92d6-bc1bf2c37595",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Hot Chocolate",
    "title": "You Sexy Thing / A Warm Smile",
    "year": "1975",
@@ -5013,6 +5209,8 @@
   {
    "id": "rg:785bd42d-d624-42a2-a7de-d269ad2c4e0f",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Hot Chocolate",
    "title": "I'll Put You Together Again / West End of Park Lane",
    "year": "1978",
@@ -5037,6 +5235,8 @@
   {
    "id": "rg:cb02a4a7-3ba3-330a-a61b-c3f73ca6e017",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Hot Tuna",
    "title": "Burgers",
    "year": "1972",
@@ -5096,6 +5296,8 @@
   {
    "id": "rg:2693a184-c0ef-4a7c-b0ef-d97317e520f4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Hugo & Luigi with Their Children’s Chorus",
    "title": "The Sound of Children",
    "year": "1960",
@@ -5170,6 +5372,8 @@
   {
    "id": "rg:1f83ade1-addc-3ca6-b3f6-1c45df676f3a",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Ian Dury and the Blockheads",
    "title": "Reasons to Be Cheerful, Part 3 / Common as Muck",
    "year": "1979",
@@ -5194,6 +5398,8 @@
   {
    "id": "rg:d43258b0-7f86-40f7-aeee-83b8ae4a0b3a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jack Jones",
    "title": "Where Love Has Gone",
    "year": null,
@@ -5268,6 +5474,8 @@
   {
    "id": "rg:ac41c72a-7b6a-3822-9384-d4972123490f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jackson Browne",
    "title": "The Pretender",
    "year": "1976",
@@ -5322,6 +5530,8 @@
   {
    "id": "rg:a3a2756d-93b4-37c6-8b82-513070ef58d6",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "James Taylor",
    "title": "Sweet Baby James",
    "year": "1970",
@@ -5391,6 +5601,8 @@
   {
    "id": "rg:9759904a-6c67-3979-9f96-3788963f7f37",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "James Taylor",
    "title": "Mud Slide Slim and the Blue Horizon",
    "year": "1971",
@@ -5470,6 +5682,8 @@
   {
    "id": "rg:8f875bf3-65b4-342f-86a6-61b5bc7fdf94",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Janis Joplin",
    "title": "Janis Joplin’s Greatest Hits",
    "year": "1973",
@@ -5534,6 +5748,8 @@
   {
    "id": "rg:cfa2ef64-93b2-3c18-96b8-8b446d5262dc",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jeff Beck Group",
    "title": "Rough and Ready",
    "year": "1971",
@@ -5583,6 +5799,8 @@
   {
    "id": "rg:e6440cd2-5e8e-367d-bc49-cc042b5ef524",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jefferson Airplane",
    "title": "Surrealistic Pillow",
    "year": "1967",
@@ -5652,6 +5870,8 @@
   {
    "id": "rg:6c61d88e-4521-3c76-b30c-949d9dce9ea4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jefferson Airplane",
    "title": "Thirty Seconds Over Winterland",
    "year": "1973",
@@ -5701,6 +5921,8 @@
   {
    "id": "rg:a0da3cf2-d87a-374d-aa9a-07630822cea3",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jefferson Starship",
    "title": "Spitfire",
    "year": "1976",
@@ -5760,6 +5982,8 @@
   {
    "id": "rg:9876b182-fc23-4f19-ba29-0732aeca4e5d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Jim Reeves",
    "title": "The Intimate Jim Reeves",
    "year": "1960",
@@ -5834,6 +6058,8 @@
   {
    "id": "rg:006190c7-69cb-4bd1-8f78-4e4d97000fe4",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Jimmy Ruffin",
    "title": "Tell Me What You Want / Going Home",
    "year": "1974",
@@ -5858,6 +6084,8 @@
   {
    "id": "rg:59941a1a-3551-32a6-a1d6-4057ad5f0c27",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "John Miles",
    "title": "Music / Putting My New Song Together",
    "year": "1976",
@@ -5882,6 +6110,8 @@
   {
    "id": "rg:ca43d00b-4a01-3008-b457-b8188b758f8c",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "John Paul Young",
    "title": "Love Is in the Air / Won't Let This Feeling Go By",
    "year": "1977",
@@ -5906,6 +6136,8 @@
   {
    "id": "rg:39e2e75e-03b5-3428-a856-84c4c2c639a4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "John Prine",
    "title": "Sweet Revenge",
    "year": "1973",
@@ -5980,6 +6212,8 @@
   {
    "id": "rg:057ac0a7-ead4-4c4a-a950-b82608db70bf",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "John Travolta & Olivia Newton-John",
    "title": "Summer Nights / Rock 'n' Roll Party Queen",
    "year": "1978",
@@ -6004,6 +6238,8 @@
   {
    "id": "rg:cddab6fa-4c6a-404e-a78f-2e996fe53d40",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T04:48:04Z",
    "artist": "Johnny Blue Skies",
    "title": "Mutiny After Midnight",
    "year": "2026",
@@ -6063,6 +6299,8 @@
   {
    "id": "rg:5bf1dbe0-0d63-36ae-a3bb-8bd6172ce54b",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Johnny Cash",
    "title": "Ring of Fire: The Best of Johnny Cash",
    "year": "1963",
@@ -6137,6 +6375,8 @@
   {
    "id": "rg:c9bdc207-1ba2-3f76-9a9f-4e77ffd82d92",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Johnny Paycheck",
    "title": "11 Months and 29 Days / Slide Off of Your Satin Sheets",
    "year": "2006",
@@ -6276,6 +6516,8 @@
   {
    "id": "rg:a9c587b2-ce61-4fe3-9252-86c0c0367484",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Johnny Western",
    "title": "Have Gun, Will Travel",
    "year": "1962",
@@ -6350,6 +6592,8 @@
   {
    "id": "rg:77460a4d-7800-3eac-9446-ba6fde5a8553",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Joni Mitchell",
    "title": "Don Juan’s Reckless Daughter",
    "year": "1977",
@@ -6414,6 +6658,8 @@
   {
    "id": "rg:89ed7ed6-4292-3892-b0de-c9c27005c08d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Journey",
    "title": "Escape",
    "year": "1981",
@@ -6478,6 +6724,8 @@
   {
    "id": "rg:23b29f62-6452-33d3-86a6-e38bc51f888d",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "KC & the Sunshine Band",
    "title": "Get Down Tonight / You Don't Know",
    "year": "1975",
@@ -6502,6 +6750,8 @@
   {
    "id": "rg:a1374867-00a6-3a09-854c-e7eb614298e7",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "KC & the Sunshine Band",
    "title": "(Shake, Shake, Shake) Shake Your Booty / Boogie Shoes",
    "year": "1976",
@@ -6526,6 +6776,8 @@
   {
    "id": "rg:dac553a2-f49d-3b3a-b5ad-0164c0a58299",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Kenny Rogers",
    "title": "Gideon",
    "year": "1980",
@@ -6600,6 +6852,8 @@
   {
    "id": "rg:d88a20fe-80ea-33b0-a246-0413b77f4167",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Kenny Rogers & Dolly Parton",
    "title": "Once Upon a Christmas",
    "year": "1984",
@@ -6664,6 +6918,8 @@
   {
    "id": "rg:6c85ffba-ee47-3db3-a719-c0315c84b49b",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Kool & the Gang",
    "title": "Celebration / Morning Star",
    "year": "1980",
@@ -6688,6 +6944,8 @@
   {
    "id": "single:la belle epoque|black is black",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "La Belle Epoque",
    "title": "Black Is Black",
    "year": "1977",
@@ -6712,6 +6970,8 @@
   {
    "id": "rg:a995c966-a779-4b73-9000-5aebc1f28f73",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Lead Belly",
    "title": "The Legendary Leadbelly",
    "year": "1973",
@@ -6776,6 +7036,8 @@
   {
    "id": "rg:53f80f76-f8af-3558-bfd5-e7221e055c75",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Led Zeppelin",
    "title": "Led Zeppelin III",
    "year": "1970",
@@ -6840,6 +7102,8 @@
   {
    "id": "rg:42f8acce-90fc-3471-a4cd-ace1ab816276",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Led Zeppelin",
    "title": "Presence",
    "year": "1976",
@@ -6889,6 +7153,8 @@
   {
    "id": "rg:ce0cca72-d865-30b9-9667-47241049fd18",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Led Zeppelin",
    "title": "The Song Remains the Same",
    "year": "1976",
@@ -6948,6 +7214,8 @@
   {
    "id": "rg:2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:19:19Z",
    "artist": "Led Zeppelin",
    "title": "In Through the Out Door",
    "year": "1979",
@@ -6997,6 +7265,8 @@
   {
    "id": "rg:61de0438-6c34-363f-904e-b4d6267c79b9",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Led Zeppelin",
    "title": "Coda",
    "year": "1982",
@@ -7051,6 +7321,8 @@
   {
    "id": "rg:7ee37114-7e03-4533-becb-f583d2dc2f5e",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Lester Flatt & Nashville Grass",
    "title": "A Living Legend",
    "year": "1976",
@@ -7165,6 +7437,8 @@
   {
    "id": "rg:75874ccb-ab3e-3f58-bb11-096ec50a4711",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Linda Ronstadt",
    "title": "Silk Purse",
    "year": "1970",
@@ -7229,6 +7503,8 @@
   {
    "id": "rg:3a84d6fc-75d4-35aa-9288-51651acf2276",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Little Feat",
    "title": "Waiting for Columbus",
    "year": "1978",
@@ -7328,6 +7604,8 @@
   {
    "id": "rg:2efe5386-c16f-3d7c-b908-dcfde4474284",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Loggins & Messina",
    "title": "The Best of Friends",
    "year": "1976",
@@ -7392,6 +7670,8 @@
   {
    "id": "single:lou rawls|youll never find another love like mine",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Lou Rawls",
    "title": "You'll Never Find Another Love Like Mine / Let's Fall in Love All Over Again",
    "year": "1976",
@@ -7416,6 +7696,8 @@
   {
    "id": "rg:d4e71ed8-a7fe-3a44-9047-317ef789fd24",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Lou Reed",
    "title": "Rock n Roll Animal",
    "year": "1974",
@@ -7455,6 +7737,8 @@
   {
    "id": "rg:696e960f-b7b0-4d7e-b535-b86c702c6d94",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Love Unlimited",
    "title": "Walkin' in the Rain with the One I Love / I Should Have Known",
    "year": "1972",
@@ -7479,6 +7763,8 @@
   {
    "id": "rg:1d47216b-7c68-4a10-97b7-d9a21ca14845",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Love Unlimited",
    "title": "It May Be Winter Outside (But in My Heart It's Spring) / I Love You So, Never Gonna Let You Go",
    "year": "1974",
@@ -7503,6 +7789,8 @@
   {
    "id": "rg:261b884c-b560-4cb1-bc3c-de192a3d6f69",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Luciano Pavarotti, Kurt Herbert Adler, National Philharmonic",
    "title": "O Holy Night",
    "year": "1976",
@@ -7562,6 +7850,8 @@
   {
    "id": "rg:37f8e934-8e95-41ef-b73e-35eedec522a2",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Lyrics Born",
    "title": "Quite a Life",
    "year": "2018",
@@ -7631,6 +7921,8 @@
   {
    "id": "rg:e52282d9-3b38-420e-bf3c-9d911ffde3e1",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T04:48:04Z",
    "artist": "Lyrics Born",
    "title": "Goodbye, Sticky Rice",
    "year": "2024",
@@ -7695,6 +7987,8 @@
   {
    "id": "single:manhattans|hurt",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Manhattans",
    "title": "Hurt / We'll Have Forever to Love",
    "year": "1976",
@@ -7719,6 +8013,8 @@
   {
    "id": "rg:f51bb1a7-446f-4319-9140-03c4d06fd4a0",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T05:47:43Z",
    "artist": "Manic Focus",
    "title": "Cerebral Eclipse",
    "year": "2014",
@@ -7783,6 +8079,8 @@
   {
    "id": "rg:820a1cef-8fbc-332a-b553-a8c7eeaa2e86",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Mankind",
    "title": "Dr. Who / Time Traveller",
    "year": "1978",
@@ -7807,6 +8105,8 @@
   {
    "id": "rg:81e9ea0b-e334-35b3-9d10-f9a5f8bea5ae",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Marty Robbins",
    "title": "Gunfighter Ballads and Trail Songs",
    "year": "1959",
@@ -7881,6 +8181,8 @@
   {
    "id": "rg:8adbf736-9f1e-4673-b683-81818f007012",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Marty Robbins",
    "title": "More Greatest Hits",
    "year": "1961",
@@ -7955,6 +8257,8 @@
   {
    "id": "rg:06d15f53-80f2-46f3-a484-d46d02a09745",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Marvin Gaye",
    "title": "Let's Get It On / I Wish It Would Rain",
    "year": "1973",
@@ -7979,6 +8283,8 @@
   {
    "id": "rg:a2caf0c2-7036-424c-9fc5-0135a212b162",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Marvin Gaye",
    "title": "Got to Give It Up (Pt. I)",
    "year": "1977",
@@ -8003,6 +8309,8 @@
   {
    "id": "rg:c9bff180-434f-3c93-aba5-ff579e3976aa",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Men at Work",
    "title": "Business As Usual",
    "year": "1981",
@@ -8067,6 +8375,8 @@
   {
    "id": "rg:18d51564-cdad-48ee-93d6-2dd187eab890",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Merle Haggard",
    "title": "Okie From Muskogee",
    "year": "1971",
@@ -8111,6 +8421,8 @@
   {
    "id": "rg:eb38ac21-b7a8-3c84-b69a-120b3e0d4356",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Merle Haggard & The Strangers",
    "title": "The Roots of My Raising",
    "year": "1976",
@@ -8175,6 +8487,8 @@
   {
    "id": "rg:a1a326ec-2200-3ae8-94ad-afa02219e0e8",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Michael Jackson",
    "title": "Rock With You / Working Day and Night",
    "year": "1979",
@@ -8199,6 +8513,8 @@
   {
    "id": "rg:f32fab67-77dd-3937-addc-9062e28e4c37",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Michael Jackson",
    "title": "Thriller",
    "year": "1982",
@@ -8258,6 +8574,8 @@
   {
    "id": "rg:22fc8d45-6802-46f8-8a78-6ae823a9ed92",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Michael Jackson",
    "title": "14 Greatest Hits With the Jackson 5",
    "year": "1983",
@@ -8342,6 +8660,8 @@
   {
    "id": "rg:158c4cb7-cc81-3778-991d-5654d738e50a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T04:48:04Z",
    "artist": "Mirah",
    "title": "You Think It's Like This but Really It's Like This",
    "year": "2000",
@@ -8436,6 +8756,8 @@
   {
    "id": "rg:bd6d88d5-c959-38aa-92e2-cbffd469a049",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Molly Hatchet",
    "title": "Molly Hatchet",
    "year": "1978",
@@ -8495,6 +8817,8 @@
   {
    "id": "rg:17c86f9c-f12d-4c45-a9e7-cd7331fb0602",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Mountain",
    "title": "Twin Peaks",
    "year": "1974",
@@ -8559,6 +8883,8 @@
   {
    "id": "rg:6a203ff2-595a-3215-93e8-4d10f49dff5f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Muddy Waters",
    "title": "I’m Ready",
    "year": "1978",
@@ -8618,6 +8944,8 @@
   {
    "id": "rg:b25419cf-71bf-3a54-8cd4-2161c61056a0",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Neil Young",
    "title": "Harvest",
    "year": "1972",
@@ -8682,6 +9010,8 @@
   {
    "id": "rg:a7b29384-fc3f-3e12-80a7-d01173004dde",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "New Riders of the Purple Sage",
    "title": "The Best of New Riders of the Purple Sage",
    "year": "1987",
@@ -8746,6 +9076,8 @@
   {
    "id": "rg:fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Odyssey",
    "title": "Native New Yorker / Ever Lovin' Sam",
    "year": "1977",
@@ -8770,6 +9102,8 @@
   {
    "id": "rg:99cc4789-b12d-354d-adf5-1dc8e9130f6d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Om",
    "title": "Variations on a Theme",
    "year": "2005",
@@ -8799,6 +9133,8 @@
   {
    "id": "rg:fa40eee0-5e14-35e5-9454-47bfb6377320",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Om",
    "title": "Conference of the Birds",
    "year": "2006",
@@ -8823,6 +9159,8 @@
   {
    "id": "single:page three|hold on to love",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Page Three",
    "title": "Hold On to Love / Oh My Baby",
    "year": "1977",
@@ -8847,6 +9185,8 @@
   {
    "id": "rg:d2f108a7-0614-35e8-922f-4d8d5ebc5d93",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Pat Benatar",
    "title": "Crimes of Passion",
    "year": "1980",
@@ -8911,6 +9251,8 @@
   {
    "id": "rg:2ad85f5f-7625-4484-bdb5-686d559bc46e",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Patrick Juvet",
    "title": "I Love America / Got a Feeling",
    "year": "1978",
@@ -8935,6 +9277,8 @@
   {
    "id": "rg:63b88b90-71f4-3ca9-86a4-3de315734e13",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Procol Harum",
    "title": "Shine On Brightly",
    "year": "1968",
@@ -8984,6 +9328,8 @@
   {
    "id": "rg:9532683a-233c-3ea7-a467-f61e0f67f3a5",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Pure Prairie League",
    "title": "Two Lane Highway",
    "year": "1975",
@@ -9053,6 +9399,8 @@
   {
    "id": "rg:c192ea46-7377-34f0-b332-dd9810edd560",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Queen",
    "title": "Jazz",
    "year": "1978",
@@ -9132,6 +9480,8 @@
   {
    "id": "rg:75702ddf-a46c-3cac-bace-0a466eb3c37c",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Queen",
    "title": "The Game",
    "year": "1980",
@@ -9196,6 +9546,8 @@
   {
    "id": "rg:cfa15015-50a8-31e3-b559-bb6a75367025",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Ray Wylie Hubbard & The Cowboy Twinkies",
    "title": "Ray Wylie Hubbard & The Cowboy Twinkies",
    "year": "1975",
@@ -9260,6 +9612,8 @@
   {
    "id": "rg:abede259-3471-4a45-9054-f1b48a1ce487",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Raydio",
    "title": "You Can't Change That / Me",
    "year": "1979",
@@ -9284,6 +9638,8 @@
   {
    "id": "rg:ebafce35-df95-4b8c-aa89-a1f37b17e460",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Rick James",
    "title": "Super Freak (Part 1)",
    "year": "1981",
@@ -9308,6 +9664,8 @@
   {
    "id": "single:roberta kelly|trouble maker",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Roberta Kelly",
    "title": "Trouble-Maker / Think I'm Gonna Break Someone's Heart Tonight",
    "year": "1976",
@@ -9332,6 +9690,8 @@
   {
    "id": "rg:4993edc8-cc25-3e7d-9ec5-51280c337fec",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Roger McGuinn",
    "title": "Thunderbyrd",
    "year": "1977",
@@ -9391,6 +9751,8 @@
   {
    "id": "rg:de0fd880-7f91-4c2c-a01e-921707da8edb",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Rose Royce",
    "title": "Car Wash / Water",
    "year": "1976",
@@ -9415,6 +9777,8 @@
   {
    "id": "rg:bedfe7bd-cf13-3b58-9121-ea3c28821d08",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Rose Royce",
    "title": "Wishing on a Star / Funk Factory",
    "year": "1977",
@@ -9439,6 +9803,8 @@
   {
    "id": "rg:98fe95f7-f869-4490-abae-0372e6c5e603",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Rose Royce",
    "title": "Is It Love You're After / You Can't Run From Yourself",
    "year": "1979",
@@ -9463,6 +9829,8 @@
   {
    "id": "single:rufus|tell me something good",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:46:44Z",
    "artist": "Rufus",
    "title": "Tell Me Something Good / Smokin' Room",
    "year": "1974",
@@ -9487,6 +9855,8 @@
   {
    "id": "rg:9dca969b-6660-44d3-a56d-981ad38202e4",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Samantha Sang",
    "title": "Emotions / When Love Is Gone",
    "year": "1977",
@@ -9511,6 +9881,8 @@
   {
    "id": "rg:ea8ee7e6-297a-33ab-bbee-803c6f4785e4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Santana",
    "title": "Santana’s Greatest Hits",
    "year": "1974",
@@ -9575,6 +9947,8 @@
   {
    "id": "rg:63a36b5d-ab1c-499c-b236-f9015b35e2e4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:47:46Z",
    "artist": "Scene Queen",
    "title": "Bimbocore",
    "year": "2022",
@@ -9624,6 +9998,8 @@
   {
    "id": "single:second hand audio|dance to the beat",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:46:44Z",
    "artist": "Second Hand Audio",
    "title": "Dance to the Beat / Treacherous Love",
    "year": null,
@@ -9648,6 +10024,8 @@
   {
    "id": "rg:ff016440-1dce-37a0-90ae-3fd74fd64225",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Shirley & Company",
    "title": "Shame, Shame, Shame / More \"Shame\"",
    "year": "1975",
@@ -9672,6 +10050,8 @@
   {
    "id": "rg:499a8142-b8a7-3ab1-a3db-641a41860afb",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Simon & Garfunkel",
    "title": "Sounds of Silence",
    "year": "1966",
@@ -9741,6 +10121,8 @@
   {
    "id": "rg:9311be15-c401-43fa-aa98-1b6e7bb5c78b",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Sister Sledge",
    "title": "He's the Greatest Dancer / Somebody Loves Me",
    "year": "1978",
@@ -9765,6 +10147,8 @@
   {
    "id": "rg:6351ac1d-26ac-4c7a-8cfe-2e69a62003f2",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Sister Sledge",
    "title": "We Are Family / Easier to Love",
    "year": "1979",
@@ -9789,6 +10173,8 @@
   {
    "id": "rg:09da6e7c-516f-4472-a681-9f429668f67c",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Stacy Lattisaw",
    "title": "Jump to the Beat / You Don't Love Me Anymore",
    "year": "1980",
@@ -9813,6 +10199,8 @@
   {
    "id": "rg:8588c5a5-b491-37a4-8d51-2227346a072e",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Steely Dan",
    "title": "Aja",
    "year": "1977",
@@ -9862,6 +10250,8 @@
   {
    "id": "rg:03cf0b3d-48f1-3b04-a3be-5e4d5b7dcae2",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Steve Miller Band",
    "title": "Fly Like an Eagle",
    "year": "1976",
@@ -9936,6 +10326,8 @@
   {
    "id": "rg:f1a184f6-28ef-310c-becb-59ebb6e3b3bd",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Stevie Wonder",
    "title": "Greatest Hits",
    "year": "1968",
@@ -10010,6 +10402,8 @@
   {
    "id": "rg:1e47867e-e62e-3638-a90c-4f6e111d8834",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Stevie Wonder",
    "title": "Greatest Hits, Volume 2",
    "year": "1991",
@@ -10084,6 +10478,8 @@
   {
    "id": "rg:05ced530-5077-3a59-9c27-e2d9fe497598",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Stray Cats",
    "title": "Built for Speed",
    "year": "1982",
@@ -10163,6 +10559,8 @@
   {
    "id": "rg:bc33142b-e681-34bf-9d8f-13bfca1325fd",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Styx",
    "title": "Styx II",
    "year": "1973",
@@ -10217,6 +10615,8 @@
   {
    "id": "rg:efaf6489-dcd2-3b63-91a3-7b71c9d1f062",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Styx",
    "title": "Best of Styx",
    "year": "1980",
@@ -10286,6 +10686,8 @@
   {
    "id": "rg:c4689413-2d7d-41f4-8cc4-1b4f66410861",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Sylvester",
    "title": "You Make Me Feel (Mighty Real) / Was It Something I Said",
    "year": "1978",
@@ -10310,6 +10712,8 @@
   {
    "id": "single:tavares|dont take away the music",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Tavares",
    "title": "Don't Take Away the Music (Part 1)",
    "year": "1976",
@@ -10334,6 +10738,8 @@
   {
    "id": "rg:bb46777f-f2ab-347f-abc1-1f9cb1903882",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Ten Years After",
    "title": "A Space in Time",
    "year": "1971",
@@ -10398,6 +10804,8 @@
   {
    "id": "rg:422b969e-81f1-39ab-af7a-e1e9d07a7935",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Ten Years After",
    "title": "Rock & Roll Music to the World",
    "year": "1972",
@@ -10457,6 +10865,8 @@
   {
    "id": "rg:0b1189ad-0bdf-34bc-89e4-ff05133ec51b",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Allman Brothers Band",
    "title": "Eat a Peach",
    "year": "1972",
@@ -10521,6 +10931,8 @@
   {
    "id": "rg:fcbee4c6-70fb-3347-9497-0c67a39885fd",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Allman Brothers Band",
    "title": "Beginnings",
    "year": "1973",
@@ -10605,6 +11017,8 @@
   {
    "id": "rg:28438e4f-3710-459f-a332-a1eba9dd1f26",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Avalanches",
    "title": "Since I Left You",
    "year": "2000",
@@ -10709,6 +11123,8 @@
   {
    "id": "rg:e27e2c64-8e49-43d2-8468-c3b484cf11f0",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Avalanches",
    "title": "Wildflower",
    "year": "2016",
@@ -10828,6 +11244,8 @@
   {
    "id": "rg:ad5a6f0f-3444-4ebd-8a98-ce6dfb1bfabe",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Avalanches",
    "title": "We Will Always Love You",
    "year": "2020",
@@ -10967,6 +11385,8 @@
   {
    "id": "rg:06281c4d-112d-33b0-a25b-df63b420eae7",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "A Hard Day’s Night",
    "year": "1964",
@@ -11046,6 +11466,8 @@
   {
    "id": "rg:451e7aa4-a782-3979-9aa0-98c03a246fe9",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Something New",
    "year": "1964",
@@ -11115,6 +11537,8 @@
   {
    "id": "rg:0d44e1cb-c6e0-3453-8b68-4d2082f05421",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Help!",
    "year": "1965",
@@ -11189,6 +11613,8 @@
   {
    "id": "rg:72d15666-99a7-321e-b1f3-a3f8c09dff9f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Revolver",
    "year": "1966",
@@ -11273,6 +11699,8 @@
   {
    "id": "rg:0a4d1024-3463-3c74-8500-ea011bd5d523",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Yesterday and Today",
    "year": "1966",
@@ -11342,6 +11770,8 @@
   {
    "id": "rg:6e514645-fbee-34ac-97e0-c2120a4a5644",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Magical Mystery Tour",
    "year": "1967",
@@ -11411,6 +11841,8 @@
   {
    "id": "rg:9f7a4c28-8fa2-3113-929c-c47a9f7982c3",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Sgt. Pepper’s Lonely Hearts Club Band",
    "year": "1967",
@@ -11490,6 +11922,8 @@
   {
    "id": "rg:055be730-dcad-31bf-b550-45ba9c202aa3",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T23:41:38Z",
    "artist": "The Beatles",
    "title": "The Beatles",
    "year": "1968",
@@ -11654,6 +12088,8 @@
   {
    "id": "rg:9162580e-5df4-32de-80cc-f45a8d8a9b1d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Abbey Road",
    "year": "1969",
@@ -11753,6 +12189,8 @@
   {
    "id": "rg:4a05547f-0eb3-3eba-9e01-a9d440d4d041",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Hey Jude",
    "year": "1970",
@@ -11817,6 +12255,8 @@
   {
    "id": "rg:bff544a7-56e0-3ed6-9e0f-3b676cca9111",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Let It Be",
    "year": "1970",
@@ -11891,6 +12331,8 @@
   {
    "id": "rg:5bb120e2-fe76-33cc-a4bb-8f56f2fd3d67",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "1962–1966",
    "year": "1973",
@@ -12035,6 +12477,8 @@
   {
    "id": "rg:f2e0599e-222b-37a5-8544-2f68ce65fd66",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "1967–1970",
    "year": "1973",
@@ -12189,6 +12633,8 @@
   {
    "id": "rg:1d9963fc-5aeb-4bc2-864a-26de382089f4",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Live! at the Star-Club in Hamburg, Germany 1962",
    "year": "1977",
@@ -12338,6 +12784,8 @@
   {
    "id": "rg:6846a427-d30d-358e-a11d-c33b9f51bbcf",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Love Songs",
    "year": "1977",
@@ -12477,6 +12925,8 @@
   {
    "id": "rg:e10467b1-2a90-3923-aed6-128da4f1a8ea",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Rarities",
    "year": "1978",
@@ -12576,6 +13026,8 @@
   {
    "id": "rg:45f50e3c-a9ef-4455-a5c5-355677ae3845",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "1st Live Recordings (Volume One)",
    "year": "1979",
@@ -12655,6 +13107,8 @@
   {
    "id": "rg:4a7cdbe6-8f91-48a9-8456-f95d593c83aa",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "1st Live Recordings (Volume Two)",
    "year": "1979",
@@ -12739,6 +13193,8 @@
   {
    "id": "rg:2b07f108-6fc2-466e-a610-a79002aab1cc",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Rock ’n’ Roll Music – Volume 2",
    "year": "1980",
@@ -12823,6 +13279,8 @@
   {
    "id": "rg:38bb6153-0263-48de-af21-11a1a8479508",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Beatles",
    "title": "Rock ’n’ Roll Music, Volume 1",
    "year": "1980",
@@ -12907,6 +13365,8 @@
   {
    "id": "single:the chakachas|jungle fever",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The Chakachas",
    "title": "Jungle Fever / Cha Ka Cha",
    "year": "1972",
@@ -12931,6 +13391,8 @@
   {
    "id": "single:the chantelles|runaway",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Chantelles",
    "title": "Runaway",
    "year": "1975",
@@ -12955,6 +13417,8 @@
   {
    "id": "rg:5f917a6b-702d-39be-bedb-9ada6118638d",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Doors",
    "title": "Alive, She Cried",
    "year": "1983",
@@ -13004,6 +13468,8 @@
   {
    "id": "single:the drifters|hello happiness",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Drifters",
    "title": "Hello Happiness / I Can't Get Away From You",
    "year": "1976",
@@ -13028,6 +13494,8 @@
   {
    "id": "rg:06b788d1-0f50-4205-8b75-b5a9581e65fc",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Emotions",
    "title": "Best of My Love / A Feeling Is",
    "year": "1977",
@@ -13052,6 +13520,8 @@
   {
    "id": "rg:a4355766-1e1e-4457-9ed8-dcf6d82caa7f",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The Gibson Brothers",
    "title": "Que Sera Mi Vida (If You Should Go) / Heaven",
    "year": "1979",
@@ -13076,6 +13546,8 @@
   {
    "id": "rg:873aea21-603e-49d2-9b18-328ae623a671",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Ink Spots",
    "title": "Torch Time",
    "year": "2026",
@@ -13160,6 +13632,8 @@
   {
    "id": "rg:70a3b013-4dd3-3868-9380-30ebd3cf958a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The J. Geils Band",
    "title": "Freeze‐Frame",
    "year": "1981",
@@ -13219,6 +13693,8 @@
   {
    "id": "single:the javells featuring nosmo king|goodbye nothin to say",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The Javells featuring Nosmo King",
    "title": "Goodbye Nothin' to Say",
    "year": "1974",
@@ -13243,6 +13719,8 @@
   {
    "id": "single:the manhattan transfer|chanson damour",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Manhattan Transfer",
    "title": "Chanson d'Amour / Popsicle Toes",
    "year": "1976",
@@ -13267,6 +13745,8 @@
   {
    "id": "single:the manhattan transfer|who what when where why",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Manhattan Transfer",
    "title": "Who, What, When, Where, Why / In a Mellow Tone",
    "year": "1978",
@@ -13291,6 +13771,8 @@
   {
    "id": "single:the manhattans|hurt",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Manhattans",
    "title": "Hurt / We'll Have Forever to Love",
    "year": "1976",
@@ -13315,6 +13797,8 @@
   {
    "id": "single:the manhattans|crazy",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Manhattans",
    "title": "Crazy / Love Is Gonna Find You",
    "year": "1983",
@@ -13339,6 +13823,8 @@
   {
    "id": "rg:605124dd-0f2a-382b-a8ba-720658c1fe45",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Mars Volta",
    "title": "De‐Loused in the Comatorium",
    "year": "2003",
@@ -13403,6 +13889,8 @@
   {
    "id": "rg:2fc1b956-f452-3eaa-a7b5-306c3f5d974f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Marshall Tucker Band",
    "title": "Marshall Tucker Band",
    "year": "1973",
@@ -13457,6 +13945,8 @@
   {
    "id": "single:the moments|dolly my love",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Moments",
    "title": "Dolly My Love / More Dolly",
    "year": "1975",
@@ -13481,6 +13971,8 @@
   {
    "id": "single:the moments|jack in the box",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The Moments",
    "title": "Jack in the Box / Love on a Two-Way Street",
    "year": "1977",
@@ -13505,6 +13997,8 @@
   {
    "id": "rg:0ec57ce0-987b-3ea4-b3de-ba1db6488b4b",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Nitty Gritty Dirt Band",
    "title": "Will the Circle Be Unbroken",
    "year": "1972",
@@ -13709,6 +14203,8 @@
   {
    "id": "rg:df387403-3c72-3883-a7d0-bf39de9c18d6",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Nolans",
    "title": "I'm in the Mood for Dancing / Let's Make Love",
    "year": "1979",
@@ -13733,6 +14229,8 @@
   {
    "id": "rg:980bdc5e-01eb-4e82-8bae-71849e2f7c28",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Norman Luboff Choir",
    "title": "Songs of the West",
    "year": "1955",
@@ -13812,6 +14310,8 @@
   {
    "id": "rg:5db94f8b-d397-4a99-aabf-dfecb28697e7",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The O'Jays",
    "title": "Use Ta Be My Girl / This Time Baby",
    "year": "1978",
@@ -13836,6 +14336,8 @@
   {
    "id": "rg:acf27390-2c75-411c-a5ab-169ce345898c",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Peppers",
    "title": "Pepper Box / Pinch of Salt",
    "year": "1973",
@@ -13860,6 +14362,8 @@
   {
    "id": "rg:6e1c8668-8989-40ec-8af8-2a6c1bd01abc",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Players Association",
    "title": "Turn the Music Up! / Goin' to the Disco",
    "year": "1979",
@@ -13884,6 +14388,8 @@
   {
    "id": "single:the real thing|cant get by without you",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "The Real Thing",
    "title": "Can't Get By Without You / (He's Just A) Moneymaker",
    "year": "1976",
@@ -13908,6 +14414,8 @@
   {
    "id": "rg:3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Rolling Stones",
    "title": "Out of Our Heads",
    "year": "1965",
@@ -13982,6 +14490,8 @@
   {
    "id": "rg:784c0edd-0f37-33a2-9ca5-dff87b4f999c",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Rolling Stones",
    "title": "Let It Bleed",
    "year": "1969",
@@ -14041,6 +14551,8 @@
   {
    "id": "rg:b44bc358-a28f-3a1f-b07e-604910f12d37",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Rolling Stones",
    "title": "Some Girls",
    "year": "1978",
@@ -14105,6 +14617,8 @@
   {
    "id": "rg:ab653f59-f7a2-3278-83e4-244530175b26",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "The Steve Miller Band",
    "title": "Sailor",
    "year": "1968",
@@ -14169,6 +14683,8 @@
   {
    "id": "rg:5dbfeca8-e231-405b-8a02-d913b0c8f2ea",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Stylistics",
    "title": "You Make Me Feel Brand New / Only for the Children",
    "year": "1973",
@@ -14193,6 +14709,8 @@
   {
    "id": "rg:5af1e80b-0b2b-47b8-91df-6a0acced76b5",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Three Degrees",
    "title": "Woman in Love / Out of Love Again",
    "year": "1978",
@@ -14217,6 +14735,8 @@
   {
    "id": "rg:1f7b2e26-9ff0-4a2e-b613-4dc3ad9fc0d1",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "The Trammps",
    "title": "Hold Back the Night / Tom's Song",
    "year": "1975",
@@ -14241,6 +14761,8 @@
   {
    "id": "rg:65465e58-5843-4f37-968c-b794023baf7e",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "The Trammps",
    "title": "Disco Inferno / That's Where the Happy People Go",
    "year": "1976",
@@ -14265,6 +14787,8 @@
   {
    "id": "single:the tymes|ms grace",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "The Tymes",
    "title": "Ms. Grace / The Crutch",
    "year": "1974",
@@ -14289,6 +14813,8 @@
   {
    "id": "rg:3b2ee045-63ac-41cd-a857-5c407b4949c5",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "The Winstons",
    "title": "Color Him Father / Amen, Brother",
    "year": "1969",
@@ -14313,6 +14839,8 @@
   {
    "id": "rg:43a0e8b5-6059-397f-81e6-b8df5a648496",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Van Halen",
    "title": "Van Halen",
    "year": "1978",
@@ -14382,6 +14910,8 @@
   {
    "id": "rg:36338d76-f764-32fb-b11b-4ea68588865a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Van Halen",
    "title": "Women and Children First",
    "year": "1980",
@@ -14441,6 +14971,8 @@
   {
    "id": "rg:260d1c96-2062-423f-a123-c51431aea99a",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:59:22Z",
    "artist": "Van McCoy & the Soul City Symphony",
    "title": "The Hustle / Hey Girl, Come and Get It",
    "year": "1975",
@@ -14465,6 +14997,8 @@
   {
    "id": "rg:65f493da-825e-3c4d-b012-3a4177c7f4ac",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Various Artists",
    "title": "FM: The Original Movie Soundtrack",
    "year": "1978",
@@ -14579,6 +15113,8 @@
   {
    "id": "rg:1d247c61-91af-37e4-9ba3-f1629cd1dc81",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Various Artists",
    "title": "Heavy Metal: Music from the Motion Picture",
    "year": "1981",
@@ -14673,6 +15209,8 @@
   {
    "id": "rg:4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:05:17Z",
    "artist": "Village People",
    "title": "Can't Stop the Music / I Love You to Death",
    "year": "1980",
@@ -14697,6 +15235,8 @@
   {
    "id": "rg:ac908ab8-92fd-3545-a531-e7f7cae5bd9f",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-04T19:43:05Z",
    "artist": "Violent Femmes",
    "title": "Hallowed Ground",
    "year": "1984",
@@ -14756,6 +15296,8 @@
   {
    "id": "rg:c03aba2b-48ad-384b-b48a-de669eeffde7",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-04T18:49:16Z",
    "artist": "Violent Femmes",
    "title": "Add It Up (1981–1993)",
    "year": "1993",
@@ -14885,6 +15427,8 @@
   {
    "id": "single:voyage|from east to west",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T05:35:28Z",
    "artist": "Voyage",
    "title": "From East to West / Scots Machine",
    "year": "1978",
@@ -14909,6 +15453,8 @@
   {
    "id": "rg:b93cd475-3dcb-3284-a9ab-e0e4f724b85c",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-29T04:22:07Z",
    "artist": "Waylon & Willie",
    "title": "Waylon & Willie",
    "year": "1978",
@@ -14978,6 +15524,8 @@
   {
    "id": "rg:4fe1b8f8-7574-4c99-b3ce-167a89d240e1",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Waylon Jennings",
    "title": "Singer of Sad Songs",
    "year": "1970",
@@ -15047,6 +15595,8 @@
   {
    "id": "rg:7c10af57-6f23-3e80-b9f0-b1a189c06b28",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Wet Willie",
    "title": "Manorisms",
    "year": "1977",
@@ -15111,6 +15661,8 @@
   {
    "id": "rg:91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8",
    "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-01T04:41:09Z",
    "artist": "Wham!",
    "title": "Careless Whisper",
    "year": "1984",
@@ -15135,6 +15687,8 @@
   {
    "id": "rg:330a7050-5048-34d9-bf4c-555ed719880a",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Willie Nelson",
    "title": "The Best of Willie Nelson",
    "year": "1986",
@@ -15269,6 +15823,8 @@
   {
    "id": "rg:cb1c5a19-7cce-3409-b8b3-9a06193a8faf",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-10-28T17:57:34Z",
    "artist": "Willie Nelson with Waylon Jennings",
    "title": "Take It to the Limit",
    "year": "1983",
@@ -15333,6 +15889,8 @@
   {
    "id": "rg:610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
    "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-01T20:13:04Z",
    "artist": "Wu-Tang Clan",
    "title": "Enter the Wu‐Tang (36 Chambers)",
    "year": "1993",
