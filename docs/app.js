@@ -4,9 +4,12 @@ const norm = (s) => (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // Records are grouped by playing speed (33⅓ / 45); 45s get a badge, 33s none. kind (LP / 7" / 12") is size only.
 const rpmOf = (a) => a.rpm || (a.kind === "LP" ? 33 : 45);
-const badge = (a) => rpmOf(a) === 45 ? "45" : "";
+const badge = (a) => !a.provisional && rpmOf(a) === 45 ? "45" : "";
 const speed = (a) => rpmOf(a) === 45 ? "45 RPM" : "33⅓ RPM";
-const state = { q: "", rpm: "", sort: "artist", visitors: false, albums: [], recent: new Map() };
+const state = { q: "", rpm: "", sort: "artist", visitors: false, albums: [], recent: new Map(), provisional: [] };
+// provisional = records heard on the turntable that aren't in the catalog yet (a new record mid-side): shown only in
+// "Recently played", built from untagged plays in the RSS feed. Catalog entries come from the 5-min sync after a whole
+// side is recognised in order; then the plays get tagged and the provisional card gives way to the real one.
 // visitor = a record a guest brought to play (not in the collection): hidden unless "Guests' records" is on.   // recent: id -> ms (RSS)
 
 // "Recently played" = the turntable's RSS feed (exact times, live) first; then last_played from plays.json
@@ -29,6 +32,7 @@ function art(a, cls = "") {
 function render() {
   const q = norm(state.q.trim());
   let list = state.albums.filter((a) => (state.visitors || !a.visitor) && (!state.rpm || String(rpmOf(a)) === state.rpm));
+  if (state.sort === "recent" && !q && !state.rpm) list = state.provisional.concat(list);   // speed unknown: "All" only
   const songs = [];
   if (q) {
     list = list.filter((a) => {
@@ -53,7 +57,7 @@ function render() {
     <button class="rec" data-id="${esc(a.id)}">
       <div class="art">${art(a)}</div>
       <div class="meta"><div class="t">${esc(a.title)}${badge(a) ? `<span class="badge">${badge(a)}</span>` : ""}${a.visitor ? `<span class="badge">guest</span>` : ""}</div>
-      <div class="a">${esc(a.artist)}</div><div class="y">${esc(a.year || "")}</div></div>
+      <div class="a">${esc(a.artist)}</div><div class="y">${a.provisional ? "▶ not in the catalog yet" : esc(a.year || "")}</div></div>
     </button>`).join("");
 }
 
@@ -68,7 +72,21 @@ function where(a) {
   return `${esc(a.shelf)}${near ? " · " + near : ""}`;
 }
 
+function openProvisional(a) {
+  $("#dlg").innerHTML = `
+    <button class="close" aria-label="Close">×</button>
+    <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
+      <div class="a">${esc(a.artist)}</div>
+      <div class="y">▶ Heard on the turntable, not in the catalog yet. A record is added once a whole side has
+        been recognised in order; until then the album name is the song service's best guess.</div>
+      ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}</div></div>
+    <ol>${a.tracks.map((t) => `<li class="heard">${esc(t.title)}</li>`).join("")}</ol>`;
+  $("#dlg").showModal();
+}
+
 function open(id) {
+  const p = state.provisional.find((x) => x.id === id);
+  if (p) return openProvisional(p);
   const a = state.albums.find((x) => x.id === id);
   if (!a) return;
   const tracks = a.tracks.map((t) => `<li class="${t.heard ? "heard" : ""}">${t.n ? `<span class="badge">${esc(t.n)}</span> ` : ""}${esc(t.title)}</li>`).join("");
@@ -347,22 +365,60 @@ connect();
 // Each <item> names its catalog record in <vinyl:record>. Re-read on load, a few seconds after every new
 // track (vinyl-id logs the play before it announces it), and every 5 min. Last-Modified makes re-reads cheap.
 const RECENT = BASE + "/recent.rss", RSS_NS = "https://se7enmilgram.github.io/vinyl/#rss";
+const MEDIA_NS = "http://search.yahoo.com/mrss/";
+const mainArtist = (s) => norm(s).split(/\s*(?:&|,|\+|\band\b|\bfeat\.?|\bft\.?|\bwith\b|\bx\b)\s*/)[0].trim();
+const GROUP_GAP_MS = 30 * 60000;          // plays further apart than this are separate sessions
+
+// Untagged plays -> one provisional card per run of the same (main) artist, oldest first; a tagged play ends a run.
+function provisionalFrom(items) {
+  const groups = [];
+  let cur = null;
+  for (const it of [...items].sort((a, b) => a.t - b.t)) {
+    if (it.record) { cur = null; continue; }
+    const key = mainArtist(it.artist);
+    if (!key || /^unknown/i.test(it.title)) continue;
+    if (!cur || cur.key !== key || it.t - cur.last > GROUP_GAP_MS) groups.push(cur = { key, items: [], last: 0 });
+    cur.items.push(it);
+    cur.last = it.t;
+  }
+  const mode = (xs) => { const n = new Map(); xs.forEach((x) => x && n.set(x, (n.get(x) || 0) + 1)); let best = null;
+    for (const [k, v] of n) if (!best || v >= best[1]) best = [k, v]; return best?.[0]; };
+  return groups.map((g) => {
+    const album = mode(g.items.map((x) => x.album));
+    const artist = g.items.find((x) => norm(x.artist) === g.key)?.artist || g.items[0].artist;
+    const withArt = [...g.items].reverse();
+    const seen = new Set();
+    return {
+      id: "live:" + g.items[0].t, provisional: true, artist, title: album || "Unknown record",
+      cover: (withArt.find((x) => x.album === album && x.image) || withArt.find((x) => x.image))?.image || null,
+      tracks: g.items.filter((x) => !seen.has(norm(x.title)) && seen.add(norm(x.title))).map((x) => ({ title: x.title, heard: true })),
+      last: g.last,
+    };
+  });
+}
 let recentSig = "", lastTrack;
 async function loadRecent() {
   try {
     const r = await fetch(RECENT, { cache: "no-cache" });
     if (!r.ok) return;
     const doc = new DOMParser().parseFromString(await r.text(), "application/xml");
-    const m = new Map();
+    const m = new Map(), items = [];
+    const ns = (it, n) => it.getElementsByTagNameNS(RSS_NS, n)[0]?.textContent;
     for (const it of doc.getElementsByTagName("item")) {
-      const id = it.getElementsByTagNameNS(RSS_NS, "record")[0]?.textContent;
+      const id = ns(it, "record");
       const t = Date.parse(it.getElementsByTagName("pubDate")[0]?.textContent || "");
-      if (id && t && !(m.get(id) >= t)) m.set(id, t);
+      if (!t) continue;
+      if (id && !(m.get(id) >= t)) m.set(id, t);
+      items.push({ t, record: id, artist: ns(it, "artist") || "", title: ns(it, "title") || "", album: ns(it, "album"),
+                   image: it.getElementsByTagNameNS(MEDIA_NS, "thumbnail")[0]?.getAttribute("url") });
     }
-    const sig = [...m].join();
+    const prov = provisionalFrom(items);
+    const sig = [...m].join() + "|" + prov.map((p) => p.id + p.tracks.length + p.title).join();
     if (sig === recentSig) return;
     recentSig = sig;
+    prov.forEach((p) => m.set(p.id, p.last));
     state.recent = m;
+    state.provisional = prov;
     if (state.sort === "recent" && state.albums.length) render();
   } catch (e) { /* feed unreachable: catalog dates still sort */ }
 }
