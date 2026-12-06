@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-05",
- "count": 279,
+ "count": 280,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -7499,6 +7499,67 @@
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 23.0,
    "musicbrainz": "https://musicbrainz.org/release-group/75874ccb-ab3e-3f58-bb11-096ec50a4711"
+  },
+  {
+   "id": "unresolved:link wray|rumble 1956 62",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-05T18:56:15-07:00",
+   "artist": "Link Wray",
+   "title": "Rumble, 1956-62",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "I Sez Baby",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "Rumble",
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "The Swag",
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "Raw-Hide",
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "Dixie-Doodle",
+     "heard": true
+    },
+    {
+     "n": "A6",
+     "title": "Comanche",
+     "heard": true
+    },
+    {
+     "n": "A7",
+     "title": "Slinky",
+     "heard": true
+    },
+    {
+     "n": "A8",
+     "title": "Ain't That Lovin' You Baby",
+     "heard": true
+    },
+    {
+     "n": "A9",
+     "title": "Mary Ann",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-05",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:3a84d6fc-75d4-35aa-9288-51651acf2276",
