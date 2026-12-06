@@ -10,6 +10,7 @@ Album-level only: we care which songs are on the shelf, not which pressing.
 """
 import argparse, datetime as dt, difflib, hashlib, json, os, re, sqlite3, subprocess, sys, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
+import lookup                      # staged MusicBrainz -> Discogs -> Apple -> Wikipedia lookup + the phone question
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent
@@ -338,9 +339,23 @@ def owned_match(c, artist, titles):
     return best[0] if best else None
 
 
+UNRECOGNISED = []   # sides build() couldn't place on a record you own nor auto-confirm (for lookup.scan)
+
+
+def _unrecognised(artist, evs, mb=None):
+    albums = []
+    for e in evs:
+        a = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", e.get("album") or "").strip()
+        if a and a not in albums:
+            albums.append(a)
+    UNRECOGNISED.append({"artist": main_artist(artist), "titles": [e["title"] for e in evs], "albums": albums,
+                         "first": evs[0]["ts"], "last": evs[-1]["ts"], "mb": mb})
+
+
 def build(c, verbose=True):
     """Recompute candidates from all events; keep each record's status."""
     found = {}   # key -> record dict
+    UNRECOGNISED.clear()
 
     def merge(key, rec, heard, when, reason):
         r = found.setdefault(key, {**rec, "heard": [], "first": when, "last": when, "reason": None})
@@ -389,11 +404,17 @@ def build(c, verbose=True):
                 rec = {"kind": "LP", "artist": main_artist(artist), "title": rg["title"], "rgid": rg["id"],
                        "release_id": rel["release_id"], "tracks": rel["tracks"], "year": rel["year"]}
                 merge(f"rg:{rg['id']}", rec, titles, when, reason)
+                if not reason:
+                    _unrecognised(artist, evs, {"source": "musicbrainz", "id": rg["id"], "title": rg["title"],
+                                                "artist": main_artist(artist), "year": rel["year"], "tracks": rel["tracks"],
+                                                "url": f"https://musicbrainz.org/release-group/{rg['id']}",
+                                                "cover_url": None, "kind": "LP", "rpm": None, "label": None})
             else:
                 album = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", evs[0].get("album") or "?").strip()
                 rec = {"kind": "LP", "artist": main_artist(artist), "title": album, "rgid": None,
                        "release_id": None, "tracks": [], "year": None}
                 merge(f"unresolved:{norm(artist)}|{norm(album)}", rec, titles, when, None)
+                _unrecognised(artist, evs)
         except MBError as e:
             print(f"  ! skipped {artist}: {e}", file=sys.stderr)
 
@@ -630,8 +651,11 @@ def show_row(r, detail=False):
 def cmd_sync(a, c):
     if not a.no_pull:
         print(f"pulled {pull(c)} new events from FivePis")
+    me = sys.modules[__name__]
+    lookup.apply_answers(me, c)        # your answers to earlier "unrecognised record" pushes
     build(c)
     pull_45s(c)
+    lookup.scan(me, c, UNRECOGNISED)   # finished sides nobody recognised: staged lookup -> push
     if a.publish:
         publish(c)
 
@@ -672,6 +696,14 @@ def cmd_visitor(a, c):
             note = f" (was {r['status']}; now confirmed)"
         print(f"{i}: {r['artist']} — {r['title']}: {'ours again' if a.off else 'VISITOR'}{note}")
     c.commit()
+
+
+def cmd_lookups(a, c):
+    c.executescript(lookup.SCHEMA)
+    for r in c.execute("SELECT * FROM lookups ORDER BY id DESC LIMIT 20"):
+        best = json.loads(r["best"]) if r["best"] else None
+        print(f"#{r['id']:<4} {r['status']:<9} {r['artist']} ({len(json.loads(r['titles']))} songs, {(r['last'] or r['created'])[:16]})"
+              f"  best: {(best['source'] + ' ' + best['title']) if best else '-'}  answer: {r['answer'] or '-'}  -> {r['record_key'] or ''}")
 
 
 def cmd_visitors(a, c):
@@ -918,6 +950,9 @@ def main():
     s.add_argument("ids", type=int, nargs="+"); s.add_argument("--off", action="store_true", help="it's ours after all")
     s.set_defaults(f=cmd_visitor)
     sp.add_parser("visitors", help="list visitor records").set_defaults(f=cmd_visitors)
+    sp.add_parser("lookups", help="recent unrecognised-record questions and answers").set_defaults(f=cmd_lookups)
+    sp.add_parser("lookup-test", help="send a test question to your phone (nothing gets filed)").set_defaults(
+        f=lambda a, c: lookup.test(sys.modules[__name__], c))
     s = sp.add_parser("rpm", help="set a record's playing speed: vinyl rpm ID 33|45")
     s.add_argument("id", type=int); s.add_argument("rpm", type=int, choices=[33, 45]); s.set_defaults(f=cmd_rpm)
     sp.add_parser("retrack", help="re-pick tracklists after a release-selection fix").set_defaults(f=cmd_retrack)
