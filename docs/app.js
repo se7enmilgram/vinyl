@@ -2,8 +2,11 @@
 const $ = (s) => document.querySelector(s);
 const norm = (s) => (s || "").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const FMT = { '7"': "45", '12"': '12"' };   // badge text; LPs get none
-const state = { q: "", kind: "", sort: "artist", albums: [], recent: new Map() };   // recent: id -> ms (RSS)
+// Records are grouped by playing speed (33⅓ / 45); 45s get a badge, 33s none. kind (LP / 7" / 12") is size only.
+const rpmOf = (a) => a.rpm || (a.kind === "LP" ? 33 : 45);
+const badge = (a) => rpmOf(a) === 45 ? "45" : "";
+const speed = (a) => rpmOf(a) === 45 ? "45 RPM" : "33⅓ RPM";
+const state = { q: "", rpm: "", sort: "artist", albums: [], recent: new Map() };   // recent: id -> ms (RSS)
 
 // "Recently played" = the turntable's RSS feed (exact times, live) first; then last_played from plays.json
 // (live, rebuilt by the 5-min sync), else catalog.json's copy (refreshed in git about daily).
@@ -19,12 +22,12 @@ function playedText(a) {
 }
 
 function art(a, cls = "") {
-  return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${a.kind === "LP" ? "💿" : "🎵"}</span>`;
+  return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${rpmOf(a) === 33 ? "💿" : "🎵"}</span>`;
 }
 
 function render() {
   const q = norm(state.q.trim());
-  let list = state.albums.filter((a) => !state.kind || a.kind === state.kind);
+  let list = state.albums.filter((a) => !state.rpm || String(rpmOf(a)) === state.rpm);
   const songs = [];
   if (q) {
     list = list.filter((a) => {
@@ -33,20 +36,22 @@ function render() {
       return hit.length || norm(a.artist).includes(q) || norm(a.title).includes(q) || norm(a.shelf).includes(q);
     });
   }
-  list.sort(state.sort === "recent"
-    ? (x, y) => playedAt(y) - playedAt(x)
-    : (x, y) => norm(x.artist).localeCompare(norm(y.artist)) || (x.year || "").localeCompare(y.year || ""));
+  const az = (x, y) => norm(x.artist).localeCompare(norm(y.artist)) || (x.year || "").localeCompare(y.year || "");
+  const addedAt = (a) => Date.parse(a.added || "") || 0;
+  list.sort(state.sort === "recent" ? (x, y) => playedAt(y) - playedAt(x)
+    : state.sort === "added" ? (x, y) => addedAt(y) - addedAt(x) || az(x, y)
+    : az);
 
   $("#count").textContent = q
     ? `${songs.length} song${songs.length === 1 ? "" : "s"} · ${list.length} record${list.length === 1 ? "" : "s"} match “${state.q.trim()}”`
     : `${list.length} record${list.length === 1 ? "" : "s"}`;
   $("#songs").hidden = !songs.length;
   $("#songs").innerHTML = songs.slice(0, 50).map(({ t, a }) =>
-    `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${FMT[a.kind] ? ` (${FMT[a.kind]})` : ""}</span></li>`).join("");
+    `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${badge(a) ? ` (${badge(a)})` : ""}</span></li>`).join("");
   $("#grid").innerHTML = list.map((a) => `
     <button class="rec" data-id="${esc(a.id)}">
       <div class="art">${art(a)}</div>
-      <div class="meta"><div class="t">${esc(a.title)}${FMT[a.kind] ? `<span class="badge">${esc(FMT[a.kind])}</span>` : ""}</div>
+      <div class="meta"><div class="t">${esc(a.title)}${badge(a) ? `<span class="badge">${badge(a)}</span>` : ""}</div>
       <div class="a">${esc(a.artist)}</div><div class="y">${esc(a.year || "")}</div></div>
     </button>`).join("");
 }
@@ -69,9 +74,10 @@ function open(id) {
   $("#dlg").innerHTML = `
     <button class="close" aria-label="Close">×</button>
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
-      <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${FMT[a.kind] || "LP"}</div>
+      <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${speed(a)}</div>
       <div class="y">📍 ${where(a)}</div>
       ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}
+      ${a.added ? `<div class="y">Added ${esc(new Date(a.added).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }))}</div>` : ""}
       ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
     <ol>${tracks}</ol>`;
   $("#dlg").showModal();
@@ -85,7 +91,7 @@ document.addEventListener("click", (e) => {
   const chip = e.target.closest(".chips button");
   if (chip) {
     chip.parentElement.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b === chip));
-    if ("kind" in chip.dataset) state.kind = chip.dataset.kind;
+    if ("rpm" in chip.dataset) state.rpm = chip.dataset.rpm;
     if (chip.dataset.sort) state.sort = chip.dataset.sort;
     render();
   }

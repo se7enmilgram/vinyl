@@ -83,15 +83,15 @@
   <p class="sub">What's on the shelf, cataloged by playing it. 🔴 Listen live right here when the turntable is on, and request a record while the party's going.</p>
   <div class="bar">
     <input id="q" type="search" placeholder="Search songs, artists, albums…" autocomplete="off" aria-label="Search">
-    <div class="chips" role="group" aria-label="Format">
-      <button data-kind="" aria-pressed="true">All</button>
-      <button data-kind="LP" aria-pressed="false">LPs</button>
-      <button data-kind='7"' aria-pressed="false">45s</button>
-      <button data-kind='12"' aria-pressed="false">12″</button>
+    <div class="chips" role="group" aria-label="Speed">
+      <button data-rpm="" aria-pressed="true">All</button>
+      <button data-rpm="33" aria-pressed="false">33⅓</button>
+      <button data-rpm="45" aria-pressed="false">45</button>
     </div>
     <div class="chips" role="group" aria-label="Sort">
       <button data-sort="artist" aria-pressed="true">A–Z</button>
       <button data-sort="recent" aria-pressed="false">Recently played</button>
+      <button data-sort="added" aria-pressed="false">Recently added</button>
     </div>
   </div>
 </header>
@@ -104,6 +104,6 @@
 <dialog id="dlg"></dialog>
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 <footer id="foot"></footer>
-<script src="app.js?v=8f6fb925a2"></script>
+<script src="app.js?v=f23557dd41"></script>
 </body>
 </html>

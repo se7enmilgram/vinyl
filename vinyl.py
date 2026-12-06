@@ -21,7 +21,8 @@ UA = "vinyl-catalog/0.1 ( https://github.com/se7enmilgram/vinyl )"
 SESSION_BREAK = 12 * 60      # no events this long = new side, even without a side_over (seed data)
 FLIP_WINDOW = 10 * 60        # a 45's B-side within this of its A-side = same record
 AUTO_MIN_TRACKS = 4          # distinct album tracks in one session = confirmed, if side layout is unknown
-TZ = dt.timezone(dt.timedelta(hours=-6))
+from zoneinfo import ZoneInfo
+TZ = ZoneInfo("America/Denver")          # was a fixed -06:00, which is wrong half the year
 FORTYFIVE = os.environ.get("VINYL_45S", "http://127.0.0.1:8097/accepted.json")   # label-photo intake app
 FORTYFIVE_SHELF = "45s crate"
 
@@ -67,7 +68,7 @@ CREATE TABLE IF NOT EXISTS mb_cache (url TEXT PRIMARY KEY, body TEXT, fetched TE
 CREATE TABLE IF NOT EXISTS records (
     id INTEGER PRIMARY KEY,
     key TEXT UNIQUE,             -- rg:<mbid> / single:<…> / unresolved:<…>
-    kind TEXT,                   -- LP | 7" | 12"
+    kind TEXT,                   -- LP | 7" | 12"  (size; the page shows speed, see rpm)
     artist TEXT, title TEXT, year TEXT,
     rgid TEXT, release_id TEXT,
     status TEXT DEFAULT 'pending',   -- pending | confirmed | rejected
@@ -90,7 +91,18 @@ def db():
     if "shelf" not in cols:              # where the record lives: shelf name + left-to-right position
         c.execute("ALTER TABLE records ADD COLUMN shelf TEXT")
         c.execute("ALTER TABLE records ADD COLUMN shelf_pos REAL")
+    if "rpm" not in cols:                # playing speed override (33 | 45); NULL = from kind, see RPM_BY_KIND
+        c.execute("ALTER TABLE records ADD COLUMN rpm INTEGER")
+    if "added" not in cols:              # when it joined the catalog (first published); ISO with offset
+        c.execute("ALTER TABLE records ADD COLUMN added TEXT")
     return c
+
+
+RPM_BY_KIND = {"LP": 33, '7"': 45, '12"': 45}   # 12" singles are usually 45; override with `vinyl rpm ID 33`
+
+
+def rpm_of(r):
+    return r["rpm"] or RPM_BY_KIND.get(r["kind"], 33)
 
 
 # ---------- MusicBrainz (1 req/s, cached forever) ----------
@@ -512,12 +524,16 @@ def cover(rec):
 
 
 def export(c):
+    c.execute("UPDATE records SET added=? WHERE status='confirmed' AND added IS NULL",   # newly confirmed: now
+              (dt.datetime.now(TZ).isoformat(timespec="seconds"),))
+    c.commit()
     albums = []
     for r in c.execute("SELECT * FROM records WHERE status='confirmed' ORDER BY artist COLLATE NOCASE, year, title"):
         heard = json.loads(r["heard"])
         tracks = json.loads(r["tracks"]) or [{"n": None, "title": h} for h in heard]
         albums.append({
-            "id": r["key"], "kind": r["kind"], "artist": r["artist"], "title": r["title"], "year": r["year"],
+            "id": r["key"], "kind": r["kind"], "rpm": rpm_of(r), "added": r["added"],
+            "artist": r["artist"], "title": r["title"], "year": r["year"],
             "cover": cover(r),
             "tracks": [{"n": t["n"], "title": t["title"], "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
             "last_played": (r["last_played"] or "")[:10] or None,
@@ -636,6 +652,12 @@ def cmd_set(a, c, status):
         print(f"{i}: {status}" if cur.rowcount else f"{i}: no such record")
     c.commit()
 
+
+
+def cmd_rpm(a, c):
+    cur = c.execute("UPDATE records SET rpm=? WHERE id=?", (a.rpm, a.id))
+    c.commit()
+    print(f"{a.id}: {a.rpm} RPM" if cur.rowcount else f"{a.id}: no such record")
 
 
 def cmd_kind(a, c):
@@ -865,6 +887,8 @@ def main():
     s.set_defaults(f=cmd_locate)
     s = sp.add_parser("kind", help='set a record format: vinyl kind ID LP|7"|12"')
     s.add_argument("id", type=int); s.add_argument("kind", choices=["LP", '7"', '12"']); s.set_defaults(f=cmd_kind)
+    s = sp.add_parser("rpm", help="set a record's playing speed: vinyl rpm ID 33|45")
+    s.add_argument("id", type=int); s.add_argument("rpm", type=int, choices=[33, 45]); s.set_defaults(f=cmd_rpm)
     sp.add_parser("retrack", help="re-pick tracklists after a release-selection fix").set_defaults(f=cmd_retrack)
     s = sp.add_parser("have", help="do I have this song/artist?"); s.add_argument("query"); s.set_defaults(f=cmd_have)
     s = sp.add_parser("publish", help="write docs/catalog.json, commit, push"); s.add_argument("--dry-run", action="store_true")
