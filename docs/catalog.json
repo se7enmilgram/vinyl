@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-05",
- "count": 280,
+ "count": 281,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -7100,6 +7100,97 @@
    "musicbrainz": "https://musicbrainz.org/release-group/53f80f76-f8af-3558-bfd5-e7221e055c75"
   },
   {
+   "id": "rg:116c9490-6af4-3827-8261-2d5b1f508fe7",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-05T19:03:37-07:00",
+   "artist": "Led Zeppelin",
+   "title": "Physical Graffiti",
+   "year": "1975",
+   "cover": "covers/116c9490-6af4-3827-8261-2d5b1f508fe7.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Custard Pie",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "The Rover",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "In My Time of Dying",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Houses of the Holy",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Trampled Under Foot",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Kashmir",
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "In the Light",
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Bron‐Yr‐Aur",
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Down by the Seaside",
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "Ten Years Gone",
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Night Flight",
+     "heard": true
+    },
+    {
+     "n": "D2",
+     "title": "The Wanton Song",
+     "heard": true
+    },
+    {
+     "n": "D3",
+     "title": "Boogie With Stu",
+     "heard": true
+    },
+    {
+     "n": "D4",
+     "title": "Black Country Woman",
+     "heard": true
+    },
+    {
+     "n": "D5",
+     "title": "Sick Again",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-05",
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/116c9490-6af4-3827-8261-2d5b1f508fe7"
+  },
+  {
    "id": "rg:42f8acce-90fc-3471-a4cd-ace1ab816276",
    "kind": "LP",
    "rpm": 33,
@@ -7506,9 +7597,9 @@
    "rpm": 33,
    "added": "2026-12-05T18:56:15-07:00",
    "artist": "Link Wray",
-   "title": "Rumble, 1956-62",
-   "year": null,
-   "cover": null,
+   "title": "Rumble (1956-62)",
+   "year": "2023",
+   "cover": "covers/45-c8f9ccb532bf.jpg",
    "tracks": [
     {
      "n": "A1",
@@ -7532,7 +7623,7 @@
     },
     {
      "n": "A5",
-     "title": "Dixie-Doodle",
+     "title": "The Dixie-Doodle",
      "heard": true
     },
     {
@@ -7547,13 +7638,58 @@
     },
     {
      "n": "A8",
-     "title": "Ain't That Lovin' You Baby",
+     "title": "Ain't That Lovin' You Babe",
      "heard": true
     },
     {
      "n": "A9",
      "title": "Mary Ann",
      "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "Jack The Ripper",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "El Toro",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Big City After Dark",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Poppin' Popeye",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Big City Stomp",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Ramble",
+     "heard": false
+    },
+    {
+     "n": "B7",
+     "title": "Run, Chicken, Run",
+     "heard": false
+    },
+    {
+     "n": "B8",
+     "title": "The Black Widow",
+     "heard": false
+    },
+    {
+     "n": "B9",
+     "title": "Ace Of Spades",
+     "heard": false
     }
    ],
    "last_played": "2026-12-05",
