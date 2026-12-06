@@ -320,9 +320,10 @@ def album_auto(tracks, heard_in_order, vinyl):
 def owned_match(c, artist, titles):
     """A record you already own that this side fits (songs in tracklist order; same tolerance as auto-confirm).
     Checked before MusicBrainz so a side of, say, your Best of Cerrone isn't credited to another compilation."""
-    a0 = norm(main_artist(artist))
+    # first credited artist: "GRiZ & Eric Krasno" / "Link Wray & The Wraymen" must still find GRiZ / Link Wray records
+    a0 = norm(re.split(r"\s*(?:&|,|\+|\band\b|\bfeat\.?|\bft\.?|\bwith\b|\bx\b)\s*", main_artist(artist), maxsplit=1)[0])
     best = None
-    for r in c.execute("SELECT * FROM records WHERE status='confirmed' AND rgid IS NOT NULL"):
+    for r in c.execute("SELECT * FROM records WHERE status='confirmed' AND tracks != '[]'"):   # incl. as-printed LPs
         if a0 not in norm(r["artist"]):
             continue
         tracks = json.loads(r["tracks"])
