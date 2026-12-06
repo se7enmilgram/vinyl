@@ -105,6 +105,32 @@ def _bare(title):
     return re.sub(r"\s+-\s+.*\b(remaster\w*|version|edit|mono|stereo|live|mix)\b.*$", "", t, flags=re.I).strip() or title
 
 
+def _dlen(t):
+    """Discogs track duration "4:58" / "1:02:03" -> {"len": seconds, "len_src": "discogs"}, or {} when blank."""
+    d = (t.get("duration") or "").strip()
+    if not re.fullmatch(r"\d+(:\d{1,2}){1,2}", d):
+        return {}
+    secs = 0
+    for part in d.split(":"):
+        secs = secs * 60 + int(part)
+    return {"len": float(secs), "len_src": "discogs"} if secs else {}
+
+
+def discogs_lengths(c, rid, _depth=0):
+    """[{"title", "len", "len_src"}] for a Discogs release; falls back to its master's main release when the
+    pressing lists no durations (common). Titles let the caller match tracks."""
+    if not DISCOGS_TOKEN:
+        return []
+    auth = {"Authorization": f"Discogs token={DISCOGS_TOKEN}"}
+    d = _get(c, f"https://api.discogs.com/releases/{rid}", auth) or {}
+    out = [{"title": t["title"], **_dlen(t)} for t in d.get("tracklist", []) if t.get("type_") == "track"]
+    if not _depth and not any(x.get("len") for x in out) and d.get("master_id"):
+        m = _get(c, f"https://api.discogs.com/masters/{d['master_id']}", auth) or {}
+        if m.get("main_release") and str(m["main_release"]) != str(rid):
+            return discogs_lengths(c, m["main_release"], 1)
+    return out
+
+
 def discogs(v, c, artist, titles, albums, name=None):
     if not DISCOGS_TOKEN:
         return []
@@ -123,7 +149,7 @@ def discogs(v, c, artist, titles, albums, name=None):
         d = _get(c, f"https://api.discogs.com/releases/{rid}", auth)
         if not d:
             continue
-        tracks = [{"n": t.get("position") or None, "title": t["title"]} for t in d.get("tracklist", []) if t.get("type_") == "track"]
+        tracks = [{"n": t.get("position") or None, "title": t["title"], **_dlen(t)} for t in d.get("tracklist", []) if t.get("type_") == "track"]
         fmt = " ".join(f.get("name", "") + " " + " ".join(f.get("descriptions", [])) for f in d.get("formats", []))
         img = next((i for i in d.get("images", []) if i.get("type") == "primary"), (d.get("images") or [None])[0])
         out.append({"source": "discogs", "id": str(rid), "title": d.get("title"),
@@ -157,7 +183,9 @@ def apple(v, c, artist, titles, albums, name=None):
         ss = sorted(songs.get(cid, []), key=lambda s: (s.get("discNumber", 1), s.get("trackNumber", 0)))
         out.append({"source": "apple", "id": str(cid), "title": re.sub(r"\s*[\(\[](Remaster|Deluxe|Expanded)[^\)\]]*[\)\]]", "", a["collectionName"]),
                     "artist": a.get("artistName"), "year": (a.get("releaseDate") or "")[:4] or None,
-                    "tracks": [{"n": str(s.get("trackNumber")), "title": s["trackName"]} for s in ss],
+                    "tracks": [{"n": str(s.get("trackNumber")), "title": s["trackName"],
+                                **({"len": round(s["trackTimeMillis"] / 1000, 1), "len_src": "apple"}
+                                   if s.get("trackTimeMillis") else {})} for s in ss],
                     "url": a.get("collectionViewUrl"), "cover_url": (a.get("artworkUrl100") or "").replace("100x100bb", "300x300bb") or None,
                     "kind": "LP", "rpm": None, "label": None})
     return out

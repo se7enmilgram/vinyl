@@ -111,6 +111,7 @@ def rpm_of(r):
 # ---------- MusicBrainz (1 req/s, cached forever) ----------
 
 _last = [0.0]
+MB_GAP = [1.1]                 # seconds between UNCACHED MusicBrainz requests (backfills raise it)
 
 
 class MBError(Exception):
@@ -123,7 +124,7 @@ def mb(c, path, **params):
     if row:
         return json.loads(row["body"])
     for attempt in range(4):
-        time.sleep(max(0, 1.1 - (time.time() - _last[0])))
+        time.sleep(max(0, MB_GAP[0] - (time.time() - _last[0])))
         _last[0] = time.time()
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
@@ -161,6 +162,28 @@ def recordings(c, artist, title):
     return out
 
 
+def mb_len(t):
+    """Track length from a MusicBrainz track (ms) -> {"len": seconds, "len_src": "musicbrainz"}, or {} when unknown.
+    Lengths are HINTS for vinyl-id (first-play boundary prediction); boundaries measured on your vinyl win."""
+    ms = t.get("length") or (t.get("recording") or {}).get("length")
+    return {"len": round(ms / 1000, 1), "len_src": "musicbrainz"} if ms else {}
+
+
+def add_lengths(tracks, found):
+    """Copy len/len_src from `found` onto `tracks` (by position when the lists line up, else by title).
+    Never overwrites a length already stored. Returns the number of tracks that gained one."""
+    n = 0
+    aligned = len(found) == len(tracks) and all(same(a["title"], b["title"]) for a, b in zip(tracks, found))
+    for i, t in enumerate(tracks):
+        if t.get("len"):
+            continue
+        f = found[i] if aligned else next((x for x in found if same(x["title"], t["title"])), None)
+        if f and f.get("len"):
+            t["len"], t["len_src"] = f["len"], f.get("len_src")
+            n += 1
+    return n
+
+
 def best_release(c, rgid, heard):
     """Pick the release whose tracklist best represents the album on vinyl: covers what was heard,
     then the most common vinyl track count (the canonical LP, not a bonus-track reissue or one disc of two),
@@ -168,7 +191,7 @@ def best_release(c, rgid, heard):
     res = mb(c, "release", **{"release-group": rgid, "inc": "media recordings", "limit": 100})
     cands = []
     for rel in res.get("releases", []):
-        tracks = [{"n": t.get("number") or str(t.get("position")), "title": t.get("title")}
+        tracks = [{"n": t.get("number") or str(t.get("position")), "title": t.get("title"), **mb_len(t)}
                   for m in rel.get("media", []) for t in m.get("tracks", [])]
         vinyl = any("vinyl" in (m.get("format") or "").lower() or '"' in (m.get("format") or "")
                     for m in rel.get("media", []))
@@ -560,7 +583,8 @@ def export(c):
             **({"visitor": True} if r["visitor"] else {}),
             "artist": r["artist"], "title": r["title"], "year": r["year"],
             "cover": cover(r),
-            "tracks": [{"n": t["n"], "title": t["title"], "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
+            "tracks": [{"n": t["n"], "title": t["title"], **({"len": t["len"]} if t.get("len") else {}),
+                        "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
             "last_played": (r["last_played"] or "")[:10] or None,
             "shelf": r["shelf"], "shelf_pos": r["shelf_pos"],
             "musicbrainz": f"https://musicbrainz.org/release-group/{r['rgid']}" if r["rgid"] else None,
@@ -856,6 +880,41 @@ def cmd_retrack(a, c):
     print(f"{changed} tracklists updated")
 
 
+def cmd_lengths(a, c):
+    """Backfill track lengths: MusicBrainz records from the cached release-group browse (the same request
+    best_release makes, so normally no network), Discogs records from the release (or its master's main release)."""
+    MB_GAP[0] = max(MB_GAP[0], a.pace)              # conservative: cached responses cost nothing, misses wait
+    lookup.GAP["api.discogs.com"] = max(lookup.GAP.get("api.discogs.com", 1.0), a.pace)
+    total = recs = 0
+    for r in c.execute("SELECT * FROM records WHERE status='confirmed' AND tracks != '[]'").fetchall():
+        tracks = json.loads(r["tracks"])
+        if all(t.get("len") for t in tracks):
+            continue
+        found = []
+        try:
+            if r["rgid"] and r["release_id"]:
+                res = mb(c, "release", **{"release-group": r["rgid"], "inc": "media recordings", "limit": 100})
+                rel = next((x for x in res.get("releases", []) if x["id"] == r["release_id"]), None)
+                found = [{"title": t.get("title"), **mb_len(t)}
+                         for m in (rel or {}).get("media", []) for t in m.get("tracks", [])]
+            elif r["key"].startswith("discogs:"):
+                found = lookup.discogs_lengths(c, r["key"].split(":", 1)[1])
+        except Exception as e:
+            print(f"  ! {r['artist']} — {r['title']}: {e}")
+            continue
+        n = add_lengths(tracks, found)
+        if n:
+            recs += 1
+            total += n
+            if not a.dry_run:
+                c.execute("UPDATE records SET tracks=? WHERE id=?", (json.dumps(tracks), r["id"]))
+        missing = sum(not t.get("len") for t in tracks)
+        if n or a.verbose:
+            print(f"{r['id']:4} {r['artist']} — {r['title']}: +{n}" + (f" ({missing} still unknown)" if missing else ""), flush=True)
+    c.commit()
+    print(f"{'would add' if a.dry_run else 'added'} {total} track length(s) on {recs} record(s)")
+
+
 def find_record(c, artist, title):
     """The confirmed record best matching artist + title, or None."""
     best = None
@@ -956,6 +1015,10 @@ def main():
     s = sp.add_parser("rpm", help="set a record's playing speed: vinyl rpm ID 33|45")
     s.add_argument("id", type=int); s.add_argument("rpm", type=int, choices=[33, 45]); s.set_defaults(f=cmd_rpm)
     sp.add_parser("retrack", help="re-pick tracklists after a release-selection fix").set_defaults(f=cmd_retrack)
+    s = sp.add_parser("lengths", help="backfill track lengths (hints for vinyl-id) from MusicBrainz/Discogs")
+    s.add_argument("--dry-run", action="store_true"); s.add_argument("-v", "--verbose", action="store_true")
+    s.add_argument("--pace", type=float, default=3.0, help="min seconds between uncached API requests (default 3)")
+    s.set_defaults(f=cmd_lengths)
     s = sp.add_parser("have", help="do I have this song/artist?"); s.add_argument("query"); s.set_defaults(f=cmd_have)
     s = sp.add_parser("publish", help="write docs/catalog.json, commit, push"); s.add_argument("--dry-run", action="store_true")
     s.set_defaults(f=lambda a, c: publish(c, a.dry_run))
