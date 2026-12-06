@@ -97,13 +97,21 @@ def _first_artist(v, s):
 
 # ---------- sources ----------
 
+def _bare(title):
+    """Shazam title without its version suffix, for SEARCH queries only: "Dead Souls (Live)" / "Glass - Live" -> the
+    plain title. Discogs track search is near-exact, so the suffix returned 0 hits (2026-12-06, a Joy Division live LP).
+    Matching is unaffected: fit() already compares norm()ed titles."""
+    t = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", title or "")
+    return re.sub(r"\s+-\s+.*\b(remaster\w*|version|edit|mono|stereo|live|mix)\b.*$", "", t, flags=re.I).strip() or title
+
+
 def discogs(v, c, artist, titles, albums, name=None):
     if not DISCOGS_TOKEN:
         return []
     auth = {"Authorization": f"Discogs token={DISCOGS_TOKEN}"}
     base = "https://api.discogs.com/database/search?type=release&format=Vinyl&per_page=10&"
     queries = ([{"artist": artist, "release_title": name}] if name else
-               [{"artist": artist, "track": t} for t in titles[:2]] + [{"artist": artist, "release_title": a} for a in albums[:1]])
+               [{"artist": artist, "track": _bare(t)} for t in titles[:2]] + [{"artist": artist, "release_title": a} for a in albums[:1]])
     ids = []
     for q in queries:
         d = _get(c, base + urllib.parse.urlencode(q), auth) or {}
