@@ -69,6 +69,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 30.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9fec57ed-2bf4-3ac9-844b-6d0a67fd2910"
@@ -95,6 +96,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 54.0,
    "musicbrainz": "https://musicbrainz.org/release-group/89ff416f-e2af-46bb-9f92-11bbaac08329"
@@ -121,6 +123,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 93.0,
    "musicbrainz": "https://musicbrainz.org/release-group/0d27ae53-b4e6-3a55-83e2-475c29f69799"
@@ -147,6 +150,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 53.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c175a817-4aed-3ad4-960c-1383184fcd35"
@@ -217,6 +221,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f30734f4-333c-344c-98e9-71174cc5ebde"
@@ -243,6 +248,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 49.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a9b3e2a7-7aaa-4cea-a374-ed94f604df22"
@@ -269,6 +275,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 111.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ce8dad34-2399-4a3c-8b48-bbe7b99a0f91"
@@ -295,6 +302,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 109.0,
    "musicbrainz": "https://musicbrainz.org/release-group/b84d3bab-ddac-3fb2-9c5d-0772b631007b"
@@ -353,8 +361,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk Rock",
+    "Folk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/95130ea4-73cc-38a9-8380-b5fbe2b59ac4"
   },
   {
@@ -435,6 +452,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 35.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7dedf449-ff09-3914-aed5-d7af9b5bf354"
@@ -511,8 +529,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 7.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country",
+    "Swing"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/d3fa9381-05a0-4423-a1f5-92377eccc08f"
   },
   {
@@ -593,6 +617,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a"
@@ -619,6 +644,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 94.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ac69cc33-c08c-4752-a9d6-3b4e526ab1f3"
@@ -645,6 +671,7 @@
     }
    ],
    "last_played": "2026-10-31",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f3cc5901-8895-3a8c-ab57-c3485e78ea93"
@@ -671,6 +698,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 72.0,
    "musicbrainz": "https://musicbrainz.org/release-group/37f711b7-0502-3152-a52e-007aef9bcdb2"
@@ -697,6 +725,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 48.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5"
@@ -723,6 +752,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 58.0,
    "musicbrainz": null
@@ -754,8 +784,14 @@
     }
    ],
    "last_played": "2026-10-31",
+   "plays": 1,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 5.0,
+   "genre": "Electronic",
+   "styles": [
+    "House",
+    "Tech House"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2781e862-a085-33fe-8660-9ef5c39dd9e2"
   },
   {
@@ -824,8 +860,16 @@
     }
    ],
    "last_played": "2026-10-27",
+   "plays": 1,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 17.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Heavy Metal",
+    "Arena Rock",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cf3efe8c-3963-30c2-a9ba-a1b1117a5b1a"
   },
   {
@@ -894,8 +938,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 24.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk Rock",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/fb48b1dc-412f-36aa-8820-1023c08c46c6"
   },
   {
@@ -970,8 +1023,16 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 23.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Folk Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ca28746-8987-3015-b54c-75b3aa8ca1a1"
   },
   {
@@ -1112,8 +1173,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Folk Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/699bebfe-b8f8-3e76-bf4d-0597910cd14d"
   },
   {
@@ -1188,8 +1255,18 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 22.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Classic Rock",
+    "Folk Rock",
+    "Acoustic"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9c1b8072-eb1d-33d2-af8c-984d46e40902"
   },
   {
@@ -1348,6 +1425,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 30.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c06066c5-f153-3e81-82b8-5b4d889f60d5"
@@ -1374,6 +1452,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e62aa9e6-43ca-3e55-b172-8ecef322d25f"
@@ -1400,6 +1479,7 @@
     }
    ],
    "last_played": "2026-11-01",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 8.0,
    "musicbrainz": "https://musicbrainz.org/release-group/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d"
@@ -1426,6 +1506,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 55.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1a204092-bf1d-4c30-889c-d795ad7e462a"
@@ -1452,6 +1533,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 47.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1a705632-bf99-4901-bee2-3334719cf6bd"
@@ -1528,8 +1610,21 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul",
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Blues Rock",
+    "Rhythm & Blues",
+    "Ballad",
+    "AOR"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6d5e05f2-5e64-35bb-8600-c3a58ce23673"
   },
   {
@@ -1554,6 +1649,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 4.0,
    "musicbrainz": null
@@ -1653,7 +1749,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-04",
+   "last_played": "2026-12-06",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/3bd5a388-774f-3b47-b3f8-5b3463cbcb13"
@@ -1680,6 +1777,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 21.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ba57a465-b9ab-37b7-91c1-4b5d308524e7"
@@ -1706,6 +1804,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e1215ac9-8513-4f5d-a3c3-a14f0651c038"
@@ -1732,6 +1831,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 22.0,
    "musicbrainz": "https://musicbrainz.org/release-group/db4de86c-a9fd-4051-a15a-f5a357d2cc70"
@@ -1814,6 +1914,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 37.0,
    "musicbrainz": "https://musicbrainz.org/release-group/418678e7-2807-3bed-a305-11b4181e533e"
@@ -1890,6 +1991,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 38.0,
    "musicbrainz": "https://musicbrainz.org/release-group/412367b1-736e-3cce-8e86-6f8bc067be98"
@@ -1966,6 +2068,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 21.0,
    "musicbrainz": "https://musicbrainz.org/release-group/70b1a098-51b5-3647-939e-84662aa1bf59"
@@ -2096,6 +2199,7 @@
     }
    ],
    "last_played": "2026-11-27",
+   "plays": 2,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f718b53e-5dda-4dfc-bfb3-9bbe1cb97bbd"
@@ -2122,6 +2226,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 46.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3557b8a2-6652-4bcb-8eba-acedd291c42d"
@@ -2148,6 +2253,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 97.0,
    "musicbrainz": null
@@ -2174,6 +2280,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 75.0,
    "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
@@ -2238,6 +2345,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 2.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a8187372-cdb3-3988-8923-619923f2d246"
@@ -2392,8 +2500,15 @@
     }
    ],
    "last_played": "2026-10-27",
+   "plays": 1,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 14.0,
+   "genre": "Electronic",
+   "styles": [
+    "Acid House",
+    "Experimental",
+    "Industrial"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/abbeeaed-40dc-32ae-9c9f-2dfcc8eddfc3"
   },
   {
@@ -2486,6 +2601,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 15.0,
    "musicbrainz": "https://musicbrainz.org/release-group/18da723e-aaac-3580-8076-f12dbe15081d"
@@ -2568,6 +2684,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 14.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ef3bb050-a737-4736-8648-97583d888158"
@@ -2644,6 +2761,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e6d2293c-5d19-40c7-b21a-3eacbbfbb705"
@@ -2738,6 +2856,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 17.0,
    "musicbrainz": "https://musicbrainz.org/release-group/75e8d0ba-65bf-4efa-ba3f-88ff2b13c405"
@@ -2874,6 +2993,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 39.0,
    "musicbrainz": "https://musicbrainz.org/release-group/0411d11f-d310-3425-8f46-a16243d15763"
@@ -2956,6 +3076,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 34.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5495ff00-06c2-3361-9284-ed729209dffc"
@@ -2982,6 +3103,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 63.0,
    "musicbrainz": null
@@ -3058,6 +3180,7 @@
     }
    ],
    "last_played": "2026-11-27",
+   "plays": 2,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3983e82c-8989-4aea-bf24-800db810d663"
@@ -3140,6 +3263,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 33.0,
    "musicbrainz": "https://musicbrainz.org/release-group/95cc2c8a-1e35-30ff-a8e2-3f07bc02c134"
@@ -3166,6 +3290,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 59.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6854d058-0b7c-342c-a9e2-729819e11f5a"
@@ -3192,6 +3317,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 95.0,
    "musicbrainz": null
@@ -3268,6 +3394,7 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/bf263855-1a85-3038-91c2-881becf5fb24"
@@ -3338,6 +3465,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 5.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6"
@@ -3420,8 +3548,14 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 2,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 8.0,
+   "genre": "Rock",
+   "styles": [
+    "Glam",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6c9ae3dd-32ad-472c-96be-69d0a3536261"
   },
   {
@@ -3446,6 +3580,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 29.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cc20006b-59a4-4dac-8a50-9ce7309e40b3"
@@ -3521,7 +3656,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
+   "last_played": "2026-12-06",
+   "plays": 3,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ab4706d3-5e4c-4f87-a373-bf8e6de1931f"
@@ -3592,6 +3728,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 4.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ee122b2e-bd56-4ef9-a884-b5b2548cd8a5"
@@ -3618,6 +3755,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 20.0,
    "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df"
@@ -3694,6 +3832,7 @@
     }
    ],
    "last_played": "2026-10-28",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/e13af55a-84e8-31d5-a4cd-f5681616235b"
@@ -3782,6 +3921,7 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/f38880ec-e8ac-4b2e-8293-f289e4be31fd"
@@ -3978,6 +4118,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 11.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f58199d9-1c73-4922-900c-8e258ee022c7"
@@ -4030,8 +4171,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 31.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Ballad",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b0866510-7c36-32ed-a03a-f71798ece1ed"
   },
   {
@@ -4056,6 +4206,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 15.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
@@ -4082,6 +4233,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 116.0,
    "musicbrainz": null
@@ -4108,6 +4260,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 104.0,
    "musicbrainz": "https://musicbrainz.org/release-group/73aa0699-f10c-43a4-b43b-6732a515866e"
@@ -4134,6 +4287,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 56.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7ab7f66b-1217-4369-b000-8d2bbdc7ff41"
@@ -4160,6 +4314,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 106.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cf2edded-6c1f-4894-bc07-de83c2030562"
@@ -4186,6 +4341,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 73.0,
    "musicbrainz": "https://musicbrainz.org/release-group/db82fb52-f246-36dc-910a-ba709ed22dea"
@@ -4212,6 +4368,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 90.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a7a31779-ea19-4aac-b117-a49abae4301f"
@@ -4238,6 +4395,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 60.0,
    "musicbrainz": "https://musicbrainz.org/release-group/32985b9f-6e29-4180-8416-af34c66c3bc5"
@@ -4264,6 +4422,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 117.0,
    "musicbrainz": "https://musicbrainz.org/release-group/75fc9859-b9d5-4b12-85de-ddcd79e74198"
@@ -4325,8 +4484,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 26.0,
+   "genre": "Jazz",
+   "styles": [
+    "Bop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b6e1a652-1378-4e67-9104-04e458e7d2a4"
   },
   {
@@ -4443,8 +4607,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 21.0,
+   "genre": "Rock",
+   "styles": [
+    "Classic Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/80df0f1b-4ce7-348a-aa1b-0d31ebff111a"
   },
   {
@@ -4469,6 +4639,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 79.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c837e1d7-c5e5-4853-b83b-291d8a235fb8"
@@ -4505,6 +4676,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 23.0,
    "musicbrainz": "https://musicbrainz.org/release-group/736e4474-91a8-4063-a579-d96f2d9a71b3"
@@ -4587,8 +4759,13 @@
     }
    ],
    "last_played": "2026-10-27",
+   "plays": 1,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 12.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6b5d9bf1-f496-34b5-9488-7df2533d6208"
   },
   {
@@ -4605,31 +4782,31 @@
      "n": "ONE 1",
      "title": "Second Hand News",
      "len": 163.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "ONE 2",
      "title": "Dreams",
      "len": 254.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "ONE 3",
      "title": "Never Going Back Again",
      "len": 122.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "ONE 4",
      "title": "Don’t Stop",
      "len": 191.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "ONE 5",
      "title": "Go Your Own Way",
      "len": 218.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "ONE 6",
@@ -4668,9 +4845,16 @@
      "heard": true
     }
    ],
-   "last_played": "2026-11-27",
+   "last_played": "2026-12-06",
+   "plays": 4,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock",
+    "Soft Rock",
+    "AOR"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6"
   },
   {
@@ -4721,6 +4905,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 21.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7601dfa7-ecb9-33f6-a004-1a12fe72a1f2"
@@ -4797,6 +4982,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 24.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1833c951-a01f-3b37-9b37-15e180e69bc8"
@@ -4823,6 +5009,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 33.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1e5f923a-006f-43f5-bfd0-6254fe27c1aa"
@@ -4911,6 +5098,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 4.0,
    "musicbrainz": "https://musicbrainz.org/release-group/32bedf9b-b7cc-3dd7-8836-b2a913245c28"
@@ -4947,6 +5135,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 8.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e6cf268d-7212-48aa-a9fb-9251ee768a32"
@@ -5035,6 +5224,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f3f67720-4dc2-3705-9a02-6ebdb447d2cb"
@@ -5123,6 +5313,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 26.0,
    "musicbrainz": "https://musicbrainz.org/release-group/723f1ee5-790b-4e2e-9252-2db26b81c7e9"
@@ -5149,6 +5340,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 52.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9f83fa77-e307-4653-8449-235e2fbc3601"
@@ -5175,6 +5367,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 6.0,
    "musicbrainz": "https://musicbrainz.org/release-group/8c998562-cd41-402e-9b67-ac130e1312ff"
@@ -5227,8 +5420,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 33.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/36febd65-206c-3f98-b6d5-f790ef8e313a"
   },
   {
@@ -5321,8 +5520,20 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 4,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 9.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Funk",
+    "Future Jazz",
+    "Dubstep",
+    "Glitch",
+    "Hip Hop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/3db65123-ad4f-42b9-b789-ad86740fb326"
   },
   {
@@ -5481,6 +5692,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 24.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7f88d56f-b24d-4db6-a5cc-3660a0e54757"
@@ -5569,6 +5781,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 6.0,
    "musicbrainz": "https://musicbrainz.org/release-group/00ad370a-6a17-3036-a852-58b372a455b2"
@@ -5645,6 +5858,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 18.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2ece6f20-db6e-39b3-a370-28e6011cddcf"
@@ -5671,6 +5885,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 51.0,
    "musicbrainz": "https://musicbrainz.org/release-group/b8f45c04-5a39-40cb-8b2d-98202d54bae2"
@@ -5759,6 +5974,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 5.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e4948903-1c05-419e-b110-de87fa09b0d1"
@@ -5785,6 +6001,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 114.0,
    "musicbrainz": "https://musicbrainz.org/release-group/e8b3fe0b-7eb9-3888-9ced-49f48ea1a873"
@@ -5811,6 +6028,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 25.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6f1d53f0-5425-3231-92d6-bc1bf2c37595"
@@ -5837,6 +6055,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 24.0,
    "musicbrainz": "https://musicbrainz.org/release-group/785bd42d-d624-42a2-a7de-d269ad2c4e0f"
@@ -5907,6 +6126,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 11.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cb02a4a7-3ba3-330a-a61b-c3f73ca6e017"
@@ -5983,6 +6203,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 20.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2693a184-c0ef-4a7c-b0ef-d97317e520f4"
@@ -6009,6 +6230,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 18.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1f83ade1-addc-3ca6-b3f6-1c45df676f3a"
@@ -6097,6 +6319,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 7.0,
    "musicbrainz": "https://musicbrainz.org/release-group/d43258b0-7f86-40f7-aeee-83b8ae4a0b3a"
@@ -6161,6 +6384,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ac41c72a-7b6a-3822-9384-d4972123490f"
@@ -6243,8 +6467,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 10.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Acoustic",
+    "Soft Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a3a2756d-93b4-37c6-8b82-513070ef58d6"
   },
   {
@@ -6337,8 +6568,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 31.0,
+   "genre": "Rock",
+   "styles": [
+    "Country Rock",
+    "Soft Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9759904a-6c67-3979-9f96-3788963f7f37"
   },
   {
@@ -6413,8 +6650,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 25.0,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/8f875bf3-65b4-342f-86a6-61b5bc7fdf94"
   },
   {
@@ -6471,6 +6713,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 22.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cfa2ef64-93b2-3c18-96b8-8b446d5262dc"
@@ -6553,8 +6796,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 34.0,
+   "genre": "Rock",
+   "styles": [
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e6440cd2-5e8e-367d-bc49-cc042b5ef524"
   },
   {
@@ -6611,8 +6859,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 14.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6c61d88e-4521-3c76-b30c-949d9dce9ea4"
   },
   {
@@ -6681,8 +6935,14 @@
     }
    ],
    "last_played": "2026-10-27",
+   "plays": 1,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 16.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a0da3cf2-d87a-374d-aa9a-07630822cea3"
   },
   {
@@ -6769,6 +7029,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 11.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9876b182-fc23-4f19-ba29-0732aeca4e5d"
@@ -6795,6 +7056,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 83.0,
    "musicbrainz": "https://musicbrainz.org/release-group/006190c7-69cb-4bd1-8f78-4e4d97000fe4"
@@ -6821,6 +7083,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 115.0,
    "musicbrainz": "https://musicbrainz.org/release-group/59941a1a-3551-32a6-a1d6-4057ad5f0c27"
@@ -6847,6 +7110,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 45.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ca43d00b-4a01-3008-b457-b8188b758f8c"
@@ -6935,6 +7199,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 40.0,
    "musicbrainz": "https://musicbrainz.org/release-group/39e2e75e-03b5-3428-a856-84c4c2c639a4"
@@ -6961,6 +7226,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 74.0,
    "musicbrainz": "https://musicbrainz.org/release-group/057ac0a7-ead4-4c4a-a950-b82608db70bf"
@@ -7031,8 +7297,13 @@
     }
    ],
    "last_played": "2026-11-27",
+   "plays": 6,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 15.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cddab6fa-4c6a-404e-a78f-2e996fe53d40"
   },
   {
@@ -7119,8 +7390,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 15.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country",
+    "Gospel"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5bf1dbe0-0d63-36ae-a3bb-8bd6172ce54b"
   },
   {
@@ -7285,6 +7562,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 29.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c9bdc207-1ba2-3f76-9a9f-4e77ffd82d92"
@@ -7363,6 +7641,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a9c587b2-ce61-4fe3-9252-86c0c0367484"
@@ -7439,8 +7718,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 32.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Soft Rock",
+    "Jazz-Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/77460a4d-7800-3eac-9446-ba6fde5a8553"
   },
   {
@@ -7515,6 +7801,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 25.0,
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
@@ -7569,40 +7856,41 @@
      "n": "B1",
      "title": "Colony",
      "len": 244.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "These Days",
      "len": 257.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Love Will Tear Us Apart",
      "len": 193.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Isolation",
      "len": 281.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "The Eternal",
      "len": 390.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Digital",
      "len": 194.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-06",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -7629,6 +7917,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 38.0,
    "musicbrainz": "https://musicbrainz.org/release-group/23b29f62-6452-33d3-86a6-e38bc51f888d"
@@ -7655,6 +7944,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a1374867-00a6-3a09-854c-e7eb614298e7"
@@ -7743,6 +8033,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 31.0,
    "musicbrainz": "https://musicbrainz.org/release-group/dac553a2-f49d-3b3a-b5ad-0164c0a58299"
@@ -7819,6 +8110,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 17.0,
    "musicbrainz": "https://musicbrainz.org/release-group/d88a20fe-80ea-33b0-a246-0413b77f4167"
@@ -7845,6 +8137,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 5.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6c85ffba-ee47-3db3-a719-c0315c84b49b"
@@ -7871,6 +8164,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 84.0,
    "musicbrainz": null
@@ -7947,6 +8241,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a995c966-a779-4b73-9000-5aebc1f28f73"
@@ -8023,8 +8318,10 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 6.0,
+   "genre": "Rock",
    "musicbrainz": "https://musicbrainz.org/release-group/53f80f76-f8af-3558-bfd5-e7221e055c75"
   },
   {
@@ -8129,6 +8426,7 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/116c9490-6af4-3827-8261-2d5b1f508fe7"
@@ -8187,8 +8485,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 8.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/42f8acce-90fc-3471-a4cd-ace1ab816276"
   },
   {
@@ -8257,8 +8561,18 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 13.0,
+   "genre": "Rock",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Hard Rock",
+    "Blues Rock",
+    "Concert Film"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ce0cca72-d865-30b9-9667-47241049fd18"
   },
   {
@@ -8315,6 +8629,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87"
@@ -8379,8 +8694,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 7.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Classic Rock",
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/61de0438-6c34-363f-904e-b4d6267c79b9"
   },
   {
@@ -8515,6 +8837,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 22.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7ee37114-7e03-4533-becb-f583d2dc2f5e"
@@ -8591,6 +8914,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 23.0,
    "musicbrainz": "https://musicbrainz.org/release-group/75874ccb-ab3e-3f58-bb11-096ec50a4711"
@@ -8697,6 +9021,7 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -8815,8 +9140,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "styles": [
+    "Classic Rock",
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/3a84d6fc-75d4-35aa-9288-51651acf2276"
   },
   {
@@ -8891,6 +9222,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 3.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2efe5386-c16f-3d7c-b908-dcfde4474284"
@@ -8917,6 +9249,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 108.0,
    "musicbrainz": null
@@ -8963,8 +9296,14 @@
     }
    ],
    "last_played": "2026-10-29",
+   "plays": 1,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 35.0,
+   "genre": "Rock",
+   "styles": [
+    "Art Rock",
+    "Glam"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/d4e71ed8-a7fe-3a44-9047-317ef789fd24"
   },
   {
@@ -8989,6 +9328,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 99.0,
    "musicbrainz": "https://musicbrainz.org/release-group/696e960f-b7b0-4d7e-b535-b86c702c6d94"
@@ -9015,6 +9355,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 76.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1d47216b-7c68-4a10-97b7-d9a21ca14845"
@@ -9085,6 +9426,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 16.0,
    "musicbrainz": "https://musicbrainz.org/release-group/261b884c-b560-4cb1-bc3c-de192a3d6f69"
@@ -9167,8 +9509,10 @@
     }
    ],
    "last_played": "2026-10-31",
+   "plays": 2,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 8.0,
+   "genre": "Hip Hop",
    "musicbrainz": "https://musicbrainz.org/release-group/37f8e934-8e95-41ef-b73e-35eedec522a2"
   },
   {
@@ -9243,8 +9587,14 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 3,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 13.0,
+   "genre": "Hip Hop",
+   "styles": [
+    "Jazzy Hip-Hop",
+    "Conscious"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e52282d9-3b38-420e-bf3c-9d911ffde3e1"
   },
   {
@@ -9269,6 +9619,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 110.0,
    "musicbrainz": null
@@ -9345,8 +9696,14 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Electronic",
+   "styles": [
+    "Glitch Hop",
+    "Future Jazz"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f51bb1a7-446f-4319-9140-03c4d06fd4a0"
   },
   {
@@ -9371,6 +9728,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 42.0,
    "musicbrainz": "https://musicbrainz.org/release-group/820a1cef-8fbc-332a-b553-a8c7eeaa2e86"
@@ -9459,6 +9817,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 25.0,
    "musicbrainz": "https://musicbrainz.org/release-group/81e9ea0b-e334-35b3-9d10-f9a5f8bea5ae"
@@ -9547,6 +9906,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 10.0,
    "musicbrainz": "https://musicbrainz.org/release-group/8adbf736-9f1e-4673-b683-81818f007012"
@@ -9573,6 +9933,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 16.0,
    "musicbrainz": "https://musicbrainz.org/release-group/06d15f53-80f2-46f3-a484-d46d02a09745"
@@ -9599,6 +9960,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 17.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162"
@@ -9675,6 +10037,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c9bff180-434f-3c93-aba5-ff579e3976aa"
@@ -9721,6 +10084,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/18d51564-cdad-48ee-93d6-2dd187eab890"
@@ -9797,6 +10161,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 36.0,
    "musicbrainz": "https://musicbrainz.org/release-group/eb38ac21-b7a8-3c84-b69a-120b3e0d4356"
@@ -9823,6 +10188,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 3.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a1a326ec-2200-3ae8-94ad-afa02219e0e8"
@@ -9893,6 +10259,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 26.0,
    "musicbrainz": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37"
@@ -9982,6 +10349,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 28.0,
    "musicbrainz": "https://musicbrainz.org/release-group/22fc8d45-6802-46f8-8a78-6ae823a9ed92"
@@ -10094,8 +10462,16 @@
     }
    ],
    "last_played": "2026-11-27",
+   "plays": 2,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 15.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Indie Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/158c4cb7-cc81-3778-991d-5654d738e50a"
   },
   {
@@ -10164,6 +10540,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/bd6d88d5-c959-38aa-92e2-cbffd469a049"
@@ -10240,6 +10617,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 7.0,
    "musicbrainz": "https://musicbrainz.org/release-group/17c86f9c-f12d-4c45-a9e7-cd7331fb0602"
@@ -10310,8 +10688,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 28.0,
+   "genre": "Blues",
+   "styles": [
+    "Chicago Blues"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6a203ff2-595a-3215-93e8-4d10f49dff5f"
   },
   {
@@ -10386,6 +10769,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 32.0,
    "musicbrainz": "https://musicbrainz.org/release-group/b25419cf-71bf-3a54-8cd4-2161c61056a0"
@@ -10462,6 +10846,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 4.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a7b29384-fc3f-3e12-80a7-d01173004dde"
@@ -10488,6 +10873,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 57.0,
    "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347"
@@ -10522,8 +10908,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 4.0,
+   "genre": "Rock",
+   "styles": [
+    "Stoner Rock",
+    "Doom Metal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/99cc4789-b12d-354d-adf5-1dc8e9130f6d"
   },
   {
@@ -10550,8 +10942,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "styles": [
+    "Stoner Rock",
+    "Doom Metal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/fa40eee0-5e14-35e5-9454-47bfb6377320"
   },
   {
@@ -10576,6 +10974,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 36.0,
    "musicbrainz": null
@@ -10652,6 +11051,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 16.0,
    "musicbrainz": "https://musicbrainz.org/release-group/d2f108a7-0614-35e8-922f-4d8d5ebc5d93"
@@ -10678,6 +11078,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 61.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
@@ -10736,6 +11137,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/63b88b90-71f4-3ca9-86a4-3de315734e13"
@@ -10818,6 +11220,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 28.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9532683a-233c-3ea7-a467-f61e0f67f3a5"
@@ -10912,8 +11315,14 @@
     }
    ],
    "last_played": "2026-10-31",
+   "plays": 1,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 5.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c192ea46-7377-34f0-b332-dd9810edd560"
   },
   {
@@ -10988,8 +11397,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 4.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/75702ddf-a46c-3cac-bace-0a466eb3c37c"
   },
   {
@@ -11064,6 +11479,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 41.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cfa15015-50a8-31e3-b559-bb6a75367025"
@@ -11090,6 +11506,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 89.0,
    "musicbrainz": "https://musicbrainz.org/release-group/abede259-3471-4a45-9054-f1b48a1ce487"
@@ -11116,6 +11533,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 9.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ebafce35-df95-4b8c-aa89-a1f37b17e460"
@@ -11142,6 +11560,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 77.0,
    "musicbrainz": null
@@ -11212,6 +11631,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4993edc8-cc25-3e7d-9ec5-51280c337fec"
@@ -11238,6 +11658,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 100.0,
    "musicbrainz": "https://musicbrainz.org/release-group/de0fd880-7f91-4c2c-a01e-921707da8edb"
@@ -11264,6 +11685,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 62.0,
    "musicbrainz": "https://musicbrainz.org/release-group/bedfe7bd-cf13-3b58-9121-ea3c28821d08"
@@ -11290,6 +11712,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 105.0,
    "musicbrainz": "https://musicbrainz.org/release-group/98fe95f7-f869-4490-abae-0372e6c5e603"
@@ -11316,6 +11739,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 14.0,
    "musicbrainz": null
@@ -11342,6 +11766,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 78.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9dca969b-6660-44d3-a56d-981ad38202e4"
@@ -11418,6 +11843,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 2.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ea8ee7e6-297a-33ab-bbee-803c6f4785e4"
@@ -11476,6 +11902,7 @@
     }
    ],
    "last_played": "2026-10-28",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/63a36b5d-ab1c-499c-b236-f9015b35e2e4"
@@ -11502,6 +11929,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 11.0,
    "musicbrainz": null
@@ -11528,6 +11956,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 39.0,
    "musicbrainz": "https://musicbrainz.org/release-group/ff016440-1dce-37a0-90ae-3fd74fd64225"
@@ -11610,8 +12039,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 14.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Acoustic",
+    "Ballad"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/499a8142-b8a7-3ab1-a3db-641a41860afb"
   },
   {
@@ -11636,6 +12074,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 12.0,
    "musicbrainz": "https://musicbrainz.org/release-group/9311be15-c401-43fa-aa98-1b6e7bb5c78b"
@@ -11662,6 +12101,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 35.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2"
@@ -11688,6 +12128,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 64.0,
    "musicbrainz": "https://musicbrainz.org/release-group/09da6e7c-516f-4472-a681-9f429668f67c"
@@ -11746,8 +12187,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 5.0,
+   "genre": "Jazz",
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Classic Rock",
+    "Jazz-Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/8588c5a5-b491-37a4-8d51-2227346a072e"
   },
   {
@@ -11834,8 +12284,19 @@
     }
    ],
    "last_played": "2026-10-31",
+   "plays": 1,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 36.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Classic Rock",
+    "Blues Rock",
+    "Pop Rock",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/03cf0b3d-48f1-3b04-a3be-5e4d5b7dcae2"
   },
   {
@@ -11922,8 +12383,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 29.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Rhythm & Blues",
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f1a184f6-28ef-310c-becb-59ebb6e3b3bd"
   },
   {
@@ -12010,8 +12477,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 30.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1e47867e-e62e-3638-a90c-4f6e111d8834"
   },
   {
@@ -12104,6 +12576,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 18.0,
    "musicbrainz": "https://musicbrainz.org/release-group/05ced530-5077-3a59-9c27-e2d9fe497598"
@@ -12168,8 +12641,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/bc33142b-e681-34bf-9d8f-13bfca1325fd"
   },
   {
@@ -12250,8 +12729,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 29.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Prog Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/efaf6489-dcd2-3b63-91a3-7b71c9d1f062"
   },
   {
@@ -12276,6 +12761,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 40.0,
    "musicbrainz": "https://musicbrainz.org/release-group/c4689413-2d7d-41f4-8cc4-1b4f66410861"
@@ -12302,6 +12788,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 71.0,
    "musicbrainz": null
@@ -12378,6 +12865,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 20.0,
    "musicbrainz": "https://musicbrainz.org/release-group/bb46777f-f2ab-347f-abc1-1f9cb1903882"
@@ -12448,6 +12936,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 14.0,
    "musicbrainz": "https://musicbrainz.org/release-group/422b969e-81f1-39ab-af7a-e1e9d07a7935"
@@ -12524,8 +13013,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 16.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock",
+    "Southern Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/0b1189ad-0bdf-34bc-89e4-ff05133ec51b"
   },
   {
@@ -12624,6 +13122,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 42.0,
    "musicbrainz": "https://musicbrainz.org/release-group/fcbee4c6-70fb-3347-9497-0c67a39885fd"
@@ -12748,6 +13247,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 6.0,
    "musicbrainz": "https://musicbrainz.org/release-group/28438e4f-3710-459f-a332-a1eba9dd1f26"
@@ -12890,8 +13390,21 @@
     }
    ],
    "last_played": "2026-12-05",
+   "plays": 9,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 13.0,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop",
+    "Rock"
+   ],
+   "styles": [
+    "Abstract",
+    "Experimental",
+    "Breaks",
+    "Plunderphonics",
+    "Nu-Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e27e2c64-8e49-43d2-8468-c3b484cf11f0"
   },
   {
@@ -13056,6 +13569,7 @@
     }
    ],
    "last_played": "2026-10-28",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/ad5a6f0f-3444-4ebd-8a98-ce6dfb1bfabe"
@@ -13150,8 +13664,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 15.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll",
+    "Pop Rock",
+    "Beat"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/06281c4d-112d-33b0-a25b-df63b420eae7"
   },
   {
@@ -13232,8 +13753,18 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 8.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Rock & Roll",
+    "Pop Rock",
+    "Beat"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/451e7aa4-a782-3979-9aa0-98c03a246fe9"
   },
   {
@@ -13320,8 +13851,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 12.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/0d44e1cb-c6e0-3453-8b68-4d2082f05421"
   },
   {
@@ -13420,8 +13956,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "styles": [
+    "Psychedelic Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/72d15666-99a7-321e-b1f3-a3f8c09dff9f"
   },
   {
@@ -13502,8 +14044,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 10.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Art Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/0a4d1024-3463-3c74-8500-ea011bd5d523"
   },
   {
@@ -13584,8 +14135,18 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 14.0,
+   "genre": "Rock",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Psychedelic Rock",
+    "Soundtrack"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6e514645-fbee-34ac-97e0-c2120a4a5644"
   },
   {
@@ -13678,8 +14239,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 17.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9f7a4c28-8fa2-3113-929c-c47a9f7982c3"
   },
   {
@@ -13874,6 +14440,7 @@
     }
    ],
    "last_played": "2026-11-27",
+   "plays": 5,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3"
@@ -13992,8 +14559,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 13.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9162580e-5df4-32de-80cc-f45a8d8a9b1d"
   },
   {
@@ -14068,8 +14640,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 9.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/4a05547f-0eb3-3eba-9e01-a9d440d4d041"
   },
   {
@@ -14156,8 +14733,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 7.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/bff544a7-56e0-3ed6-9e0f-3b676cca9111"
   },
   {
@@ -14328,8 +14910,18 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 20.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Beat",
+    "Pop Rock",
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5bb120e2-fe76-33cc-a4bb-8f56f2fd3d67"
   },
   {
@@ -14512,8 +15104,14 @@
     }
    ],
    "last_played": "2026-10-28",
+   "plays": 1,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 16.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f2e0599e-222b-37a5-8544-2f68ce65fd66"
   },
   {
@@ -14690,8 +15288,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 18.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1d9963fc-5aeb-4bc2-864a-26de382089f4"
   },
   {
@@ -14856,8 +15459,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 6.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Soft Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6846a427-d30d-358e-a11d-c33b9f51bbcf"
   },
   {
@@ -14974,8 +15586,10 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 1.0,
+   "genre": "Rock",
    "musicbrainz": "https://musicbrainz.org/release-group/e10467b1-2a90-3923-aed6-128da4f1a8ea"
   },
   {
@@ -15068,8 +15682,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/45f50e3c-a9ef-4455-a5c5-355677ae3845"
   },
   {
@@ -15168,8 +15787,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/4a7cdbe6-8f91-48a9-8456-f95d593c83aa"
   },
   {
@@ -15268,8 +15892,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 4.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2b07f108-6fc2-466e-a610-a79002aab1cc"
   },
   {
@@ -15368,8 +15997,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 5.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/38bb6153-0263-48de-af21-11a1a8479508"
   },
   {
@@ -15394,6 +16028,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 118.0,
    "musicbrainz": null
@@ -15420,6 +16055,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 67.0,
    "musicbrainz": null
@@ -15478,8 +16114,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "styles": [
+    "Psychedelic Rock",
+    "Blues Rock",
+    "Arena Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5f917a6b-702d-39be-bedb-9ada6118638d"
   },
   {
@@ -15504,6 +16147,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 70.0,
    "musicbrainz": null
@@ -15530,6 +16174,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 66.0,
    "musicbrainz": "https://musicbrainz.org/release-group/06b788d1-0f50-4205-8b75-b5a9581e65fc"
@@ -15556,6 +16201,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 85.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a4355766-1e1e-4457-9ed8-dcf6d82caa7f"
@@ -15656,8 +16302,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 7.0,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/873aea21-603e-49d2-9b18-328ae623a671"
   },
   {
@@ -15726,6 +16377,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 1.0,
    "musicbrainz": "https://musicbrainz.org/release-group/70a3b013-4dd3-3868-9380-30ebd3cf958a"
@@ -15752,6 +16404,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 96.0,
    "musicbrainz": null
@@ -15778,6 +16431,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 44.0,
    "musicbrainz": null
@@ -15804,6 +16458,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 43.0,
    "musicbrainz": null
@@ -15830,6 +16485,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 80.0,
    "musicbrainz": null
@@ -15856,6 +16512,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 69.0,
    "musicbrainz": null
@@ -15932,6 +16589,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 3.0,
    "musicbrainz": "https://musicbrainz.org/release-group/605124dd-0f2a-382b-a8ba-720658c1fe45"
@@ -15996,6 +16654,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 15.0,
    "musicbrainz": "https://musicbrainz.org/release-group/2fc1b956-f452-3eaa-a7b5-306c3f5d974f"
@@ -16022,6 +16681,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 50.0,
    "musicbrainz": null
@@ -16048,6 +16708,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 92.0,
    "musicbrainz": null
@@ -16292,6 +16953,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 19.0,
    "musicbrainz": "https://musicbrainz.org/release-group/0ec57ce0-987b-3ea4-b3de-ba1db6488b4b"
@@ -16318,6 +16980,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 65.0,
    "musicbrainz": "https://musicbrainz.org/release-group/df387403-3c72-3883-a7d0-bf39de9c18d6"
@@ -16412,6 +17075,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 23.0,
    "musicbrainz": "https://musicbrainz.org/release-group/980bdc5e-01eb-4e82-8bae-71849e2f7c28"
@@ -16438,6 +17102,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 91.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5db94f8b-d397-4a99-aabf-dfecb28697e7"
@@ -16464,6 +17129,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 31.0,
    "musicbrainz": "https://musicbrainz.org/release-group/acf27390-2c75-411c-a5ab-169ce345898c"
@@ -16490,6 +17156,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 30.0,
    "musicbrainz": "https://musicbrainz.org/release-group/6e1c8668-8989-40ec-8af8-2a6c1bd01abc"
@@ -16516,6 +17183,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 101.0,
    "musicbrainz": null
@@ -16604,8 +17272,17 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Rhythm & Blues",
+    "Garage Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/3be81f5e-9bdd-303a-b9bf-f8eb2059ef9f"
   },
   {
@@ -16674,8 +17351,13 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 9.0,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/784c0edd-0f37-33a2-9ca5-dff87b4f999c"
   },
   {
@@ -16750,8 +17432,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 10.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b44bc358-a28f-3a1f-b07e-604910f12d37"
   },
   {
@@ -16826,8 +17514,15 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "styles": [
+    "Psychedelic Rock",
+    "Pop Rock",
+    "Hard Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ab653f59-f7a2-3278-83e4-244530175b26"
   },
   {
@@ -16852,6 +17547,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 37.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5dbfeca8-e231-405b-8a02-d913b0c8f2ea"
@@ -16878,6 +17574,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 32.0,
    "musicbrainz": "https://musicbrainz.org/release-group/5af1e80b-0b2b-47b8-91df-6a0acced76b5"
@@ -16904,6 +17601,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 68.0,
    "musicbrainz": "https://musicbrainz.org/release-group/1f7b2e26-9ff0-4a2e-b613-4dc3ad9fc0d1"
@@ -16930,6 +17628,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 13.0,
    "musicbrainz": "https://musicbrainz.org/release-group/65465e58-5843-4f37-968c-b794023baf7e"
@@ -16956,6 +17655,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 28.0,
    "musicbrainz": null
@@ -16982,6 +17682,7 @@
     }
    ],
    "last_played": "2026-11-01",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 7.0,
    "musicbrainz": "https://musicbrainz.org/release-group/3b2ee045-63ac-41cd-a857-5c407b4949c5"
@@ -17064,8 +17765,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Heavy Metal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/43a0e8b5-6059-397f-81e6-b8df5a648496"
   },
   {
@@ -17134,8 +17841,14 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 12.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Heavy Metal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/36338d76-f764-32fb-b11b-4ea68588865a"
   },
   {
@@ -17160,6 +17873,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 88.0,
    "musicbrainz": "https://musicbrainz.org/release-group/260d1c96-2062-423f-a123-c51431aea99a"
@@ -17296,6 +18010,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 5.5,
    "musicbrainz": "https://musicbrainz.org/release-group/65f493da-825e-3c4d-b012-3a4177c7f4ac"
@@ -17408,8 +18123,10 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 6.0,
+   "genre": "Rock",
    "musicbrainz": "https://musicbrainz.org/release-group/1d247c61-91af-37e4-9ba3-f1629cd1dc81"
   },
   {
@@ -17434,6 +18151,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 34.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
@@ -17504,6 +18222,7 @@
     }
    ],
    "last_played": "2026-12-04",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/ac908ab8-92fd-3545-a531-e7f7cae5bd9f"
@@ -17658,6 +18377,7 @@
     }
    ],
    "last_played": "2026-12-04",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/c03aba2b-48ad-384b-b48a-de669eeffde7"
@@ -17684,6 +18404,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 82.0,
    "musicbrainz": null
@@ -17766,6 +18487,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 18.0,
    "musicbrainz": "https://musicbrainz.org/release-group/b93cd475-3dcb-3284-a9ab-e0e4f724b85c"
@@ -17848,6 +18570,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 20.0,
    "musicbrainz": "https://musicbrainz.org/release-group/4fe1b8f8-7574-4c99-b3ce-167a89d240e1"
@@ -17924,6 +18647,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 8.0,
    "musicbrainz": "https://musicbrainz.org/release-group/7c10af57-6f23-3e80-b9f0-b1a189c06b28"
@@ -17950,6 +18674,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 2.0,
    "musicbrainz": "https://musicbrainz.org/release-group/91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8"
@@ -18110,6 +18835,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 43.0,
    "musicbrainz": "https://musicbrainz.org/release-group/330a7050-5048-34d9-bf4c-555ed719880a"
@@ -18186,6 +18912,7 @@
     }
    ],
    "last_played": null,
+   "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 17.0,
    "musicbrainz": "https://musicbrainz.org/release-group/cb1c5a19-7cce-3409-b8b3-9a06193a8faf"
@@ -18273,7 +19000,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
+   "last_played": "2026-12-06",
+   "plays": 14,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9"
