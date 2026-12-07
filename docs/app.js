@@ -6,7 +6,38 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const rpmOf = (a) => a.rpm || (a.kind === "LP" ? 33 : 45);
 const badge = (a) => !a.provisional && rpmOf(a) === 45 ? "45" : "";
 const speed = (a) => rpmOf(a) === 45 ? "45 RPM" : "33⅓ RPM";
-const state = { q: "", rpm: "", sort: "artist", visitors: false, albums: [], recent: new Map(), provisional: [] };
+const state = { q: "", sort: "artist", f: { speed: [], genre: [], style: [] }, visitors: false,
+                albums: [], recent: new Map(), provisional: [] };
+// Retail-style facets: tick any number of values; values within a facet are OR'd, facets are AND'd. Counts beside each
+// value = what you'd get with that value ticked, given the OTHER facets. Everything lives in the URL
+// (?q=&sort=&speed=33&genre=Rock&genre=Jazz&style=…&guests=1), so views are shareable and back-button friendly.
+const SORTS = [["artist", "Artist A–Z"], ["genre", "Genre"], ["added", "Date added (newest)"], ["year", "Release year (newest)"],
+               ["year-asc", "Release year (oldest)"], ["plays", "Most played"], ["recent", "Recently played"]];
+const NOGENRE = "No genre yet";
+const FACETS = [
+  ["speed", "Speed", (a) => [rpmOf(a) === 45 ? "45" : "33⅓"]],
+  ["genre", "Genre", (a) => [a.genre || NOGENRE]],
+  ["style", "Style", (a) => a.styles || []],
+];
+const STYLE_SHOWN = 12;
+const ui = { closed: new Set(), allStyles: false, ack: new Set() };   // ack = 45s confirmed despite an LP playing
+function readURL() {
+  const p = new URLSearchParams(location.search);
+  state.q = p.get("q") || "";
+  state.sort = SORTS.some(([k]) => k === p.get("sort")) ? p.get("sort") : "artist";
+  for (const [k] of FACETS) state.f[k] = p.getAll(k).map((v) => (k === "speed" && v === "33" ? "33⅓" : v));
+  state.visitors = p.get("guests") === "1";
+  $("#q").value = state.q;
+}
+function writeURL() {
+  const p = new URLSearchParams();
+  if (state.q.trim()) p.set("q", state.q.trim());
+  if (state.sort !== "artist") p.set("sort", state.sort);
+  for (const [k] of FACETS) state.f[k].forEach((v) => p.append(k, k === "speed" && v === "33⅓" ? "33" : v));
+  if (state.visitors) p.set("guests", "1");
+  const qs = p.toString();
+  if (qs !== location.search.slice(1)) history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
+}
 // provisional = records heard on the turntable that aren't in the catalog yet (a new record mid-side): shown only in
 // "Recently played", built from untagged plays in the RSS feed. Catalog entries come from the 5-min sync after a whole
 // side is recognised in order; then the plays get tagged and the provisional card gives way to the real one.
@@ -29,36 +60,146 @@ function art(a, cls = "") {
   return a.cover ? `<img class="${cls}" src="${esc(a.cover)}" alt="" loading="lazy">` : `<span aria-hidden="true">${rpmOf(a) === 33 ? "💿" : "🎵"}</span>`;
 }
 
+// Search, entirely in the browser. A query matches a field when, ignoring case/accents/punctuation/spacing,
+//   3 = it's a plain substring ("wutang" ~ "Wu‑Tang", "36 chambers"), or
+//   2 = every query word starts a word of the field, or
+//   1 = every query word is within a small edit distance of a field word, a prefix of one, or two joined words
+//       (typos: "wildflwer", "fleetwod", "wutnag"). Allowed edits: 0 for 1-3 letters, 1 for 4-6, 2 for 7+.
+// Results rank by best score first, then by the chosen sort.
+const squash = (s) => norm(s).replace(/[^a-z0-9]+/g, "");
+const words = (s) => norm(s).split(/[^a-z0-9]+/).filter(Boolean);
+const tol = (n) => (n <= 3 ? 0 : n <= 6 ? 1 : 2);
+function lev(a, b, max) {                       // Damerau-Levenshtein (adjacent swaps), gives up past max
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let p2 = null, p = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const c = [i];
+    let low = i;
+    for (let j = 1; j <= b.length; j++) {
+      let v = Math.min(p[j] + 1, c[j - 1] + 1, p[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (p2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) v = Math.min(v, p2[j - 2] + 1);
+      c.push(v);
+      low = Math.min(low, v);
+    }
+    if (low > max) return max + 1;
+    p2 = p; p = c;
+  }
+  return p[b.length];
+}
+const fzCache = new Map();
+function fz(q, text) {
+  if (!text) return 0;
+  const key = q + "\u0000" + text;
+  if (fzCache.has(key)) return fzCache.get(key);
+  let s = 0;
+  const qs = squash(q), ts = squash(text);
+  if (qs && ts.includes(qs)) s = 3;
+  else {
+    const qw = words(q), tw = words(text);
+    const cands = tw.concat(tw.slice(1).map((w, i) => tw[i] + w));        // "wu" + "tang"
+    if (qw.length && qw.every((w) => tw.some((t) => t.startsWith(w)))) s = 2;
+    else if (qw.length && qw.every((w) => {
+      const k = tol(w.length);
+      return k && cands.some((t) => lev(w, t, k) <= k || (t.length > w.length && lev(w, t.slice(0, w.length), k) <= k));
+    })) s = 1;
+  }
+  if (fzCache.size > 20000) fzCache.clear();
+  fzCache.set(key, s);
+  return s;
+}
+function textHit(a, q, songs) {
+  let best = 0;
+  for (const t of a.tracks) {
+    const v = fz(q, t.title);
+    if (v) { if (songs) songs.push({ t, a, s: v }); best = Math.max(best, v); }
+  }
+  for (const f of [a.artist, a.title, a.shelf, a.genre, ...(a.genres || []), ...(a.styles || [])]) best = Math.max(best, fz(q, f));
+  return best;
+}
+function passes(a, except = "") {
+  if (!state.visitors && a.visitor) return false;
+  return FACETS.every(([k, , keys]) => k === except || !state.f[k].length || keys(a).some((v) => state.f[k].includes(v)));
+}
+const anyFilter = () => FACETS.some(([k]) => state.f[k].length) || state.visitors;
+function drawFacets(q) {
+  let html = "";
+  for (const [k, title, keys] of FACETS) {
+    const n = new Map();
+    for (const a of state.albums) {
+      if (!passes(a, k) || (q && !textHit(a, q))) continue;
+      for (const v of keys(a)) n.set(v, (n.get(v) || 0) + 1);
+    }
+    for (const v of state.f[k]) if (!n.has(v)) n.set(v, 0);          // a ticked value stays visible at 0
+    let vals = [...n].sort((x, y) => (x[0] === NOGENRE) - (y[0] === NOGENRE) || (k === "speed" ? x[0].localeCompare(y[0]) : y[1] - x[1] || x[0].localeCompare(y[0])));
+    if (!vals.length) continue;
+    const extra = k === "style" && !ui.allStyles && vals.length > STYLE_SHOWN ? vals.length - STYLE_SHOWN : 0;
+    if (extra) vals = vals.filter(([v], i) => i < STYLE_SHOWN || state.f.style.includes(v));
+    html += `<details class="facet" data-facet="${k}" ${ui.closed.has(k) ? "" : "open"}><summary>${esc(title)}</summary>` +
+      vals.map(([v, c]) => `<label class="${c ? "" : "zero"}"><input type="checkbox" data-f="${k}" value="${esc(v)}" ${state.f[k].includes(v) ? "checked" : ""}>` +
+        `<span>${esc(v)}</span><small>${c}</small></label>`).join("") +
+      (extra ? `<button class="more" data-more>Show ${extra} more</button>` : k === "style" && ui.allStyles ? `<button class="more" data-more>Show fewer</button>` : "") +
+      `</details>`;
+  }
+  const guests = state.albums.filter((a) => a.visitor).length;
+  if (guests) html += `<details class="facet" data-facet="guests" ${ui.closed.has("guests") ? "" : "open"}><summary>Guests</summary>` +
+    `<label><input type="checkbox" data-guests ${state.visitors ? "checked" : ""}><span>Include guests' records</span><small>${guests}</small></label></details>`;
+  $("#facets").innerHTML = html;
+  const pills = FACETS.flatMap(([k, title]) => state.f[k].map((v) => `<button class="pill" data-unset="${k}" data-v="${esc(v)}">${esc(v)}</button>`));
+  if (state.visitors) pills.push(`<button class="pill" data-unset="guests">Guests' records</button>`);
+  $("#active").innerHTML = pills.join("") + (pills.length > 1 ? `<button class="clearall" data-clear>Clear all</button>` : "");
+  $("#fcount").textContent = pills.length ? String(pills.length) : "";
+  document.querySelectorAll(".sidehead [data-clear]").forEach((b) => { b.hidden = !pills.length; });
+}
+
 function render() {
   const q = norm(state.q.trim());
-  let list = state.albums.filter((a) => (state.visitors || !a.visitor) && (!state.rpm || String(rpmOf(a)) === state.rpm));
-  if (state.sort === "recent" && !q && !state.rpm) list = state.provisional.concat(list);   // speed unknown: "All" only
-  const songs = [];
-  if (q) {
-    list = list.filter((a) => {
-      const hit = a.tracks.filter((t) => norm(t.title).includes(q));
-      hit.forEach((t) => songs.push({ t, a }));
-      return hit.length || norm(a.artist).includes(q) || norm(a.title).includes(q) || norm(a.shelf).includes(q);
-    });
-  }
+  let list = state.albums.filter((a) => passes(a));
+  if (state.sort === "recent" && !q && !anyFilter()) list = state.provisional.concat(list);   // speed/genre unknown: unfiltered only
+  const songs = [], score = new Map();
+  if (q) list = list.filter((a) => { const v = textHit(a, q, songs); if (v) score.set(a, v); return v; });
+  if (q) songs.sort((x, y) => y.s - x.s);
+  const close = q && [...score.values()].some((v) => v === 1);
   const az = (x, y) => norm(x.artist).localeCompare(norm(y.artist)) || (x.year || "").localeCompare(y.year || "");
   const addedAt = (a) => Date.parse(a.added || "") || 0;
-  list.sort(state.sort === "recent" ? (x, y) => playedAt(y) - playedAt(x)
-    : state.sort === "added" ? (x, y) => addedAt(y) - addedAt(x) || az(x, y)
-    : az);
+  const yr = (a) => parseInt(a.year, 10) || 0;
+  const g = (a) => a.genre || NOGENRE;
+  list.sort({
+    recent: (x, y) => playedAt(y) - playedAt(x),
+    added: (x, y) => addedAt(y) - addedAt(x) || az(x, y),
+    year: (x, y) => (yr(y) - yr(x)) || az(x, y),
+    "year-asc": (x, y) => ((yr(x) || 1e4) - (yr(y) || 1e4)) || az(x, y),
+    plays: (x, y) => (y.plays || 0) - (x.plays || 0) || playedAt(y) - playedAt(x) || az(x, y),
+    genre: (x, y) => (!x.genre) - (!y.genre) || g(x).localeCompare(g(y)) || az(x, y),
+  }[state.sort] || az);
+  if (q) list.sort((x, y) => (score.get(y) || 0) - (score.get(x) || 0));     // stable: keeps the chosen order within a score
+  drawFacets(q);
+  writeURL();
 
   $("#count").textContent = q
-    ? `${songs.length} song${songs.length === 1 ? "" : "s"} · ${list.length} record${list.length === 1 ? "" : "s"} match “${state.q.trim()}”`
+    ? `${songs.length} song${songs.length === 1 ? "" : "s"} · ${list.length} record${list.length === 1 ? "" : "s"} match “${state.q.trim()}”${close ? " (incl. close matches)" : ""}`
     : `${list.length} record${list.length === 1 ? "" : "s"}`;
   $("#songs").hidden = !songs.length;
   $("#songs").innerHTML = songs.slice(0, 50).map(({ t, a }) =>
     `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${badge(a) ? ` (${badge(a)})` : ""}</span></li>`).join("");
-  $("#grid").innerHTML = list.map((a) => `
+  const sub = (a) => a.provisional ? "▶ not in the catalog yet"
+    : state.sort === "plays" ? `${a.plays || 0} side${a.plays === 1 ? "" : "s"} played`
+    : state.sort === "added" && a.added ? "Added " + new Date(a.added).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" })
+    : a.year || "";
+  const card = (a) => `
     <button class="rec" data-id="${esc(a.id)}">
       <div class="art">${art(a)}</div>
       <div class="meta"><div class="t">${esc(a.title)}${badge(a) ? `<span class="badge">${badge(a)}</span>` : ""}${a.visitor ? `<span class="badge">guest</span>` : ""}</div>
-      <div class="a">${esc(a.artist)}</div><div class="y">${a.provisional ? "▶ not in the catalog yet" : esc(a.year || "")}</div></div>
-    </button>`).join("");
+      <div class="a">${esc(a.artist)}</div><div class="y">${esc(sub(a))}</div></div>
+    </button>`;
+  let html = "", cur = null;
+  for (const a of list) {
+    if (state.sort === "genre" && g(a) !== cur) {
+      cur = g(a);
+      html += `<h3 class="ghead">${esc(cur)} <small>${list.filter((x) => g(x) === cur).length}</small></h3>`;
+    }
+    html += card(a);
+  }
+  $("#grid").innerHTML = html;
 }
 
 // "Shelf · between X and Y": neighbours are the quickest way to find a spine.
@@ -95,6 +236,8 @@ function open(id) {
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
       <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${speed(a)}</div>
       <div class="y">${a.visitor ? "👤 A guest brought this one to play: it isn't in the collection" : `📍 ${where(a)}`}</div>
+      ${a.genre ? `<div class="genre">${esc([a.genre, ...(a.genres || [])].join(" / "))}${a.styles?.length ? " · " + esc(a.styles.join(", ")) : ""}</div>` : ""}
+      ${a.plays ? `<div class="y">Played ${a.plays} side${a.plays === 1 ? "" : "s"}</div>` : ""}
       ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}
       ${a.added ? `<div class="y">Added ${esc(new Date(a.added).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }))}</div>` : ""}
       ${a.musicbrainz ? `<div class="y"><a href="${esc(a.musicbrainz)}" style="color:var(--accent)">MusicBrainz</a></div>` : ""}<div class="reqslot" data-id="${esc(a.id)}"></div></div></div>
@@ -107,29 +250,54 @@ document.addEventListener("click", (e) => {
   const rec = e.target.closest(".rec");
   if (rec) return open(rec.dataset.id);
   if (e.target.closest(".close") || e.target === $("#dlg")) return $("#dlg").close();
-  const vis = e.target.closest("[data-visitors]");
-  if (vis) {
-    state.visitors = !state.visitors;
-    vis.setAttribute("aria-pressed", state.visitors);
+  const un = e.target.closest("[data-unset]");
+  if (un) {
+    if (un.dataset.unset === "guests") state.visitors = false;
+    else state.f[un.dataset.unset] = state.f[un.dataset.unset].filter((v) => v !== un.dataset.v);
     return render();
   }
-  const chip = e.target.closest(".chips button");
-  if (chip) {
-    chip.parentElement.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b === chip));
-    if ("rpm" in chip.dataset) state.rpm = chip.dataset.rpm;
-    if (chip.dataset.sort) state.sort = chip.dataset.sort;
-    render();
+  if (e.target.closest("[data-clear]")) {
+    for (const [k] of FACETS) state.f[k] = [];
+    state.visitors = false;
+    return render();
   }
+  if (e.target.closest("[data-more]")) { ui.allStyles = !ui.allStyles; return render(); }
+  if (e.target.closest("#fbtn")) return drawer(true);
+  if (e.target.closest("#sideclose") || e.target === $("#scrim")) return drawer(false);
 });
+document.addEventListener("change", (e) => {
+  const box = e.target.closest("[data-f]");
+  if (box) {
+    const k = box.dataset.f, v = box.value;
+    state.f[k] = box.checked ? [...new Set([...state.f[k], v])] : state.f[k].filter((x) => x !== v);
+    return render();
+  }
+  if (e.target.closest("[data-guests]")) { state.visitors = e.target.checked; return render(); }
+  const ack = e.target.closest("[data-ack]");
+  if (ack) { ack.checked ? ui.ack.add(ack.dataset.ack) : ui.ack.delete(ack.dataset.ack); return drawDialogButton(); }
+  if (e.target.id === "sort") { state.sort = e.target.value; return render(); }
+});
+document.addEventListener("toggle", (e) => {          // remember which facet sections are collapsed
+  const d = e.target.closest?.("details[data-facet]");
+  if (d) d.open ? ui.closed.delete(d.dataset.facet) : ui.closed.add(d.dataset.facet);
+}, true);
+function drawer(open) {
+  $("#side").classList.toggle("open", open);
+  $("#scrim").hidden = !open;
+  $("#fbtn").setAttribute("aria-expanded", open);
+}
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && $("#side").classList.contains("open")) drawer(false); });
+window.addEventListener("popstate", () => { readURL(); syncSort(); render(); });
+$("#sort").innerHTML = SORTS.map(([k, l]) => `<option value="${k}">${esc(l)}</option>`).join("");
+const syncSort = () => { $("#sort").value = state.sort; };
 $("#q").addEventListener("input", (e) => { state.q = e.target.value; render(); });
 
 fetch("catalog.json", { cache: "no-cache" })
   .then((r) => r.json())
   .then((cat) => {
     state.albums = cat.albums;
-    const guests = cat.albums.filter((a) => a.visitor).length;
-    $("#visitors").hidden = !guests;                       // the toggle only appears once a guest record exists
-    if (guests) $("#visitors button").textContent = `Guests' records (${guests})`;
+    readURL();                                            // facets/sort/search from the ?query
+    syncSort();
     if (typeof loadRecent === "function") { loadPlays(); loadRecent(); }
     $("#foot").innerHTML = `Updated ${esc(cat.generated)} · ♪ = heard on the turntable · <a href="catalog.json" style="color:inherit">catalog.json</a> · <a href="https://db-ip.com" style="color:inherit">IP Geolocation by DB-IP</a>`;
     render();
@@ -156,7 +324,7 @@ let live = null;                       // current server state; null = unknown /
 const voter = localStorage.vinylVoter ||
   (localStorage.vinylVoter = crypto.randomUUID ? crypto.randomUUID() : Math.random().toString(36).slice(2) + Date.now().toString(36));
 function votedSet() {
-  try { const v = JSON.parse(localStorage.vinylVoted || "{}"); return v.p === live?.party_id ? v.ids : []; } catch { return []; }
+  try { const v = JSON.parse(localStorage.vinylVoted || "{}"); return (v.p === live?.party_id && v.ids) || []; } catch { return []; }
 }
 const hasVoted = (id) => votedSet().includes(id);
 function markVoted(id) {
@@ -271,6 +439,8 @@ function drawListenersDialog(open = false) {
 function drawNow() {
   const box = $("#now"), n = live;
   const party = !!(n && n.party), on = !!(n && n.live);
+  const dot = $("#livedot");
+  if (dot) { dot.classList.toggle("on", on); dot.title = on ? "Live now" : "Not live right now"; }
   if (!playing && !on && !party) { box.hidden = true; return; }
   const p = on && n.playing && !/^unknown/i.test(n.playing.title || "") ? n.playing : null;
   let line = on ? "Live from the turntable" : "Between records", from = "", cover = "";
@@ -280,23 +450,34 @@ function drawNow() {
     if (p.album) from = `from <i>${esc(p.album)}</i>`;
     cover = (a && a.cover) || p.image || "";
   }
-  const reqs = party ? n.requests.map((r) => {
+  const item = (r) => {
     const a = state.albums.find((x) => x.id === r.id), v = hasVoted(r.id);
     return `<li><button class="rq" data-open="${esc(r.id)}">${a && a.cover ? `<img src="${esc(a.cover)}" alt="">` : "<span>💿</span>"}
         <span><b>${esc(r.title)}</b><br><small>${esc(r.artist)}</small></span></button>
       <button class="up" data-up="${esc(r.id)}" aria-pressed="${v}" ${v ? "disabled" : ""} aria-label="Upvote ${esc(r.title)}">▲ ${r.votes}</button></li>`;
-  }).join("") : "";
+  };
+  // Requests split by format: LPs vs singles (7" / 12"), each in vote order as the turntable sent them.
+  const single = (r) => isSingle(state.albums.find((x) => x.id === r.id));
+  const groups = party ? [["LPs", n.requests.filter((r) => !single(r))], ["Singles", n.requests.filter(single)]].filter(([, xs]) => xs.length) : [];
+  const reqs = groups.map(([name, xs]) => (groups.length > 1 ? `<div class="rsub">${name}</div>` : "") + `<ol>${xs.map(item).join("")}</ol>`).join("");
   box.innerHTML = `<div class="nowtop">
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
-      <div><div class="live">${on ? "🔴 ON THE TURNTABLE NOW" : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
+      <div><div class="live">${on ? `<span class="dot on"></span> ON THE TURNTABLE NOW` : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
       <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening") : "press ▶ to listen"}</div></div></div>
-    ${party ? `<div class="reqs"><div class="rh">Requests</div>
-      ${reqs ? `<ol>${reqs}</ol>` : `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
+    ${party ? `<div class="reqs"><div class="rh">Requests${groups.length === 1 ? ` · ${groups[0][0]}` : ""}</div>
+      ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
   box.querySelector(".play").onclick = () => setPlaying(!playing);
   box.hidden = false;
 }
 
+// The catalog record on the turntable now (matched from now-playing's album + artist), or null.
+function nowRecord() {
+  const p = live && live.live && live.playing;
+  if (!p || !p.album) return null;
+  return state.albums.find((x) => norm(x.title) === norm(p.album) && norm(x.artist).includes(norm(p.artist).split(" ")[0])) || null;
+}
+const isSingle = (a) => a && a.kind !== "LP";
 // The "Request" button inside an open record dialog follows live state too.
 function drawDialogButton() {
   const slot = $("#dlg .reqslot");
@@ -304,7 +485,13 @@ function drawDialogButton() {
   const id = slot.dataset.id;
   if (!live || !live.party || state.albums.find((x) => x.id === id)?.visitor) { slot.innerHTML = ""; return; }
   const r = live.requests.find((x) => x.id === id), v = hasVoted(id);
-  slot.innerHTML = `<button class="reqbtn" data-req="${esc(id)}" ${v ? "disabled" : ""}>${
+  // An LP (33⅓) is playing and this is a 45: confirm first (the speed has to change mid-party).
+  const tgt = state.albums.find((x) => x.id === id), cur = nowRecord();
+  const warn = !v && tgt && cur && cur.id !== id && rpmOf(cur) === 33 && rpmOf(tgt) === 45;
+  const ok = !warn || ui.ack.has(id);
+  slot.innerHTML = (warn ? `<label class="speedwarn"><input type="checkbox" data-ack="${esc(id)}" ${ui.ack.has(id) ? "checked" : ""}>
+      <span>An LP is playing at 33⅓ (<i>${esc(cur.title)}</i>). This is a 45, so the speed will need to change. Request it anyway?</span></label>` : "") +
+    `<button class="reqbtn" data-req="${esc(id)}" ${v || !ok ? "disabled" : ""}>${
     v ? (r ? `✓ You're in (${r.votes} vote${r.votes === 1 ? "" : "s"})` : "✓ Requested") :
     r ? `▲ Upvote this request (${r.votes})` : "🙋 Request this record"}</button>`;
 }
@@ -419,7 +606,7 @@ async function loadRecent() {
     prov.forEach((p) => m.set(p.id, p.last));
     state.recent = m;
     state.provisional = prov;
-    if (state.sort === "recent" && state.albums.length) render();
+    if ((state.sort === "recent" || state.sort === "plays") && state.albums.length) render();
   } catch (e) { /* feed unreachable: catalog dates still sort */ }
 }
 // Play data (last played, ♪ heard tracks) is served live (Funnel /plays.json) so plays don't need a git publish.
@@ -436,6 +623,7 @@ async function loadPlays() {
       const x = p.records[a.id];
       if (!x) continue;
       if (x.last_played && x.last_played > (a.last_played || "")) a.last_played = x.last_played;
+      if (x.plays != null) a.plays = x.plays;
       if (x.ntracks === a.tracks.length) x.heard.forEach((i) => { a.tracks[i].heard = true; });
     }
     render();

@@ -10,6 +10,7 @@ Album-level only: we care which songs are on the shelf, not which pressing.
 """
 import argparse, datetime as dt, difflib, hashlib, json, os, re, sqlite3, subprocess, sys, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
+import genres                      # main genre per record (Discogs list) + styles
 import lookup                      # staged MusicBrainz -> Discogs -> Apple -> Wikipedia lookup + the phone question
 from pathlib import Path
 
@@ -98,6 +99,14 @@ def db():
         c.execute("ALTER TABLE records ADD COLUMN added TEXT")
     if "visitor" not in cols:            # 1 = a guest brought it to play; we don't own it (hidden on the page)
         c.execute("ALTER TABLE records ADD COLUMN visitor INTEGER NOT NULL DEFAULT 0")
+    if "plays" not in cols:              # sides played (recomputed by build() from all events)
+        c.execute("ALTER TABLE records ADD COLUMN plays INTEGER NOT NULL DEFAULT 0")
+    if "genre" not in cols:              # main genre (Discogs top-level list) + all genres/styles; see genres.py
+        c.execute("ALTER TABLE records ADD COLUMN genre TEXT")
+        c.execute("ALTER TABLE records ADD COLUMN genres TEXT")         # JSON list, main first
+        c.execute("ALTER TABLE records ADD COLUMN styles TEXT")         # JSON list (Discogs styles)
+        c.execute("ALTER TABLE records ADD COLUMN genre_src TEXT")      # discogs | discogs-master | … | manual
+        c.execute("ALTER TABLE records ADD COLUMN genre_checked TEXT")  # last lookup (also when nothing found)
     return c
 
 
@@ -380,8 +389,9 @@ def build(c, verbose=True):
     found = {}   # key -> record dict
     UNRECOGNISED.clear()
 
-    def merge(key, rec, heard, when, reason):
-        r = found.setdefault(key, {**rec, "heard": [], "first": when, "last": when, "reason": None})
+    def merge(key, rec, heard, when, reason, sides=1):
+        r = found.setdefault(key, {**rec, "heard": [], "first": when, "last": when, "reason": None, "plays": 0})
+        r["plays"] += sides                       # one listening side (a 45 heard on both sides = 2)
         r["heard"] += [h for h in heard if not any(same(h, x) for x in r["heard"])]
         r["first"], r["last"] = min(r["first"], when), max(r["last"], when)
         r["reason"] = r["reason"] or reason
@@ -411,7 +421,7 @@ def build(c, verbose=True):
                 key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(titles[0])}"
                 rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
                        "title": " / ".join(both if reason else titles), "release_id": None, "tracks": [], "year": None}
-                merge(key, rec, both if reason else titles, when, reason)
+                merge(key, rec, both if reason else titles, when, reason, 2 if reason else 1)
                 continue
 
             own = owned_match(c, artist, titles)
@@ -442,7 +452,9 @@ def build(c, verbose=True):
             print(f"  ! skipped {artist}: {e}", file=sys.stderr)
 
     changed = []
+    c.execute("UPDATE records SET plays=0")       # full recompute from events, same as heard/last_played
     for key, r in found.items():
+        c.execute("UPDATE records SET plays=? WHERE key=?", (r["plays"], key))
         old = c.execute("SELECT * FROM records WHERE key=?", (key,)).fetchone()
         if old and old["manual"]:          # added by name: keep it as imported, but record the plays
             heard = json.loads(old["heard"] or "[]")
@@ -586,7 +598,11 @@ def export(c):
             "tracks": [{"n": t["n"], "title": t["title"], **({"len": t["len"]} if t.get("len") else {}),
                         "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
             "last_played": (r["last_played"] or "")[:10] or None,
+            "plays": r["plays"] or 0,
             "shelf": r["shelf"], "shelf_pos": r["shelf_pos"],
+            **({"genre": r["genre"]} if r["genre"] else {}),
+            **({"genres": json.loads(r["genres"])[1:]} if r["genres"] and len(json.loads(r["genres"])) > 1 else {}),
+            **({"styles": json.loads(r["styles"])} if r["styles"] and json.loads(r["styles"]) else {}),
             "musicbrainz": f"https://musicbrainz.org/release-group/{r['rgid']}" if r["rgid"] else None,
         })
     return {"version": 1, "generated": dt.datetime.now(TZ).strftime("%Y-%m-%d"), "count": len(albums), "albums": albums}
@@ -601,8 +617,9 @@ def write_plays(cat):
     recs = {}
     for a in cat["albums"]:
         heard = [i for i, t in enumerate(a["tracks"]) if t["heard"]]
-        if heard or a["last_played"]:
-            recs[a["id"]] = {"last_played": a["last_played"], "heard": heard, "ntracks": len(a["tracks"])}
+        if heard or a["last_played"] or a.get("plays"):
+            recs[a["id"]] = {"last_played": a["last_played"], "heard": heard, "ntracks": len(a["tracks"]),
+                             "plays": a.get("plays", 0)}
     body = {"version": 1, "generated": dt.datetime.now(TZ).isoformat(timespec="seconds"), "records": recs}
     old = json.loads(PLAYS.read_text()) if PLAYS.exists() else {}
     if old.get("records") == recs:
@@ -616,7 +633,7 @@ def write_plays(cat):
 def structure(cat):
     """catalog.json minus everything that changes just because a record was played."""
     return {**cat, "generated": None, "albums": [
-        {**{k: v for k, v in a.items() if k != "last_played"}, "tracks": [{k: v for k, v in t.items() if k != "heard"}
+        {**{k: v for k, v in a.items() if k not in ("last_played", "plays")}, "tracks": [{k: v for k, v in t.items() if k != "heard"}
                                                                           for t in a["tracks"]]}
         for a in cat.get("albums", [])]}
 
@@ -680,6 +697,10 @@ def cmd_sync(a, c):
     build(c)
     pull_45s(c)
     lookup.scan(me, c, UNRECOGNISED)   # finished sides nobody recognised: staged lookup -> push
+    try:                               # new records get a genre within a sync or two (few, paced requests)
+        genres.fill(me, c, limit=GENRES_PER_SYNC, verbose=False)
+    except Exception as e:
+        print(f"genres: {e}", file=sys.stderr)
     if a.publish:
         publish(c)
 
@@ -915,6 +936,45 @@ def cmd_lengths(a, c):
     print(f"{'would add' if a.dry_run else 'added'} {total} track length(s) on {recs} record(s)")
 
 
+GENRES_PER_SYNC = 5
+
+
+def cmd_genres(a, c):
+    n, tried = genres.fill(sys.modules[__name__], c, limit=a.limit, pace=a.pace, force=a.force, dry=a.dry_run)
+    print(f"{'would set' if a.dry_run else 'set'} a genre on {n} of {tried} record(s)")
+    rows = c.execute("SELECT genre, count(*) n FROM records WHERE status='confirmed' GROUP BY 1 ORDER BY 2 DESC")
+    print("  " + " · ".join(f"{r['genre'] or '(none)'} {r['n']}" for r in rows))
+
+
+def cmd_genre(a, c):
+    g = next((x for x in genres.CATEGORIES if x.lower() == a.genre.lower()), None)
+    if not g:
+        sys.exit(f"genre must be one of: {', '.join(genres.CATEGORIES)}")
+    r = c.execute("SELECT * FROM records WHERE id=?", (a.id,)).fetchone()
+    if not r:
+        sys.exit(f"no record {a.id}")
+    old = json.loads(r["genres"] or "[]")
+    c.execute("UPDATE records SET genre=?, genres=?, genre_src='manual' WHERE id=?",
+              (g, json.dumps([g] + [x for x in old if x != g]), a.id))
+    c.commit()
+    print(f"{r['artist']} — {r['title']}: {r['genre'] or '(none)'} -> {g} (manual)")
+
+
+def cmd_shelf_order(a, c):
+    """Suggested shelving: genre, then artist A-Z (ignoring a leading "The"), then year."""
+    key = lambda s: re.sub(r"^the\s+", "", norm(s))
+    rows = c.execute("SELECT * FROM records WHERE status='confirmed' AND visitor=0").fetchall()
+    rows = [r for r in rows if not a.kind or (r["kind"] == 'LP') == (a.kind == "lp")]
+    rows.sort(key=lambda r: (r["genre"] or "~", key(main_artist(r["artist"])), r["year"] or "", norm(r["title"])))
+    cur = None
+    for r in rows:
+        if r["genre"] != cur:
+            cur = r["genre"]
+            print(f"\n## {cur or '(no genre yet)'}")
+        print(f"  {r['artist']} — {r['title']}" + (f" ({r['year']})" if r["year"] else "") +
+              (f"   [now: {r['shelf']}]" if r["shelf"] else ""))
+
+
 def find_record(c, artist, title):
     """The confirmed record best matching artist + title, or None."""
     best = None
@@ -1019,6 +1079,14 @@ def main():
     s.add_argument("--dry-run", action="store_true"); s.add_argument("-v", "--verbose", action="store_true")
     s.add_argument("--pace", type=float, default=3.0, help="min seconds between uncached API requests (default 3)")
     s.set_defaults(f=cmd_lengths)
+    s = sp.add_parser("genres", help="fill in genres (Discogs list; MusicBrainz fallback), paced")
+    s.add_argument("--pace", type=float, default=3.0); s.add_argument("--limit", type=int)
+    s.add_argument("--force", action="store_true", help="redo all except manual"); s.add_argument("--dry-run", action="store_true")
+    s.set_defaults(f=cmd_genres)
+    s = sp.add_parser("genre", help='set a record\'s genre by hand: vinyl genre ID "Funk / Soul"')
+    s.add_argument("id", type=int); s.add_argument("genre"); s.set_defaults(f=cmd_genre)
+    s = sp.add_parser("shelf-order", help="suggested shelving: genre, then artist, then year")
+    s.add_argument("--kind", choices=["lp", "single"], help="only LPs, or only 7\"/12\" singles"); s.set_defaults(f=cmd_shelf_order)
     s = sp.add_parser("have", help="do I have this song/artist?"); s.add_argument("query"); s.set_defaults(f=cmd_have)
     s = sp.add_parser("publish", help="write docs/catalog.json, commit, push"); s.add_argument("--dry-run", action="store_true")
     s.set_defaults(f=lambda a, c: publish(c, a.dry_run))

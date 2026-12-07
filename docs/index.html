@@ -10,15 +10,15 @@
   * { box-sizing: border-box; }
   [hidden] { display:none !important; }
   body { margin:0; font-family: system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--fg); }
-  header { max-width:72rem; margin:0 auto; padding:2rem 1rem 1rem; }
+  header { max-width:84rem; margin:0 auto; padding:2rem 1rem 1rem; }
   h1 { margin:0 0 .25rem; font-size:1.8rem; }
   .sub { color:var(--muted); margin:0 0 1rem; }
   .sub a { color:var(--accent); }
   .bar { display:flex; gap:.5rem; flex-wrap:wrap; align-items:center; }
-  input[type=search] { flex:1 1 18rem; font:inherit; padding:.6rem .8rem; border:1px solid var(--line); border-radius:.5rem; background:var(--card); color:var(--fg); }
+  input[type=search] { min-width:0; flex:1 1 18rem; font:inherit; padding:.6rem .8rem; border:1px solid var(--line); border-radius:.5rem; background:var(--card); color:var(--fg); }
   .chips button { font:inherit; padding:.45rem .8rem; border:1px solid var(--line); border-radius:999px; background:var(--card); color:var(--fg); cursor:pointer; }
   .chips button[aria-pressed=true] { background:var(--fg); color:var(--bg); border-color:var(--fg); }
-  main { max-width:72rem; margin:0 auto; padding:0 1rem 3rem; }
+  main { min-width:0; padding:0 0 3rem; }
   .count { color:var(--muted); margin:.75rem 0; font-size:.9rem; }
   .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(10.5rem, 1fr)); gap:1rem; }
   .rec { background:var(--card); border:1px solid var(--line); border-radius:.6rem; overflow:hidden; cursor:pointer; text-align:left; padding:0; font:inherit; color:inherit; }
@@ -74,39 +74,85 @@
   .places b { color:var(--accent); }
   .now .np { font-weight:600; }
   .now .from { color:var(--muted); font-size:.88rem; }
+  .layout { max-width:84rem; margin:0 auto; padding:0 1rem; display:grid; grid-template-columns:14.5rem minmax(0, 1fr); gap:1.6rem; align-items:start; }
+  .side { position:sticky; top:1rem; max-height:calc(100vh - 2rem); overflow:auto; padding-bottom:1rem; }
+  .sidehead { display:flex; align-items:center; gap:.5rem; padding:.2rem 0 .5rem; border-bottom:1px solid var(--line); }
+  .sidehead b { flex:1; }
+  .clearall { font:inherit; font-size:.85rem; background:none; border:0; color:var(--accent); cursor:pointer; padding:0; }
+  .sideclose, .fbtn, .scrim { display:none; }
+  .facet { border-bottom:1px solid var(--line); padding:.35rem 0 .5rem; }
+  .facet summary { cursor:pointer; font-weight:600; padding:.35rem 0; list-style:none; display:flex; justify-content:space-between; }
+  .facet summary::-webkit-details-marker { display:none; }
+  .facet summary::after { content:"+"; color:var(--muted); } .facet[open] summary::after { content:"–"; }
+  .facet label { display:flex; align-items:center; gap:.5rem; padding:.2rem 0; cursor:pointer; font-size:.92rem; }
+  .facet label span { flex:1; } .facet label small { color:var(--muted); }
+  .facet label.zero { opacity:.45; }
+  .facet input { accent-color:var(--accent); width:1rem; height:1rem; margin:0; }
+  .facet .more { font:inherit; font-size:.85rem; background:none; border:0; color:var(--accent); cursor:pointer; padding:.2rem 0; }
+  .sortby { display:flex; align-items:center; gap:.4rem; color:var(--muted); font-size:.9rem; }
+  .sortby select { font:inherit; color:var(--fg); background:var(--card); border:1px solid var(--line); border-radius:.5rem; padding:.5rem .6rem; }
+  .fcount { margin-left:.4rem; background:var(--accent); color:#fff; border-radius:999px; padding:0 .45rem; font-size:.8rem; }
+  .fcount:empty { display:none; }
+  .active { display:flex; flex-wrap:wrap; gap:.4rem; margin-top:.2rem; }
+  .active:empty { display:none; }
+  .pill { font:inherit; font-size:.85rem; padding:.25rem .6rem; border-radius:999px; border:1px solid var(--line); background:var(--card);
+          color:var(--fg); cursor:pointer; }
+  .pill::after { content:" ×"; color:var(--muted); }
+  .ghead { grid-column:1 / -1; margin:1rem 0 -.25rem; font-size:1.05rem; border-bottom:1px solid var(--line); padding-bottom:.3rem; }
+  .ghead small { color:var(--muted); font-weight:400; }
+  .genre { color:var(--muted); font-size:.88rem; }
+  @media (max-width: 52rem) {
+    .layout { grid-template-columns:minmax(0, 1fr); }
+    #q { flex:1 1 100%; order:-1; min-width:0; }
+    .sortby { flex:1; justify-content:flex-end; }
+    .fbtn { display:inline-block; font:inherit; padding:.55rem .9rem; border:1px solid var(--line); border-radius:.5rem; background:var(--card); color:var(--fg); cursor:pointer; }
+    .side { position:fixed; inset:0 auto 0 0; top:0; z-index:20; width:min(20rem, 86vw); max-height:none; height:100%; background:var(--bg);
+            padding:1rem; transform:translateX(-105%); transition:transform .2s ease; box-shadow:4px 0 24px rgba(0,0,0,.25); }
+    .side.open { transform:none; }
+    .sideclose { display:inline; font:inherit; font-size:1.4rem; background:none; border:0; color:var(--muted); cursor:pointer; padding:0 .3rem; }
+    .scrim { display:block; position:fixed; inset:0; z-index:19; background:rgba(0,0,0,.4); }
+    .scrim[hidden] { display:none; }
+  }
+  .speedwarn { display:flex; gap:.5rem; align-items:flex-start; margin-top:.5rem; padding:.5rem .6rem; border:1px solid var(--accent);
+               border-radius:.5rem; font-size:.88rem; cursor:pointer; }
+  .speedwarn input { accent-color:var(--accent); margin-top:.15rem; flex:none; }
+  .reqs .rsub { font-size:.78rem; font-weight:600; color:var(--muted); margin:.35rem 0 .15rem; }
+  /* live indicator: red = nothing on the stream, green = live from the turntable */
+  .dot { display:inline-block; width:.7em; height:.7em; border-radius:50%; background:#d23b30; vertical-align:-.05em; }
+  .dot.on { background:#2fb350; box-shadow:0 0 0 0 rgba(47,179,80,.6); animation:livepulse 2s infinite; }
+  @keyframes livepulse { 70% { box-shadow:0 0 0 .4em rgba(47,179,80,0); } 100% { box-shadow:0 0 0 0 rgba(47,179,80,0); } }
+  @media (prefers-reduced-motion: reduce) { .dot.on { animation:none; } }
   footer { color:var(--muted); font-size:.82rem; text-align:center; padding:1rem; }
 </style>
 </head>
 <body>
 <header>
   <h1>📀 Crim's Records</h1>
-  <p class="sub">What's on the shelf, cataloged by playing it. 🔴 Listen live right here when the turntable is on, and request a record while the party's going.</p>
+  <p class="sub">What's on the shelf, cataloged by playing it. <span class="dot" id="livedot" title="Not live right now"></span> Listen live right here when the turntable is on, and request a record while the party's going.</p>
   <div class="bar">
-    <input id="q" type="search" placeholder="Search songs, artists, albums…" autocomplete="off" aria-label="Search">
-    <div class="chips" role="group" aria-label="Speed">
-      <button data-rpm="" aria-pressed="true">All</button>
-      <button data-rpm="33" aria-pressed="false">33⅓</button>
-      <button data-rpm="45" aria-pressed="false">45</button>
-    </div>
-    <div class="chips" role="group" aria-label="Sort">
-      <button data-sort="artist" aria-pressed="true">A–Z</button>
-      <button data-sort="recent" aria-pressed="false">Recently played</button>
-      <button data-sort="added" aria-pressed="false">Recently added</button>
-    </div>
-    <div class="chips" id="visitors" role="group" aria-label="Guests" hidden>
-      <button data-visitors aria-pressed="false">Guests' records</button>
-    </div>
+    <button class="fbtn" id="fbtn" aria-controls="side" aria-expanded="false">Filters<span class="fcount" id="fcount"></span></button>
+    <input id="q" type="search" placeholder="Search songs, artists, albums, genres…" autocomplete="off" aria-label="Search">
+    <label class="sortby">Sort <select id="sort" aria-label="Sort by"></select></label>
   </div>
 </header>
-<main>
-  <div class="now" id="now" hidden></div>
-  <div class="count" id="count">Loading…</div>
-  <ul class="songs" id="songs" hidden></ul>
-  <div class="grid" id="grid"></div>
-</main>
+<div class="layout">
+  <aside class="side" id="side" aria-label="Filters">
+    <div class="sidehead"><b>Filters</b><button class="clearall" data-clear hidden>Clear all</button>
+      <button class="sideclose" id="sideclose" aria-label="Close filters">×</button></div>
+    <div id="facets"></div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <main>
+    <div class="now" id="now" hidden></div>
+    <div class="active" id="active"></div>
+    <div class="count" id="count">Loading…</div>
+    <ul class="songs" id="songs" hidden></ul>
+    <div class="grid" id="grid"></div>
+  </main>
+</div>
 <dialog id="dlg"></dialog>
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 <footer id="foot"></footer>
-<script src="app.js?v=e9ef1937c5"></script>
+<script src="app.js?v=119fe70e27"></script>
 </body>
 </html>
