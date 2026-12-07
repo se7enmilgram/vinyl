@@ -103,6 +103,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 54.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/89ff416f-e2af-46bb-9f92-11bbaac08329"
   },
   {
@@ -157,6 +164,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 53.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c175a817-4aed-3ad4-960c-1383184fcd35"
   },
   {
@@ -259,6 +274,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 49.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a9b3e2a7-7aaa-4cea-a374-ed94f604df22"
   },
   {
@@ -286,6 +308,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 111.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ce8dad34-2399-4a3c-8b48-bbe7b99a0f91"
   },
   {
@@ -313,6 +340,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 109.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b84d3bab-ddac-3fb2-9c5d-0772b631007b"
   },
   {
@@ -726,6 +757,15 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 72.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Ballad",
+    "Vocal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/37f711b7-0502-3152-a52e-007aef9bcdb2"
   },
   {
@@ -753,6 +793,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 48.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5"
   },
   {
@@ -780,6 +824,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 58.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": null
   },
   {
@@ -1556,6 +1604,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 55.0,
+   "genre": "Electronic",
+   "styles": [
+    "Euro House"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1a204092-bf1d-4c30-889c-d795ad7e462a"
   },
   {
@@ -1583,6 +1635,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 47.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1a705632-bf99-4901-bee2-3334719cf6bd"
   },
   {
@@ -1699,6 +1755,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 4.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk"
+   ],
    "musicbrainz": null
   },
   {
@@ -1827,6 +1887,15 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 21.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco",
+    "Boogie",
+    "Funk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ba57a465-b9ab-37b7-91c1-4b5d308524e7"
   },
   {
@@ -1854,6 +1923,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e1215ac9-8513-4f5d-a3c3-a14f0651c038"
   },
   {
@@ -1881,6 +1954,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 22.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/db4de86c-a9fd-4051-a15a-f5a357d2cc70"
   },
   {
@@ -2306,6 +2383,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 46.0,
+   "genre": "Jazz",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Funk",
+    "Easy Listening"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/3557b8a2-6652-4bcb-8eba-acedd291c42d"
   },
   {
@@ -2360,6 +2445,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 75.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
   },
   {
@@ -3219,6 +3311,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 63.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -3415,6 +3511,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 59.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6854d058-0b7c-342c-a9e2-729819e11f5a"
   },
   {
@@ -3709,6 +3809,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 29.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cc20006b-59a4-4dac-8a50-9ce7309e40b3"
   },
   {
@@ -4397,6 +4501,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 116.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": null
   },
   {
@@ -4424,6 +4532,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 104.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Funk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/73aa0699-f10c-43a4-b43b-6732a515866e"
   },
   {
@@ -4451,6 +4564,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 56.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7ab7f66b-1217-4369-b000-8d2bbdc7ff41"
   },
   {
@@ -4478,6 +4595,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 106.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cf2edded-6c1f-4894-bc07-de83c2030562"
   },
   {
@@ -4505,6 +4627,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 73.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/db82fb52-f246-36dc-910a-ba709ed22dea"
   },
   {
@@ -4559,6 +4685,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 60.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/32985b9f-6e29-4180-8416-af34c66c3bc5"
   },
   {
@@ -4586,6 +4716,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 117.0,
+   "genre": "Latin",
+   "genres": [
+    "Funk / Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/75fc9859-b9d5-4b12-85de-ddcd79e74198"
   },
   {
@@ -4803,6 +4937,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 79.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul",
+    "Pop"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c837e1d7-c5e5-4853-b83b-291d8a235fb8"
   },
   {
@@ -4840,6 +4982,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 23.0,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/736e4474-91a8-4063-a579-d96f2d9a71b3"
   },
   {
@@ -5183,6 +5329,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 33.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1e5f923a-006f-43f5-bfd0-6254fe27c1aa"
   },
   {
@@ -5536,6 +5686,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 52.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9f83fa77-e307-4653-8449-235e2fbc3601"
   },
   {
@@ -6097,6 +6251,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 51.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b8f45c04-5a39-40cb-8b2d-98202d54bae2"
   },
   {
@@ -6217,6 +6375,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 114.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e8b3fe0b-7eb9-3888-9ced-49f48ea1a873"
   },
   {
@@ -6244,6 +6407,15 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 25.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Disco",
+    "Funk",
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6f1d53f0-5425-3231-92d6-bc1bf2c37595"
   },
   {
@@ -6271,6 +6443,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 24.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Downtempo",
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/785bd42d-d624-42a2-a7de-d269ad2c4e0f"
   },
   {
@@ -7317,6 +7494,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 83.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/006190c7-69cb-4bd1-8f78-4e4d97000fe4"
   },
   {
@@ -7344,6 +7525,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 115.0,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Classic Rock",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/59941a1a-3551-32a6-a1d6-4057ad5f0c27"
   },
   {
@@ -7371,6 +7560,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 45.0,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ca43d00b-4a01-3008-b457-b8188b758f8c"
   },
   {
@@ -7495,6 +7692,17 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 74.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop",
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Soundtrack",
+    "Rock & Roll",
+    "Soft Rock",
+    "Ballad"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/057ac0a7-ead4-4c4a-a950-b82608db70bf"
   },
   {
@@ -8202,6 +8410,12 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 38.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/23b29f62-6452-33d3-86a6-e38bc51f888d"
   },
   {
@@ -8229,6 +8443,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 27.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a1374867-00a6-3a09-854c-e7eb614298e7"
   },
   {
@@ -8427,6 +8645,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 5.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco",
+    "Funk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6c85ffba-ee47-3db3-a719-c0315c84b49b"
   },
   {
@@ -9562,6 +9785,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 108.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -9668,6 +9896,7 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 76.0,
+   "genre": "Funk / Soul",
    "musicbrainz": "https://musicbrainz.org/release-group/1d47216b-7c68-4a10-97b7-d9a21ca14845"
   },
   {
@@ -9938,6 +10167,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 110.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -10047,6 +10281,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 42.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/820a1cef-8fbc-332a-b553-a8c7eeaa2e86"
   },
   {
@@ -10533,6 +10771,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 3.0,
+   "genre": "Electronic",
+   "styles": [
+    "House"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a1a326ec-2200-3ae8-94ad-afa02219e0e8"
   },
   {
@@ -11253,6 +11495,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 57.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347"
   },
   {
@@ -11354,6 +11600,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 36.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -11463,6 +11713,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 61.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
   },
   {
@@ -11968,6 +12222,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 77.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -12094,6 +12352,15 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 62.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Soul",
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/bedfe7bd-cf13-3b58-9121-ea3c28821d08"
   },
   {
@@ -12121,6 +12388,12 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 105.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/98fe95f7-f869-4490-abae-0372e6c5e603"
   },
   {
@@ -12148,6 +12421,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 14.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Soul"
+   ],
    "musicbrainz": null
   },
   {
@@ -12175,6 +12453,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 78.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Vocal",
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9dca969b-6660-44d3-a56d-981ad38202e4"
   },
   {
@@ -12352,6 +12638,7 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 11.0,
+   "genre": "Electronic",
    "musicbrainz": null
   },
   {
@@ -12379,6 +12666,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 39.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ff016440-1dce-37a0-90ae-3fd74fd64225"
   },
   {
@@ -12528,6 +12819,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 35.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2"
   },
   {
@@ -12555,6 +12850,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 64.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/09da6e7c-516f-4472-a681-9f429668f67c"
   },
   {
@@ -13192,6 +13494,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 40.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c4689413-2d7d-41f4-8cc4-1b4f66410861"
   },
   {
@@ -13219,6 +13528,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 71.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -16540,6 +16853,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 67.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": null
   },
   {
@@ -16632,6 +16949,14 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 70.0,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Soul"
+   ],
    "musicbrainz": null
   },
   {
@@ -16659,6 +16984,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 66.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/06b788d1-0f50-4205-8b75-b5a9581e65fc"
   },
   {
@@ -16923,6 +17253,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 44.0,
+   "genre": "Pop",
+   "styles": [
+    "Chanson",
+    "Vocal"
+   ],
    "musicbrainz": null
   },
   {
@@ -16950,6 +17285,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 43.0,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
    "musicbrainz": null
   },
   {
@@ -16977,6 +17316,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 80.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Rock",
+    "Jazz"
+   ],
    "musicbrainz": null
   },
   {
@@ -17004,6 +17348,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 69.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Rock",
+    "Jazz"
+   ],
    "musicbrainz": null
   },
   {
@@ -17187,6 +17536,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 50.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -17490,6 +17844,7 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 65.0,
+   "genre": "Pop",
    "musicbrainz": "https://musicbrainz.org/release-group/df387403-3c72-3883-a7d0-bf39de9c18d6"
   },
   {
@@ -17640,6 +17995,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 31.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Synth-pop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/acf27390-2c75-411c-a5ab-169ce345898c"
   },
   {
@@ -17667,6 +18029,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 30.0,
+   "genre": "Jazz",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/6e1c8668-8989-40ec-8af8-2a6c1bd01abc"
   },
   {
@@ -18058,6 +18427,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 37.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5dbfeca8-e231-405b-8a02-d913b0c8f2ea"
   },
   {
@@ -18085,6 +18458,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 32.0,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5af1e80b-0b2b-47b8-91df-6a0acced76b5"
   },
   {
@@ -18112,6 +18489,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 68.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1f7b2e26-9ff0-4a2e-b613-4dc3ad9fc0d1"
   },
   {
@@ -18170,6 +18551,7 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 28.0,
+   "genre": "Funk / Soul",
    "musicbrainz": null
   },
   {
@@ -18675,6 +19057,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 34.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4"
   },
   {
@@ -18928,6 +19317,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 82.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -19211,6 +19604,12 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 2.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop",
+    "Electronic",
+    "Jazz"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/91d9ccb1-0c30-3413-8b66-9c2e9a2d86a8"
   },
   {
