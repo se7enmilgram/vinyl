@@ -72,6 +72,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 30.0,
+   "genre": "Rock",
+   "styles": [
+    "Southern Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9fec57ed-2bf4-3ac9-844b-6d0a67fd2910"
   },
   {
@@ -224,6 +228,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 10.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f30734f4-333c-344c-98e9-71174cc5ebde"
   },
   {
@@ -455,6 +463,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 35.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Folk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7dedf449-ff09-3914-aed5-d7af9b5bf354"
   },
   {
@@ -620,6 +632,15 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 13.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Vocal",
+    "Ballad",
+    "Soft Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a"
   },
   {
@@ -674,6 +695,10 @@
    "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 10.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f3cc5901-8895-3a8c-ab57-c3485e78ea93"
   },
   {
@@ -1428,6 +1453,17 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 30.0,
+   "genre": "Jazz",
+   "genres": [
+    "Rock",
+    "Blues",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country",
+    "Swing",
+    "Western Swing"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c06066c5-f153-3e81-82b8-5b4d889f60d5"
   },
   {
@@ -1455,6 +1491,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 19.0,
+   "genre": "Electronic",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e62aa9e6-43ca-3e55-b172-8ecef322d25f"
   },
   {
@@ -1482,6 +1522,13 @@
    "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 8.0,
+   "genre": "Electronic",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/607925d0-5bff-3ec7-b3c8-8c93c6d8d99d"
   },
   {
@@ -1917,6 +1964,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 37.0,
+   "genre": "Pop",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Folk Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/418678e7-2807-3bed-a305-11b4181e533e"
   },
   {
@@ -1994,6 +2049,11 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 38.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/412367b1-736e-3cce-8e86-6f8bc067be98"
   },
   {
@@ -2071,6 +2131,16 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 21.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Acoustic",
+    "Pop Rock",
+    "Folk Rock",
+    "Soft Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/70b1a098-51b5-3647-939e-84662aa1bf59"
   },
   {
@@ -2202,6 +2272,13 @@
    "plays": 2,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 9.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f718b53e-5dda-4dfc-bfb3-9bbe1cb97bbd"
   },
   {
@@ -2348,6 +2425,14 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul",
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a8187372-cdb3-3988-8923-619923f2d246"
   },
   {
@@ -2604,6 +2689,13 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 15.0,
+   "genre": "Pop",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Holiday"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/18da723e-aaac-3580-8076-f12dbe15081d"
   },
   {
@@ -2687,6 +2779,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 14.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ef3bb050-a737-4736-8648-97583d888158"
   },
   {
@@ -2764,6 +2860,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 12.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e6d2293c-5d19-40c7-b21a-3eacbbfbb705"
   },
   {
@@ -2859,6 +2959,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 17.0,
+   "genre": "Rock",
+   "styles": [
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/75e8d0ba-65bf-4efa-ba3f-88ff2b13c405"
   },
   {
@@ -2996,6 +3100,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 39.0,
+   "genre": "Rock",
+   "styles": [
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/0411d11f-d310-3425-8f46-a16243d15763"
   },
   {
@@ -3079,6 +3187,11 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 34.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5495ff00-06c2-3361-9284-ed729209dffc"
   },
   {
@@ -3183,6 +3296,7 @@
    "plays": 2,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 12.0,
+   "genre": "Hip Hop",
    "musicbrainz": "https://musicbrainz.org/release-group/3983e82c-8989-4aea-bf24-800db810d663"
   },
   {
@@ -3266,6 +3380,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 33.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Folk Rock",
+    "Soft Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/95cc2c8a-1e35-30ff-a8e2-3f07bc02c134"
   },
   {
@@ -3468,6 +3590,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 5.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9a9c1df8-ad5f-4606-8dc7-eb4ada495ef6"
   },
   {
@@ -3660,6 +3786,10 @@
    "plays": 3,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 10.0,
+   "genre": "Hip Hop",
+   "styles": [
+    "Jazzy Hip-Hop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ab4706d3-5e4c-4f87-a373-bf8e6de1931f"
   },
   {
@@ -3731,6 +3861,13 @@
    "plays": 0,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 4.0,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop"
+   ],
+   "styles": [
+    "Hip Hop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ee122b2e-bd56-4ef9-a884-b5b2548cd8a5"
   },
   {
@@ -3758,6 +3895,7 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 20.0,
+   "genre": "Funk / Soul",
    "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df"
   },
   {
@@ -3835,6 +3973,14 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e13af55a-84e8-31d5-a4cd-f5681616235b"
   },
   {
@@ -4121,6 +4267,14 @@
    "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Pop Rock",
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f58199d9-1c73-4922-900c-8e258ee022c7"
   },
   {
@@ -4209,6 +4363,13 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 15.0,
+   "genre": "Electronic",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
   },
   {
@@ -4908,6 +5069,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 21.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7601dfa7-ecb9-33f6-a004-1a12fe72a1f2"
   },
   {
@@ -4985,6 +5151,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 24.0,
+   "genre": "Rock",
+   "styles": [
+    "Arena Rock",
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1833c951-a01f-3b37-9b37-15e180e69bc8"
   },
   {
@@ -5101,6 +5272,15 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 4.0,
+   "genre": "Jazz",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Big Band",
+    "Swing",
+    "Vocal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/32bedf9b-b7cc-3dd7-8836-b2a913245c28"
   },
   {
@@ -5138,6 +5318,11 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 8.0,
+   "genre": "Jazz",
+   "genres": [
+    "Blues",
+    "Pop"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e6cf268d-7212-48aa-a9fb-9251ee768a32"
   },
   {
@@ -5227,6 +5412,13 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 9.0,
+   "genre": "Jazz",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Vocal"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f3f67720-4dc2-3705-9a02-6ebdb447d2cb"
   },
   {
@@ -5316,6 +5508,7 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 26.0,
+   "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/723f1ee5-790b-4e2e-9252-2db26b81c7e9"
   },
   {
@@ -5370,6 +5563,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 6.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/8c998562-cd41-402e-9b67-ac130e1312ff"
   },
   {
@@ -5695,6 +5892,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 24.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7f88d56f-b24d-4db6-a5cc-3660a0e54757"
   },
   {
@@ -5784,6 +5985,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 6.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Calypso"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/00ad370a-6a17-3036-a852-58b372a455b2"
   },
   {
@@ -5861,6 +6066,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 18.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ece6f20-db6e-39b3-a370-28e6011cddcf"
   },
   {
@@ -5977,6 +6186,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 5.0,
+   "genre": "Jazz",
+   "styles": [
+    "Easy Listening"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e4948903-1c05-419e-b110-de87fa09b0d1"
   },
   {
@@ -6129,6 +6342,13 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cb02a4a7-3ba3-330a-a61b-c3f73ca6e017"
   },
   {
@@ -6206,6 +6426,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 20.0,
+   "genre": "Children's",
+   "styles": [
+    "Choral"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2693a184-c0ef-4a7c-b0ef-d97317e520f4"
   },
   {
@@ -6233,6 +6457,15 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 18.0,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul",
+    "Pop"
+   ],
+   "styles": [
+    "Synth-pop",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/1f83ade1-addc-3ca6-b3f6-1c45df676f3a"
   },
   {
@@ -6322,6 +6555,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 7.0,
+   "genre": "Jazz",
+   "styles": [
+    "Easy Listening"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/d43258b0-7f86-40f7-aeee-83b8ae4a0b3a"
   },
   {
@@ -6387,6 +6624,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "styles": [
+    "Soft Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ac41c72a-7b6a-3822-9384-d4972123490f"
   },
   {
@@ -6716,6 +6958,14 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 22.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock",
+    "Electric Blues"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cfa2ef64-93b2-3c18-96b8-8b446d5262dc"
   },
   {
@@ -7032,6 +7282,14 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 11.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9876b182-fc23-4f19-ba29-0732aeca4e5d"
   },
   {
@@ -7202,6 +7460,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 40.0,
+   "genre": "Pop",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country",
+    "Folk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/39e2e75e-03b5-3428-a856-84c4c2c639a4"
   },
   {
@@ -7565,6 +7831,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 29.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c9bdc207-1ba2-3f76-9a9f-4e77ffd82d92"
   },
   {
@@ -7644,6 +7914,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 27.0,
+   "genre": "Folk, World, & Country",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Soundtrack",
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a9c587b2-ce61-4fe3-9252-86c0c0367484"
   },
   {
@@ -7804,6 +8082,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 25.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
   },
   {
@@ -8036,6 +8318,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 31.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/dac553a2-f49d-3b3a-b5ad-0164c0a58299"
   },
   {
@@ -8113,6 +8399,7 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 17.0,
+   "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/d88a20fe-80ea-33b0-a246-0413b77f4167"
   },
   {
@@ -8632,6 +8919,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 9.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2fbf4c3e-09e5-38f0-ae59-fbdc9ea16b87"
   },
   {
@@ -8840,6 +9131,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 22.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Bluegrass"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7ee37114-7e03-4533-becb-f583d2dc2f5e"
   },
   {
@@ -8917,6 +9212,14 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 23.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country Rock",
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/75874ccb-ab3e-3f58-bb11-096ec50a4711"
   },
   {
@@ -9225,6 +9528,13 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Classic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2efe5386-c16f-3d7c-b908-dcfde4474284"
   },
   {
@@ -9429,6 +9739,12 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 16.0,
+   "genre": "Classical",
+   "styles": [
+    "Choral",
+    "Vocal",
+    "Holiday"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/261b884c-b560-4cb1-bc3c-de192a3d6f69"
   },
   {
@@ -9820,6 +10136,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 25.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/81e9ea0b-e334-35b3-9d10-f9a5f8bea5ae"
   },
   {
@@ -9909,6 +10229,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 10.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/8adbf736-9f1e-4673-b683-81818f007012"
   },
   {
@@ -9936,6 +10260,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 16.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/06d15f53-80f2-46f3-a484-d46d02a09745"
   },
   {
@@ -9963,6 +10291,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 17.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162"
   },
   {
@@ -10040,6 +10372,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 19.0,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock",
+    "New Wave"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c9bff180-434f-3c93-aba5-ff579e3976aa"
   },
   {
@@ -10087,6 +10424,7 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 19.0,
+   "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/18d51564-cdad-48ee-93d6-2dd187eab890"
   },
   {
@@ -10164,6 +10502,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 36.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/eb38ac21-b7a8-3c84-b69a-120b3e0d4356"
   },
   {
@@ -10262,6 +10604,15 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 26.0,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Contemporary R&B",
+    "Disco",
+    "Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/f32fab67-77dd-3937-addc-9062e28e4c37"
   },
   {
@@ -10352,6 +10703,12 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 28.0,
+   "genre": "Pop",
+   "styles": [
+    "Soul",
+    "Funk",
+    "Psychedelic"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/22fc8d45-6802-46f8-8a78-6ae823a9ed92"
   },
   {
@@ -10543,6 +10900,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 27.0,
+   "genre": "Rock",
+   "styles": [
+    "Southern Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/bd6d88d5-c959-38aa-92e2-cbffd469a049"
   },
   {
@@ -10620,6 +10981,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 7.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/17c86f9c-f12d-4c45-a9e7-cd7331fb0602"
   },
   {
@@ -10772,6 +11137,11 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 32.0,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock",
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b25419cf-71bf-3a54-8cd4-2161c61056a0"
   },
   {
@@ -10849,6 +11219,13 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 4.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/a7b29384-fc3f-3e12-80a7-d01173004dde"
   },
   {
@@ -11054,6 +11431,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 16.0,
+   "genre": "Rock",
+   "styles": [
+    "Hard Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/d2f108a7-0614-35e8-922f-4d8d5ebc5d93"
   },
   {
@@ -11140,6 +11522,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 12.0,
+   "genre": "Rock",
+   "styles": [
+    "Psychedelic Rock",
+    "Prog Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/63b88b90-71f4-3ca9-86a4-3de315734e13"
   },
   {
@@ -11223,6 +11610,11 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 28.0,
+   "genre": "Rock",
+   "styles": [
+    "Country Rock",
+    "Southern Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9532683a-233c-3ea7-a467-f61e0f67f3a5"
   },
   {
@@ -11482,6 +11874,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 41.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country",
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cfa15015-50a8-31e3-b559-bb6a75367025"
   },
   {
@@ -11536,6 +11936,11 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 9.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ebafce35-df95-4b8c-aa89-a1f37b17e460"
   },
   {
@@ -11634,6 +12039,7 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 13.0,
+   "genre": "Rock",
    "musicbrainz": "https://musicbrainz.org/release-group/4993edc8-cc25-3e7d-9ec5-51280c337fec"
   },
   {
@@ -11846,6 +12252,11 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 2.0,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ea8ee7e6-297a-33ab-bbee-803c6f4785e4"
   },
   {
@@ -11905,6 +12316,15 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Hip Hop",
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Metalcore",
+    "Pop Rap",
+    "Experimental"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/63a36b5d-ab1c-499c-b236-f9015b35e2e4"
   },
   {
@@ -12077,6 +12497,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 12.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/9311be15-c401-43fa-aa98-1b6e7bb5c78b"
   },
   {
@@ -12579,6 +13003,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 18.0,
+   "genre": "Rock",
+   "styles": [
+    "Rockabilly"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/05ced530-5077-3a59-9c27-e2d9fe497598"
   },
   {
@@ -12868,6 +13296,12 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 20.0,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Rock & Roll",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/bb46777f-f2ab-347f-abc1-1f9cb1903882"
   },
   {
@@ -12939,6 +13373,15 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 14.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock",
+    "Rock & Roll",
+    "Psychedelic Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/422b969e-81f1-39ab-af7a-e1e9d07a7935"
   },
   {
@@ -13125,6 +13568,14 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 42.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues"
+   ],
+   "styles": [
+    "Blues Rock",
+    "Southern Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/fcbee4c6-70fb-3347-9497-0c67a39885fd"
   },
   {
@@ -13250,6 +13701,19 @@
    "plays": 0,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 6.0,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop"
+   ],
+   "styles": [
+    "Leftfield",
+    "House",
+    "Abstract",
+    "Downtempo",
+    "Instrumental",
+    "Plunderphonics",
+    "Nu-Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/28438e4f-3710-459f-a332-a1eba9dd1f26"
   },
   {
@@ -13572,6 +14036,20 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop",
+    "Pop"
+   ],
+   "styles": [
+    "Downtempo",
+    "House",
+    "Disco",
+    "UK Garage",
+    "Indie Pop",
+    "Hip Hop",
+    "Indie Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/ad5a6f0f-3444-4ebd-8a98-ce6dfb1bfabe"
   },
   {
@@ -14443,6 +14921,10 @@
    "plays": 5,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 19.0,
+   "genre": "Rock",
+   "styles": [
+    "Rock & Roll"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/055be730-dcad-31bf-b550-45ba9c202aa3"
   },
   {
@@ -16380,6 +16862,13 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 1.0,
+   "genre": "Rock",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/70a3b013-4dd3-3868-9380-30ebd3cf958a"
   },
   {
@@ -16592,6 +17081,12 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 3.0,
+   "genre": "Rock",
+   "styles": [
+    "Experimental",
+    "Prog Rock",
+    "Post-Hardcore"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/605124dd-0f2a-382b-a8ba-720658c1fe45"
   },
   {
@@ -16657,6 +17152,14 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 15.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Southern Rock",
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/2fc1b956-f452-3eaa-a7b5-306c3f5d974f"
   },
   {
@@ -16956,6 +17459,10 @@
    "plays": 0,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 19.0,
+   "genre": "Folk, World, & Country",
+   "genres": [
+    "Funk / Soul"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/0ec57ce0-987b-3ea4-b3de-ba1db6488b4b"
   },
   {
@@ -17078,6 +17585,7 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 23.0,
+   "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/980bdc5e-01eb-4e82-8bae-71849e2f7c28"
   },
   {
@@ -17631,6 +18139,10 @@
    "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 13.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/65465e58-5843-4f37-968c-b794023baf7e"
   },
   {
@@ -17685,6 +18197,11 @@
    "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 7.0,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Funk"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/3b2ee045-63ac-41cd-a857-5c407b4949c5"
   },
   {
@@ -18013,6 +18530,10 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 5.5,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/65f493da-825e-3c4d-b012-3a4177c7f4ac"
   },
   {
@@ -18490,6 +19011,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 18.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/b93cd475-3dcb-3284-a9ab-e0e4f724b85c"
   },
   {
@@ -18573,6 +19098,10 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 20.0,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/4fe1b8f8-7574-4c99-b3ce-167a89d240e1"
   },
   {
@@ -18650,6 +19179,11 @@
    "plays": 0,
    "shelf": "70s rock shelf (in plastic sleeves)",
    "shelf_pos": 8.0,
+   "genre": "Rock",
+   "styles": [
+    "Southern Rock",
+    "Pop Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/7c10af57-6f23-3e80-b9f0-b1a189c06b28"
   },
   {
@@ -18838,6 +19372,18 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 43.0,
+   "genre": "Rock",
+   "genres": [
+    "Blues",
+    "Pop",
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country",
+    "Pop Rock",
+    "Folk",
+    "Ballad"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/330a7050-5048-34d9-bf4c-555ed719880a"
   },
   {
@@ -18915,6 +19461,13 @@
    "plays": 0,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 17.0,
+   "genre": "Rock",
+   "genres": [
+    "Folk, World, & Country"
+   ],
+   "styles": [
+    "Country Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/cb1c5a19-7cce-3409-b8b3-9a06193a8faf"
   },
   {
