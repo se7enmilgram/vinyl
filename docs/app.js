@@ -309,10 +309,10 @@ fetch("catalog.json", { cache: "no-cache" })
 // The server completes each response after ~60 s; the browser reconnects and gets a fresh full state.
 const BASE = "https://chombo.tail051b6f.ts.net";
 const STREAM = BASE + "/live.mp3", API = BASE + "/api";
-// HLS: the same MP3 cut into 4 s segments (chombo /hls), served through Fastly. Opt-in until cutover:
-// ?hls=1 turns it on for this browser (sticky), ?hls=0 turns it off. Flip HLS_DEFAULT to make it the default.
+// HLS: the same MP3 cut into 4 s segments (chombo /hls), served through Fastly. The default; ?hls=0 switches this
+// browser to the direct MP3 stream (sticky), ?hls=1 back.
 const HLS_URL = "https://stream.coldvoid.org/hls/live.m3u8", HLS_JS = "hls.light.min.js?v=1.7.5";   // Fastly → chombo /hls
-const HLS_DEFAULT = false;
+const HLS_DEFAULT = true;
 const hlsWanted = (() => {
   try {
     const q = new URLSearchParams(location.search).get("hls");
