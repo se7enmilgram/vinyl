@@ -524,6 +524,20 @@ function drawListenersDialog(open = false) {
   if (open && !dlg.open) dlg.showModal();
 }
 
+// Small "stream URL" button on the card, for VLC / internet-radio apps that want a plain Icecast (MP3) stream.
+const ICE_SVG = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" ' +
+  'stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="1.6" fill="currentColor"/>' +
+  '<path d="M8.5 8.5a5 5 0 0 0 0 7M15.5 8.5a5 5 0 0 1 0 7M5.6 5.6a9 9 0 0 0 0 12.8M18.4 5.6a9 9 0 0 1 0 12.8"/></svg>';
+async function copyStreamUrl(e) {
+  e.preventDefault();
+  try {
+    await navigator.clipboard.writeText(STREAM);
+    toast("Stream URL copied: paste it into VLC or any internet-radio app.");
+  } catch {
+    window.open(STREAM, "_blank", "noopener");             // no clipboard: open the stream itself
+  }
+}
+
 function drawNow() {
   const box = $("#now"), n = live;
   const party = !!(n && n.party), on = !!(n && n.live);
@@ -552,10 +566,13 @@ function drawNow() {
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
       <div><div class="live">${on ? `<span class="dot on"></span> ON THE TURNTABLE NOW` : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
-      <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening" + (hlsWanted ? ` (${transport === "hls" ? "HLS" : "MP3"})` : "")) : "press ▶ to listen"}</div></div></div>
+      <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening" + (hlsWanted ? ` (${transport === "hls" ? "HLS" : "MP3"})` : "")) : "press ▶ to listen"}</div></div>
+      <a class="ice" href="${STREAM}" title="Icecast (MP3) stream for VLC and other players: click to copy the URL"
+         aria-label="Copy the Icecast MP3 stream URL">${ICE_SVG}</a></div>
     ${party ? `<div class="reqs"><div class="rh">Requests${groups.length === 1 ? ` · ${groups[0][0]}` : ""}</div>
       ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
   box.querySelector(".play").onclick = () => setPlaying(!playing);
+  box.querySelector(".ice").onclick = copyStreamUrl;
   box.hidden = false;
 }
 

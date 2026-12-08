@@ -74,6 +74,9 @@
   .places b { color:var(--accent); }
   .now .np { font-weight:600; }
   .now .from { color:var(--muted); font-size:.88rem; }
+  .now .ice { flex:none; margin-left:auto; align-self:flex-start; display:grid; place-items:center; width:1.9rem; height:1.9rem;
+              border-radius:50%; color:var(--muted); opacity:.75; }
+  .now .ice:hover, .now .ice:focus-visible { opacity:1; color:var(--accent); background:color-mix(in srgb, var(--accent) 10%, transparent); }
   .layout { max-width:84rem; margin:0 auto; padding:0 1rem; display:grid; grid-template-columns:14.5rem minmax(0, 1fr); gap:1.6rem; align-items:start; }
   .side { position:sticky; top:1rem; max-height:calc(100vh - 2rem); overflow:auto; padding-bottom:1rem; }
   .sidehead { display:flex; align-items:center; gap:.5rem; padding:.2rem 0 .5rem; border-bottom:1px solid var(--line); }
@@ -153,6 +156,6 @@
 <dialog id="dlg"></dialog>
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 <footer id="foot"></footer>
-<script src="app.js?v=9f801171c4"></script>
+<script src="app.js?v=830a1e58bf"></script>
 </body>
 </html>
