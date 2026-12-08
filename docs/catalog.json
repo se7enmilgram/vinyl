@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-07",
- "count": 282,
+ "generated": "2026-12-08",
+ "count": 283,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -17661,6 +17661,135 @@
    "shelf_pos": 92.0,
    "genre": "Funk / Soul",
    "musicbrainz": null
+  },
+  {
+   "id": "rg:555a9114-6e89-47d8-a237-7c8c82cd245b",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-08T12:14:50-07:00",
+   "artist": "The Neighborhood Kids",
+   "title": "VOICE OF THE REVOLUTION",
+   "year": "2026",
+   "cover": "covers/555a9114-6e89-47d8-a237-7c8c82cd245b.jpg",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "STAND TALL",
+     "len": 308.0,
+     "heard": true
+    },
+    {
+     "n": "2",
+     "title": "THIS IS FOR YOU",
+     "len": 187.0,
+     "heard": true
+    },
+    {
+     "n": "3",
+     "title": "BRAINWASH",
+     "len": 153.0,
+     "heard": true
+    },
+    {
+     "n": "4",
+     "title": "TIME TO GET FREE",
+     "len": 257.0,
+     "heard": true
+    },
+    {
+     "n": "5",
+     "title": "Legend of the Blue Butterfly, Pt. 1- The Neighborhood Kids",
+     "len": 23.0,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "WHO KEEPS US SAFE?",
+     "len": 222.0,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "RISING ABOVE",
+     "len": 196.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "SURVIVE",
+     "len": 278.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Legend of the Blue Butterfly, Pt. 2",
+     "len": 55.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "BIDDI BOMB",
+     "len": 193.0,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "WE THE KIDS",
+     "len": 181.0,
+     "heard": false
+    },
+    {
+     "n": "12",
+     "title": "HUSH!",
+     "len": 225.0,
+     "heard": false
+    },
+    {
+     "n": "13",
+     "title": "BAMBU’S BRRROADCAST",
+     "len": 47.0,
+     "heard": false
+    },
+    {
+     "n": "14",
+     "title": "PUSH",
+     "len": 170.0,
+     "heard": false
+    },
+    {
+     "n": "15",
+     "title": "ONE DAY",
+     "len": 214.0,
+     "heard": false
+    },
+    {
+     "n": "16",
+     "title": "MAMA",
+     "len": 217.0,
+     "heard": false
+    },
+    {
+     "n": "17",
+     "title": "LIVEGOOD",
+     "len": 226.0,
+     "heard": false
+    },
+    {
+     "n": "18",
+     "title": "Legend of the Blue Butterfly, Pt. 3",
+     "len": 40.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-08",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Hip Hop",
+   "styles": [
+    "Pop Rap"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/555a9114-6e89-47d8-a237-7c8c82cd245b"
   },
   {
    "id": "rg:0ec57ce0-987b-3ea4-b3de-ba1db6488b4b",
