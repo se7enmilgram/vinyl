@@ -309,6 +309,17 @@ fetch("catalog.json", { cache: "no-cache" })
 // The server completes each response after ~60 s; the browser reconnects and gets a fresh full state.
 const BASE = "https://chombo.tail051b6f.ts.net";
 const STREAM = BASE + "/live.mp3", API = BASE + "/api";
+// HLS: the same MP3 cut into 4 s segments (chombo /hls), cacheable by a CDN. Opt-in until cutover:
+// ?hls=1 turns it on for this browser (sticky), ?hls=0 turns it off. Flip HLS_DEFAULT to make it the default.
+const HLS_URL = BASE + "/hls/live.m3u8", HLS_JS = "hls.light.min.js?v=1.7.5";
+const HLS_DEFAULT = false;
+const hlsWanted = (() => {
+  try {
+    const q = new URLSearchParams(location.search).get("hls");
+    if (q === "1" || q === "0") localStorage.vinylHls = q;
+    return (localStorage.vinylHls ?? (HLS_DEFAULT ? "1" : "0")) === "1";
+  } catch { return HLS_DEFAULT; }
+})();
 
 // One visit beacon per page load (random id in localStorage, no cookies) -> chombo /beacon -> Loki.
 try {
@@ -335,35 +346,82 @@ function markVoted(id) {
 
 // Player. `playing` = the listener wants audio. If the stream drops (error, server closed it, or silent stall),
 // reconnect with backoff (~1, 2, 4, 8, then 15 s, jittered) at the live point; give up after GIVE_UP_MS.
+// There is no rewind: every start or reconnect joins at the live point, and a pause is a stop.
 const GIVE_UP_MS = 60000, STALL_MS = 8000;
 const rc = { timer: null, attempt: 0, since: 0 };       // reconnect state
 let reconnecting = false, lastTime = 0, lastAdvance = 0;
 let resumeUntil = 0;   // after giving up, live-feed (SSE) recovery may resume playback until this time
 const RESUME_WINDOW_MS = 5 * 60000;
 
+// Transport. HLS goes native where Safari supports it (keeps iOS lock-screen/background playback), else hls.js
+// (Chrome/Firefox/Edge, via MSE). Two HLS failures in a row before audio plays = MP3 for the rest of that listen.
+let transport = "mp3";          // what the current attempt uses: "hls" | "mp3"
+let hlsFails = 0;
+let hls = null;                 // hls.js instance while attached
+const nativeHls = () => /Apple/.test(navigator.vendor || "") && audio.canPlayType("application/vnd.apple.mpegurl") !== "";
+let hlsLoading = null;
+function loadHls() {            // fetch hls.js once; resolves to window.Hls (or rejects)
+  return hlsLoading || (hlsLoading = new Promise((ok, fail) => {
+    const sc = document.createElement("script");
+    sc.src = HLS_JS; sc.async = true;
+    sc.onload = () => (window.Hls ? ok(window.Hls) : fail(new Error("no Hls")));
+    sc.onerror = () => { hlsLoading = null; fail(new Error("hls.js failed to load")); };
+    document.head.appendChild(sc);
+  }));
+}
+// Preload hls.js while idle so ▶ can start it synchronously (play() must run inside the tap for autoplay rules).
+if (hlsWanted && !nativeHls()) (window.requestIdleCallback || setTimeout)(() => loadHls().catch(() => {}));
+
+function detach() {             // stop downloading and release the decoder
+  if (hls) { hls.destroy(); hls = null; }
+  audio.pause(); audio.removeAttribute("src"); audio.load();
+}
+
 function startStream() {
-  audio.src = STREAM + "?t=" + Date.now();                // fresh URL = live point, not a stale buffer
+  detach();
   lastTime = 0; lastAdvance = Date.now();
+  transport = hlsWanted && hlsFails < 2 ? "hls" : "mp3";
+  if (transport === "mp3") audio.src = STREAM + "?t=" + Date.now();   // fresh URL = live point, not a stale buffer
+  else if (nativeHls()) audio.src = HLS_URL;                           // Safari starts at the live edge
+  else if (window.Hls && window.Hls.isSupported()) {
+    const Hls = window.Hls;
+    hls = new Hls({
+      liveSyncDurationCount: 3,          // start ~3 segments (12 s) behind the live edge
+      liveMaxLatencyDurationCount: 5,    // drifted further behind (stall) -> jump back to live
+      maxBufferLength: 12, backBufferLength: 4,
+    });
+    const mine = hls;
+    hls.on(Hls.Events.ERROR, (_, d) => { if (d.fatal && hls === mine) streamTrouble(); });
+    hls.loadSource(HLS_URL);
+    hls.attachMedia(audio);
+  } else {                                // hls.js not loaded (yet / failed) or no MSE: MP3 this time
+    if (window.Hls) hlsFails = 2;         // loaded but unsupported: don't keep trying
+    else loadHls().catch(() => {});
+    transport = "mp3";
+    audio.src = STREAM + "?t=" + Date.now();
+  }
   audio.play().catch((e) => {
     if (e && e.name === "NotAllowedError") { stopStream(); toast("Tap ▶ to resume."); }   // needs a fresh gesture
+    else if (e && e.name === "AbortError") { /* superseded by a newer attempt */ }
     else streamTrouble();
   });
 }
 function stopStream() {
   playing = reconnecting = false;
   clearTimeout(rc.timer); rc.timer = null; rc.attempt = 0;
-  audio.pause(); audio.removeAttribute("src"); audio.load(); // stop downloading
+  detach();
   drawNow();
 }
 function setPlaying(on) {
   resumeUntil = 0;                                        // an explicit ▶/■ overrides any pending auto-resume
   if (!on) return stopStream();
-  playing = true; reconnecting = false; rc.attempt = 0;
+  playing = true; reconnecting = false; rc.attempt = 0; hlsFails = 0;
   startStream();
   drawNow();
 }
 function streamTrouble() {
   if (!playing || rc.timer) return;                       // not ours to fix / retry already scheduled
+  if (transport === "hls") hlsFails++;
   if (!reconnecting) { reconnecting = true; rc.since = Date.now(); drawNow(); }
   if (Date.now() - rc.since > GIVE_UP_MS) {
     stopStream();
@@ -373,23 +431,35 @@ function streamTrouble() {
   }
   const delay = Math.min(1000 * 2 ** rc.attempt, 15000) * (0.8 + Math.random() * 0.4);
   rc.attempt++;
-  audio.pause(); audio.removeAttribute("src"); audio.load();
+  detach();
   rc.timer = setTimeout(() => { rc.timer = null; if (playing) startStream(); }, delay);
 }
 audio.addEventListener("error", streamTrouble);
 audio.addEventListener("ended", streamTrouble);            // a live stream only "ends" when the connection closed
 audio.addEventListener("playing", () => {
+  hlsFails = 0;
   if (reconnecting) { reconnecting = false; rc.attempt = 0; drawNow(); }
   lastAdvance = Date.now();
 });
-// The live feed (SSE) and the stream share one path (Funnel → turntable): when the feed comes back,
+// Paused from outside the page (lock screen, headphones, OS media keys): treat it as ■, so the next ▶ joins live
+// instead of resuming a stale buffer. Our own detach() leaves `playing` false, `reconnecting` true, or a new
+// attempt already playing by the time this (asynchronous) event arrives.
+audio.addEventListener("pause", () => { if (playing && !reconnecting && audio.paused) stopStream(); });
+if ("mediaSession" in navigator) {
+  const ms = navigator.mediaSession, set = (a, f) => { try { ms.setActionHandler(a, f); } catch { /* unsupported */ } };
+  set("play", () => setPlaying(true));
+  set("pause", () => setPlaying(false));
+  set("stop", () => setPlaying(false));
+  for (const a of ["seekbackward", "seekforward", "seekto", "previoustrack", "nexttrack"]) set(a, null);
+}
+// The live feed (SSE) and the stream share one path (Funnel → chombo): when the feed comes back,
 // the stream very likely can too. Called on every SSE "state" (connect); a no-op unless we're in trouble.
 function sseRecovered() {
   if (playing && reconnecting) {                          // retrying: try now instead of waiting out the backoff
     clearTimeout(rc.timer); rc.timer = null; rc.attempt = 0;
     startStream();
   } else if (!playing && Date.now() < resumeUntil) {      // gave up recently: pick up where the listener left off
-    resumeUntil = 0; playing = true; reconnecting = true; rc.since = Date.now(); rc.attempt = 0;
+    resumeUntil = 0; playing = true; reconnecting = true; rc.since = Date.now(); rc.attempt = 0; hlsFails = 0;
     startStream(); drawNow();
   }
 }
@@ -464,7 +534,7 @@ function drawNow() {
       <button class="play" type="button" aria-label="${playing ? "Stop" : "Listen live"}">${playing ? "■" : "▶"}</button>
       ${cover ? `<img src="${esc(cover)}" alt="">` : '<span style="font-size:2rem">📀</span>'}
       <div><div class="live">${on ? `<span class="dot on"></span> ON THE TURNTABLE NOW` : "🎉 LISTENING PARTY"}${listenersText(n)}</div><div class="np">${esc(line)}</div>
-      <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening") : "press ▶ to listen"}</div></div></div>
+      <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening" + (hlsWanted ? ` (${transport === "hls" ? "HLS" : "MP3"})` : "")) : "press ▶ to listen"}</div></div></div>
     ${party ? `<div class="reqs"><div class="rh">Requests${groups.length === 1 ? ` · ${groups[0][0]}` : ""}</div>
       ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
   box.querySelector(".play").onclick = () => setPlaying(!playing);
