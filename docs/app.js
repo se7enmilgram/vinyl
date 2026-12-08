@@ -313,6 +313,15 @@ const STREAM = BASE + "/live.mp3", API = BASE + "/api";
 // browser to the direct MP3 stream (sticky), ?hls=1 back.
 const HLS_URL = "https://stream.coldvoid.org/hls/live.m3u8", HLS_JS = "hls.light.min.js?v=1.7.5";   // Fastly → chombo /hls
 const HLS_DEFAULT = true;
+// Listening heartbeat -> chombo vinyl-presence (join pushes, listener count + log across HLS and MP3). One random id
+// per listen (no cookies); MP3 also carries it on /live.mp3 so the relay and the heartbeat count as one listener.
+const PRESENCE = BASE + "/presence", HB_MS = 20000;
+let listenSid = null, beatStarted = false;
+const newSid = () => (crypto.randomUUID ? crypto.randomUUID() : (Math.random().toString(36).slice(2) + Date.now().toString(36)).padEnd(12, "0"));
+function beat(ev) {
+  if (!listenSid) return;
+  try { navigator.sendBeacon(PRESENCE, JSON.stringify({ sid: listenSid, ev, t: transport })); } catch { /* never break playback */ }
+}
 const hlsWanted = (() => {
   try {
     const q = new URLSearchParams(location.search).get("hls");
@@ -381,7 +390,8 @@ function startStream() {
   detach();
   lastTime = 0; lastAdvance = Date.now();
   transport = hlsWanted && hlsFails < 2 ? "hls" : "mp3";
-  if (transport === "mp3") audio.src = STREAM + "?t=" + Date.now();   // fresh URL = live point, not a stale buffer
+  const mp3 = () => STREAM + "?t=" + Date.now() + (listenSid ? "&sid=" + listenSid : "");   // fresh URL = live point
+  if (transport === "mp3") audio.src = mp3();
   else if (nativeHls()) audio.src = HLS_URL;                           // Safari starts at the live edge
   else if (window.Hls && window.Hls.isSupported()) {
     const Hls = window.Hls;
@@ -398,7 +408,7 @@ function startStream() {
     if (window.Hls) hlsFails = 2;         // loaded but unsupported: don't keep trying
     else loadHls().catch(() => {});
     transport = "mp3";
-    audio.src = STREAM + "?t=" + Date.now();
+    audio.src = mp3();
   }
   audio.play().catch((e) => {
     if (e && e.name === "NotAllowedError") { stopStream(); toast("Tap ▶ to resume."); }   // needs a fresh gesture
@@ -407,6 +417,8 @@ function startStream() {
   });
 }
 function stopStream() {
+  if (beatStarted) beat("stop");
+  beatStarted = false; listenSid = null;
   playing = reconnecting = false;
   clearTimeout(rc.timer); rc.timer = null; rc.attempt = 0;
   detach();
@@ -416,6 +428,7 @@ function setPlaying(on) {
   resumeUntil = 0;                                        // an explicit ▶/■ overrides any pending auto-resume
   if (!on) return stopStream();
   playing = true; reconnecting = false; rc.attempt = 0; hlsFails = 0;
+  listenSid = listenSid || newSid();
   startStream();
   drawNow();
 }
@@ -438,6 +451,7 @@ audio.addEventListener("error", streamTrouble);
 audio.addEventListener("ended", streamTrouble);            // a live stream only "ends" when the connection closed
 audio.addEventListener("playing", () => {
   hlsFails = 0;
+  if (!beatStarted && listenSid) { beatStarted = true; beat("start"); }
   if (reconnecting) { reconnecting = false; rc.attempt = 0; drawNow(); }
   lastAdvance = Date.now();
 });
@@ -460,9 +474,13 @@ function sseRecovered() {
     startStream();
   } else if (!playing && Date.now() < resumeUntil) {      // gave up recently: pick up where the listener left off
     resumeUntil = 0; playing = true; reconnecting = true; rc.since = Date.now(); rc.attempt = 0; hlsFails = 0;
+    listenSid = newSid();
     startStream(); drawNow();
   }
 }
+
+setInterval(() => { if (playing && beatStarted) beat("hb"); }, HB_MS);
+addEventListener("pagehide", () => { if (playing && beatStarted) beat("stop"); });
 
 // Silent stalls (dead TCP through a proxy often raises no error): position stops advancing.
 setInterval(() => {
