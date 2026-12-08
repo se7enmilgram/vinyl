@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "count": 282,
  "albums": [
   {
@@ -3638,8 +3638,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 3,
+   "last_played": "2026-12-07",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
@@ -8814,31 +8814,31 @@
      "n": "A1",
      "title": "Immigrant Song",
      "len": 144.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Friends",
      "len": 232.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Celebration Day",
      "len": 205.7,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Since I’ve Been Loving You",
      "len": 443.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Out on the Tiles",
      "len": 241.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -8871,8 +8871,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-06",
+   "plays": 2,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 6.0,
    "genre": "Rock",
@@ -10306,8 +10306,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 4,
+   "last_played": "2026-12-06",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -13031,25 +13031,25 @@
      "n": "A3",
      "title": "Wild Mountain Honey",
      "len": 290.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Serenade",
      "len": 191.1,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Dance, Dance, Dance",
      "len": 137.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A6",
      "title": "Mercury Blues",
      "len": 223.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -13088,8 +13088,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-10-31",
-   "plays": 1,
+   "last_played": "2026-12-06",
+   "plays": 2,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 36.0,
    "genre": "Rock",
@@ -13118,77 +13118,77 @@
      "n": "A1",
      "title": "Uptight (Everything’s Alright)",
      "len": 171.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "I’m Wondering",
      "len": 172.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "I Was Made to Love Her",
      "len": 157.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Hey Love",
      "len": 161.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Blowin’ in the Wind",
      "len": 179.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A6",
      "title": "A Place in the Sun",
      "len": 178.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Contract on Love",
      "len": 138.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Work Out Stevie, Work Out",
      "len": 160.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Fingertips Part 2",
      "len": 172.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Castles in the Sand",
      "len": 130.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Hey Harmonica Man",
      "len": 155.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Nothing’s Too Good for My Baby",
      "len": 156.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-06",
+   "plays": 2,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 29.0,
    "genre": "Funk / Soul",
@@ -14002,7 +14002,7 @@
      "n": "A4",
      "title": "Two Hearts in 3/4 Time",
      "len": 203.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -14014,13 +14014,13 @@
      "n": "B2",
      "title": "Flight Tonight",
      "len": 233.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Close to You",
      "len": 236.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
@@ -14044,7 +14044,7 @@
      "n": "C2",
      "title": "Tonight",
      "len": 140.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
@@ -14089,8 +14089,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-06",
+   "plays": 2,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 6.0,
    "genre": "Electronic",
