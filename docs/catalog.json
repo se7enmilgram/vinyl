@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-08",
- "count": 283,
+ "count": 284,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -3231,25 +3231,25 @@
      "n": "A1",
      "title": "Déjà vu",
      "len": 254.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Helplessly Hoping",
      "len": 161.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Wooden Ships",
      "len": 330.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Teach Your Children",
      "len": 179.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
@@ -3261,7 +3261,7 @@
      "n": "A6",
      "title": "Find the Cost of Freedom",
      "len": 121.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -3279,7 +3279,7 @@
      "n": "B3",
      "title": "Helpless",
      "len": 220.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
@@ -3294,8 +3294,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-08",
+   "plays": 1,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 34.0,
    "genre": "Rock",
@@ -4043,31 +4043,31 @@
      "n": "A1",
      "title": "Jolene",
      "len": 158.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "When Someone Wants to Leave",
      "len": 124.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "River of Happiness",
      "len": 137.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Early Morning Breeze",
      "len": 165.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Highlight of My Life",
      "len": 136.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -4091,7 +4091,7 @@
      "n": "B4",
      "title": "Lonely Comin’ Down",
      "len": 191.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
@@ -4100,8 +4100,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-10-28",
-   "plays": 1,
+   "last_played": "2026-12-08",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -4224,139 +4224,139 @@
      "n": "A1",
      "title": "Rockstar",
      "len": 276.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "World On Fire",
      "len": 261.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Every Breath You Take",
      "len": 262.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Open Arms",
      "len": 197.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Magic Man (Carl Version)",
      "len": 302.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Long As I Can See the Light",
      "len": 251.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Either Or",
      "len": 259.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "I Want You Back",
      "len": 303.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "What Has Rock And Roll Ever Done For You",
      "len": 301.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Purple Rain",
      "len": 471.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "Baby, I Love You Way",
      "len": 298.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
      "title": "I Hate Myself For Loving You",
      "len": 247.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "Night Moves",
      "len": 339.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
      "title": "Wrecking Ball",
      "len": 234.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "(I Can't Get No) Satisfaction",
      "len": 232.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "E1",
      "title": "Keep On Loving You",
      "len": 205.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "E2",
      "title": "Heart Of Glass",
      "len": 221.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "E3",
      "title": "Don't Let The Sun Go Down On Me",
      "len": 342.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "E4",
      "title": "Tried To Rock And Roll Me",
      "len": 231.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "F1",
      "title": "Stairway To Heaven",
      "len": 468.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "F2",
      "title": "We Are The Champions",
      "len": 184.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "F3",
      "title": "Bygones",
      "len": 239.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "F4",
      "title": "My Blue Tears",
      "len": 243.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "G1",
@@ -4401,8 +4401,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-08",
+   "plays": 6,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 11.0,
    "genre": "Rock",
@@ -8724,6 +8724,124 @@
    "musicbrainz": null
   },
   {
+   "id": "rg:8691d12c-abd8-385c-b1eb-d841190124f7",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-08T22:53:41-07:00",
+   "artist": "Lauryn Hill",
+   "title": "The Miseducation of Lauryn Hill",
+   "year": "1998",
+   "cover": "covers/8691d12c-abd8-385c-b1eb-d841190124f7.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Intro",
+     "len": 47.0,
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "Lost Ones",
+     "len": 334.0,
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Ex-Factor",
+     "len": 327.0,
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "To Zion",
+     "len": 369.0,
+     "heard": true
+    },
+    {
+     "n": "A5",
+     "title": "Doo Wop (That Thing)",
+     "len": 320.0,
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "Superstar",
+     "len": 297.0,
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "Final Hour",
+     "len": 256.0,
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "When It Hurts So Bad",
+     "len": 342.0,
+     "heard": true
+    },
+    {
+     "n": "B4",
+     "title": "I Used to Love Him",
+     "len": 340.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "Forgive Them Father",
+     "len": 315.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Every Ghetto, Every City",
+     "len": 315.0,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Nothing Even Matters",
+     "len": 351.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Everything Is Everything",
+     "len": 293.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "The Miseducation of Lauryn Hill",
+     "len": 257.0,
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Can’t Take My Eyes Off of You",
+     "len": 222.0,
+     "heard": false
+    },
+    {
+     "n": "D4",
+     "title": "Tell Him",
+     "len": 281.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-08",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Vocal"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7"
+  },
+  {
    "id": "rg:a995c966-a779-4b73-9000-5aebc1f28f73",
    "kind": "LP",
    "rpm": 33,
@@ -10069,19 +10187,19 @@
      "n": "4",
      "title": "Same but Different",
      "len": 224.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
      "title": "Don't Quit Your Daydream",
      "len": 208.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "6",
      "title": "Trouble Trouble Trouble",
      "len": 230.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
@@ -10105,17 +10223,17 @@
      "n": "10",
      "title": "Can't Lose My Joy",
      "len": 312.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "Baby I Made It",
      "len": 239.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": "2026-10-31",
-   "plays": 2,
+   "last_played": "2026-12-08",
+   "plays": 6,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 8.0,
    "genre": "Hip Hop",
@@ -14245,8 +14363,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 9,
+   "last_played": "2026-12-08",
+   "plays": 11,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 13.0,
    "genre": "Electronic",
@@ -17706,83 +17824,83 @@
      "n": "6",
      "title": "WHO KEEPS US SAFE?",
      "len": 222.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
      "title": "RISING ABOVE",
      "len": 196.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "SURVIVE",
      "len": 278.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "Legend of the Blue Butterfly, Pt. 2",
      "len": 55.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "BIDDI BOMB",
      "len": 193.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "WE THE KIDS",
      "len": 181.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
      "title": "HUSH!",
      "len": 225.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "13",
      "title": "BAMBU’S BRRROADCAST",
      "len": 47.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "14",
      "title": "PUSH",
      "len": 170.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "15",
      "title": "ONE DAY",
      "len": 214.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "16",
      "title": "MAMA",
      "len": 217.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "17",
      "title": "LIVEGOOD",
      "len": 226.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "18",
      "title": "Legend of the Blue Butterfly, Pt. 3",
      "len": 40.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-08",
-   "plays": 1,
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
