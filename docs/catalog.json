@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-08",
- "count": 285,
+ "generated": "2026-12-09",
+ "count": 286,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -2360,8 +2360,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-11-27",
-   "plays": 2,
+   "last_played": "2026-12-09",
+   "plays": 4,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 9.0,
    "genre": "Electronic",
@@ -8908,29 +8908,29 @@
      "n": "D1",
      "title": "Everything Is Everything",
      "len": 293.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "The Miseducation of Lauryn Hill",
      "len": 257.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
      "title": "Can’t Take My Eyes Off of You",
      "len": 222.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "Tell Him",
      "len": 281.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-08",
-   "plays": 3,
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -17154,6 +17154,89 @@
     "Soul"
    ],
    "musicbrainz": null
+  },
+  {
+   "id": "rg:9b1acd78-3d19-37bb-8ca0-5816d44da439",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-09T00:34:46-07:00",
+   "artist": "The Doors",
+   "title": "Strange Days",
+   "year": "1967",
+   "cover": "covers/9b1acd78-3d19-37bb-8ca0-5816d44da439.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Strange Days",
+     "len": 185.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "You’re Lost Little Girl",
+     "len": 181.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Love Me Two Times",
+     "len": 203.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Unhappy Girl",
+     "len": 120.2,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Horse Latitudes",
+     "len": 90.0,
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Moonlight Drive",
+     "len": 180.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "People Are Strange",
+     "len": 130.0,
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "My Eyes Have Seen You",
+     "len": 142.0,
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "I Can’t See Your Face in My Mind",
+     "len": 198.0,
+     "heard": true
+    },
+    {
+     "n": "B4",
+     "title": "When the Music's Over",
+     "len": 660.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-09",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Psychedelic Rock",
+    "Acid Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/9b1acd78-3d19-37bb-8ca0-5816d44da439"
   },
   {
    "id": "rg:5f917a6b-702d-39be-bedb-9ada6118638d",
