@@ -6,9 +6,11 @@ Order (stop at the first stage whose tracklist fits the played side IN ORDER):
   2. Discogs - vinyl releases by artist + played track titles (needs DISCOGS_TOKEN)
   3. Apple Music catalog (iTunes Search/Lookup API)
   4. Wikipedia "Track listing" sections
-Nothing found by this module is added on its own: the best fit goes to your phone (HA_LOOKUP_WEBHOOK) as
-"is it this? [Yes] [Type the name] [Guest's record] [No]" and the answer (answer.py -> lookups.answer) is
-applied on the next sync. Every response is cached in mb_cache (30 days) and each host is rate-limited.
+A confident best fit is FILED on its own (2026-12-08, `confident()`: HANDFUL+ songs in order, the whole side on
+it bar one stray, Shazam's album name agreeing) and announced like vinyl.py's auto-confirms: "Added: X
+[Undo] [Type the right name] [Guest's record]" (announce(); status 'committed'). Anything less goes to your phone
+(HA_LOOKUP_WEBHOOK) as "is it this? [Yes] [Type the name] [Guest's record] [No]". Answers (answer.py ->
+lookups.answer) are applied on the next sync. Every response is cached in mb_cache (30 days) and each host is rate-limited.
 """
 import datetime as dt, hashlib, json, os, re, time, urllib.error, urllib.parse, urllib.request
 
@@ -286,6 +288,38 @@ def _ask(lid, artist, titles, best):
            "link": (best or {}).get("url") or PAGE_URL})
 
 
+def confident(v, best, titles, albums):
+    """The staged lookup's best fit is solid enough to file without asking (same bar as vinyl.album_handful)."""
+    if not best or not best.get("tracks"):
+        return False
+    distinct = {v.norm(t) for t in titles}
+    if best["matched"] < v.HANDFUL or best["matched"] < len(distinct) - (1 if len(distinct) >= 4 else 0):
+        return False
+    names = [a for a in albums if a]
+    return bool(names) and 3 * sum(1 for a in names if v.same(a, best["title"])) >= 2 * len(names)
+
+
+def _committed_push(lid, artist, title, why, image=""):
+    _push({"event": "committed", "id": lid, "title": f"💿 Added to the catalog: {artist}",
+           "message": f"{title}\n{why}", "image": image or "", "tag": f"vinyl-lookup-{lid}", "link": PAGE_URL})
+
+
+def announce(v, c, committed):
+    """vinyl.build() auto-confirmed these (key, record): one 'committed' lookup each, pushed with Undo / Guest / Name."""
+    c.executescript(SCHEMA)
+    for key, r in committed:
+        cur = c.execute("""INSERT OR IGNORE INTO lookups (sig, artist, titles, albums, first, last, status, best, tried,
+                                                          record_key, created, updated)
+                           VALUES (?,?,?, '[]', ?,?, 'committed', ?, 'auto', ?,?,?)""",
+                        (f"auto|{key}", r["artist"], json.dumps(r["heard"]), r["first"], r["last"],
+                         json.dumps({"source": "auto", "title": r["title"], "artist": r["artist"]}), key,
+                         now_iso(), now_iso()))
+        c.commit()
+        if cur.rowcount:
+            print(f"  lookup #{cur.lastrowid}: committed {r['artist']} — {r['title']} ({r['reason']})")
+            _committed_push(cur.lastrowid, r["artist"], r["title"], r["reason"])
+
+
 def scan(v, c, unrecognised):
     """New finished sides -> cascade -> push. Called by sync after build()."""
     c.executescript(SCHEMA)
@@ -297,6 +331,24 @@ def scan(v, c, unrecognised):
         if c.execute("SELECT 1 FROM lookups WHERE sig=?", (sig,)).fetchone():
             continue
         best, tried = cascade(v, c, side["artist"], side["titles"], side["albums"], mb=side.get("mb"))
+        if confident(v, best, side["titles"], side["albums"]):
+            try:
+                key = _file(v, c, best, side["artist"], side["titles"])
+            except Exception as e:
+                print(f"  ! auto-file {best['title']}: {e}")
+                key = None
+            if key:
+                cur = c.execute("""INSERT INTO lookups (sig, artist, titles, albums, first, last, status, best, tried,
+                                                        record_key, created, updated)
+                                   VALUES (?,?,?,?,?,?, 'committed', ?,?,?,?,?)""",
+                                (sig, side["artist"], json.dumps(side["titles"]), json.dumps(side["albums"]),
+                                 side["first"], side["last"], json.dumps(best), ",".join(tried) + "+auto", key,
+                                 now_iso(), now_iso()))
+                c.commit()
+                why = f"{best['matched']}/{len(side['titles'])} songs in order · {best['source']}"
+                print(f"  lookup #{cur.lastrowid}: committed {best['artist']} — {best['title']} ({why})")
+                _committed_push(cur.lastrowid, best["artist"], best["title"], why, best.get("cover_url"))
+                continue
         cur = c.execute("""INSERT INTO lookups (sig, artist, titles, albums, first, last, status, best, tried, created, updated)
                            VALUES (?,?,?,?,?,?, 'asked', ?,?,?,?)""",
                         (sig, side["artist"], json.dumps(side["titles"]), json.dumps(side["albums"]), side["first"], side["last"],
@@ -347,6 +399,9 @@ def apply_answers(v, c):
         titles, albums = json.loads(row["titles"]), json.loads(row["albums"] or "[]")
         best = json.loads(row["best"]) if row["best"] else None
         status, key, note = "declined", None, None
+        if row["sig"].startswith("auto|") or (row["tried"] or "").endswith("+auto"):   # reply to an "Added" push
+            _committed_answer(v, c, row, action, text, titles, albums)
+            continue
         if row["sig"].startswith("test|"):            # `vinyl lookup-test`: prove the round trip, never file anything
             c.execute("UPDATE lookups SET status='test-ok', updated=? WHERE id=?", (now_iso(), row["id"]))
             c.commit()
@@ -379,6 +434,38 @@ def apply_answers(v, c):
         elif status == "failed":
             _push({"event": "filed", "id": row["id"], "title": "💿 Couldn't file that record", "message": note[:200],
                    "tag": f"vinyl-lookup-{row['id']}"})
+
+
+def _committed_answer(v, c, row, action, text, titles, albums):
+    """Undo / Guest / right name for a record that was committed without asking."""
+    old = row["record_key"]
+    r = c.execute("SELECT artist, title FROM records WHERE key=?", (old,)).fetchone()
+    what = f"{r['artist']} — {r['title']}" if r else old
+    status, msg, title = "kept", what, "💿 Kept"
+    try:
+        if action == "undo":
+            c.execute("UPDATE records SET status='rejected', confirmed_by='manual' WHERE key=?", (old,))
+            status, title = "undone", "💿 Removed from the catalog"
+        elif action == "guest":
+            c.execute("UPDATE records SET visitor=1 WHERE key=?", (old,))
+            status, title = "guest", "💿 Guest's record noted"
+        elif action == "name" and text:
+            named, _ = cascade(v, c, row["artist"], titles, albums, name=text)
+            mb_rg = None if named else v.find_album(c, row["artist"], text)
+            cand = named or ({"source": "musicbrainz", "id": mb_rg["id"], "title": mb_rg["title"]} if mb_rg else {"title": text})
+            new = _file(v, c, cand, row["artist"], titles)
+            if new != old:
+                c.execute("UPDATE records SET status='rejected', confirmed_by='manual' WHERE key=?", (old,))
+            n = c.execute("SELECT artist, title FROM records WHERE key=?", (new,)).fetchone()
+            status, title, msg = "renamed", "💿 Filed under the right name", f"{n['artist']} — {n['title']} (not {what})"
+            c.execute("UPDATE lookups SET record_key=? WHERE id=?", (new, row["id"]))
+    except Exception as e:
+        status, title, msg = "failed", "💿 Couldn't change that record", str(e)[:200]
+        print(f"  ! lookup #{row['id']} {action}: {e}")
+    c.execute("UPDATE lookups SET status=?, updated=? WHERE id=?", (status, now_iso(), row["id"]))
+    c.commit()
+    print(f"  lookup #{row['id']}: {status} {msg}")
+    _push({"event": "filed", "id": row["id"], "title": title, "message": msg, "tag": f"vinyl-lookup-{row['id']}"})
 
 
 def test(v, c):

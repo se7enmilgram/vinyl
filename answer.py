@@ -1,6 +1,6 @@
 """vinyl-answer: receives your replies to "unrecognised record" pushes (HA rest_command -> here).
 
-POST /answer  {"id": <lookup id>, "action": "yes"|"name"|"guest"|"no", "text": "<typed name>"}
+POST /answer  {"id": <lookup id>, "action": "yes"|"name"|"guest"|"no"|"undo", "text": "<typed name>"}
 with header X-Vinyl-Token: $ANSWER_TOKEN. Stores the answer in vinyl.db (lookups) and starts vinyl-sync, which
 files the record and confirms by push. Bound to the LAN address only (ANSWER_BIND); NOT a Funnel path.
 """
@@ -12,7 +12,7 @@ from pathlib import Path
 DB = Path(os.environ.get("VINYL_DB", Path.home() / ".local/share/vinyl/vinyl.db"))
 TOKEN = os.environ.get("ANSWER_TOKEN", "")
 HOST, PORT = os.environ.get("ANSWER_BIND", "10.0.32.9:8096").rsplit(":", 1)
-ACTIONS = {"yes", "name", "guest", "no"}
+ACTIONS = {"yes", "name", "guest", "no", "undo"}          # undo: only for "Added" (committed) pushes
 
 
 class H(BaseHTTPRequestHandler):
@@ -40,9 +40,9 @@ class H(BaseHTTPRequestHandler):
             text = str(d.get("text") or "")[:200].strip()
             assert action in ACTIONS and (action != "name" or text)
         except Exception:
-            return self.reply(400, "expected {id, action: yes|name|guest|no, text}")
+            return self.reply(400, "expected {id, action: yes|name|guest|no|undo, text}")
         c = sqlite3.connect(DB, timeout=300)
-        cur = c.execute("UPDATE lookups SET status='answered', answer=?, updated=? WHERE id=? AND status='asked'",
+        cur = c.execute("UPDATE lookups SET status='answered', answer=?, updated=? WHERE id=? AND status IN ('asked', 'committed')",
                         (json.dumps({"action": action, "text": text}), datetime.now(timezone.utc).isoformat(timespec="seconds"), lid))
         c.commit()
         c.close()

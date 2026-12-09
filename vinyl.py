@@ -23,6 +23,8 @@ UA = "vinyl-catalog/0.1 ( https://github.com/se7enmilgram/vinyl )"
 SESSION_BREAK = 12 * 60      # no events this long = new side, even without a side_over (seed data)
 FLIP_WINDOW = 10 * 60        # a 45's B-side within this of its A-side = same record
 AUTO_MIN_TRACKS = 4          # distinct album tracks in one session = confirmed, if side layout is unknown
+HANDFUL = 3                  # "a handful": this many songs in tracklist order + Shazam's album agreeing = committed
+AUTO_COMMITTED = []          # (key, record) auto-confirmed by the last build(): sync announces them (Undo / Guest)
 from zoneinfo import ZoneInfo
 TZ = ZoneInfo("America/Denver")          # was a fixed -06:00, which is wrong half the year
 FORTYFIVE = os.environ.get("VINYL_45S", "http://127.0.0.1:8097/accepted.json")   # label-photo intake app
@@ -384,10 +386,35 @@ def _unrecognised(artist, evs, mb=None):
                          "first": evs[0]["ts"], "last": evs[-1]["ts"], "mb": mb})
 
 
+def album_handful(tracks, heard_in_order, shazam_albums, title):
+    """Reason string if a handful of songs commit to this release even without a whole side (2026-12-08: the side
+    layout of the release MusicBrainz offers often isn't your pressing's, and you may drop the needle mid-side):
+    HANDFUL+ distinct songs of it in tracklist order (one skipped track allowed), nothing from another record (one
+    stray allowed from 4 songs up), and Shazam's album name for the songs agreeing with this release (2/3). Anything
+    short of that stays pending and goes to the phone question (lookup.scan)."""
+    idx = positions(tracks, heard_in_order)
+    pos = []
+    for i in idx:
+        if i is not None and i not in pos:
+            pos.append(i)
+    stray = sum(i is None for i in idx)
+    if len(pos) < HANDFUL or stray > (1 if len(pos) >= 4 else 0):
+        return None
+    if any(b <= a for a, b in zip(pos, pos[1:])) or sum(b - a - 1 for a, b in zip(pos, pos[1:])) > 1:
+        return None
+    names = [a for a in shazam_albums if a]
+    agree = sum(1 for a in names if same(a, title))
+    if not names or 3 * agree < 2 * len(names):
+        return None
+    span = f"{tracks[pos[0]].get('n') or pos[0] + 1}–{tracks[pos[-1]].get('n') or pos[-1] + 1}"
+    return f"{len(pos)} songs in tracklist order ({span}), Shazam's album agrees ({agree}/{len(names)})"
+
+
 def build(c, verbose=True):
     """Recompute candidates from all events; keep each record's status."""
     found = {}   # key -> record dict
     UNRECOGNISED.clear()
+    AUTO_COMMITTED.clear()
 
     def merge(key, rec, heard, when, reason, sides=1):
         r = found.setdefault(key, {**rec, "heard": [], "first": when, "last": when, "reason": None, "plays": 0})
@@ -434,6 +461,8 @@ def build(c, verbose=True):
             if rg:
                 rel = best_release(c, rg["id"], titles) or {"release_id": None, "tracks": [], "vinyl": False, "year": None}
                 reason = album_auto(rel["tracks"], titles, rel["vinyl"]) if rel["tracks"] else None
+                if not reason and rel["tracks"]:
+                    reason = album_handful(rel["tracks"], titles, [e.get("album") for e in evs], rg["title"])
                 rec = {"kind": "LP", "artist": main_artist(artist), "title": rg["title"], "rgid": rg["id"],
                        "release_id": rel["release_id"], "tracks": rel["tracks"], "year": rel["year"]}
                 merge(f"rg:{rg['id']}", rec, titles, when, reason)
@@ -468,6 +497,7 @@ def build(c, verbose=True):
         if status == "pending" and r["reason"]:
             status, by = "confirmed", "auto"
             changed.append(f"auto-confirmed: {r['artist']} — {r['title']} ({r['reason']})")
+            AUTO_COMMITTED.append((key, r))
         elif not old:
             changed.append(f"new candidate: {r['artist']} — {r['title']}")
         c.execute("""INSERT INTO records (key, kind, artist, title, year, rgid, release_id, status, confirmed_by,
@@ -693,8 +723,9 @@ def cmd_sync(a, c):
     if not a.no_pull:
         print(f"pulled {pull(c)} new events from FivePis")
     me = sys.modules[__name__]
-    lookup.apply_answers(me, c)        # your answers to earlier "unrecognised record" pushes
+    lookup.apply_answers(me, c)        # your answers to earlier "unrecognised record" pushes (and Undo / Guest)
     build(c)
+    lookup.announce(me, c, AUTO_COMMITTED)   # auto-confirmed this sync: push "Added" with Undo / Guest / Name
     pull_45s(c)
     lookup.scan(me, c, UNRECOGNISED)   # finished sides nobody recognised: staged lookup -> push
     try:                               # new records get a genre within a sync or two (few, paced requests)
