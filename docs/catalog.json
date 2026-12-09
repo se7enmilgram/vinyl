@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-08",
- "count": 284,
+ "count": 285,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -5819,6 +5819,105 @@
     "Psychedelic Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/36febd65-206c-3f98-b6d5-f790ef8e313a"
+  },
+  {
+   "id": "rg:1f8acd5f-5644-4e52-a649-371389cbf195",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-08T23:04:50-07:00",
+   "artist": "GRiZ",
+   "title": "Mad Liberation",
+   "year": "2012",
+   "cover": "covers/1f8acd5f-5644-4e52-a649-371389cbf195.jpg",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Too Young for Tragedy",
+     "len": 473.0,
+     "heard": true
+    },
+    {
+     "n": "2",
+     "title": "Smash the Funk",
+     "len": 410.0,
+     "heard": true
+    },
+    {
+     "n": "3",
+     "title": "Rock 'n' Roll",
+     "len": 306.0,
+     "heard": true
+    },
+    {
+     "n": "4",
+     "title": "Blastaa",
+     "len": 269.0,
+     "heard": true
+    },
+    {
+     "n": "5",
+     "title": "Live on Arrival",
+     "len": 344.0,
+     "heard": true
+    },
+    {
+     "n": "6",
+     "title": "Where's the Love",
+     "len": 373.0,
+     "heard": true
+    },
+    {
+     "n": "7",
+     "title": "Mr. B",
+     "len": 348.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Fall in Love Too Fast",
+     "len": 261.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Better Than I've Ever Been",
+     "len": 378.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Wonder Why",
+     "len": 461.0,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "The Future Is Now",
+     "len": 370.0,
+     "heard": false
+    },
+    {
+     "n": "12",
+     "title": "See You Again",
+     "len": 389.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-10-27",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop"
+   ],
+   "styles": [
+    "Dubstep",
+    "Glitch",
+    "Future Jazz",
+    "Hip Hop"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/1f8acd5f-5644-4e52-a649-371389cbf195"
   },
   {
    "id": "rg:3db65123-ad4f-42b9-b789-ad86740fb326",
