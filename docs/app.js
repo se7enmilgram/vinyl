@@ -11,6 +11,8 @@ const state = { q: "", sort: "artist", f: { speed: [], genre: [], style: [] }, v
 // Retail-style facets: tick any number of values; values within a facet are OR'd, facets are AND'd. Counts beside each
 // value = what you'd get with that value ticked, given the OTHER facets. Everything lives in the URL
 // (?q=&sort=&speed=33&genre=Rock&genre=Jazz&style=…&guests=1), so views are shareable and back-button friendly.
+// Speed defaults to 33⅓ (45s hidden) when the URL doesn't say; it shows as an ordinary pill, and removing it or
+// "Clear all" shows everything (written as ?speed=all so a reload/share keeps it).
 const SORTS = [["artist", "Artist A–Z"], ["genre", "Genre"], ["added", "Date added (newest)"], ["year", "Release year (newest)"],
                ["year-asc", "Release year (oldest)"], ["plays", "Most played"], ["recent", "Recently played"]];
 const NOGENRE = "No genre yet";
@@ -20,12 +22,15 @@ const FACETS = [
   ["style", "Style", (a) => a.styles || []],
 ];
 const STYLE_SHOWN = 12;
+const DEFAULT_SPEED = ["33⅓"];
+const defaultSpeed = () => state.f.speed.length === 1 && state.f.speed[0] === DEFAULT_SPEED[0];
 const ui = { closed: new Set(), allStyles: false, ack: new Set() };   // ack = 45s confirmed despite an LP playing
 function readURL() {
   const p = new URLSearchParams(location.search);
   state.q = p.get("q") || "";
   state.sort = SORTS.some(([k]) => k === p.get("sort")) ? p.get("sort") : "artist";
   for (const [k] of FACETS) state.f[k] = p.getAll(k).map((v) => (k === "speed" && v === "33" ? "33⅓" : v));
+  state.f.speed = state.f.speed.includes("all") ? [] : state.f.speed.length ? state.f.speed : [...DEFAULT_SPEED];
   state.visitors = p.get("guests") === "1";
   $("#q").value = state.q;
 }
@@ -33,7 +38,11 @@ function writeURL() {
   const p = new URLSearchParams();
   if (state.q.trim()) p.set("q", state.q.trim());
   if (state.sort !== "artist") p.set("sort", state.sort);
-  for (const [k] of FACETS) state.f[k].forEach((v) => p.append(k, k === "speed" && v === "33⅓" ? "33" : v));
+  for (const [k] of FACETS) {
+    if (k === "speed" && defaultSpeed()) continue;
+    if (k === "speed" && !state.f.speed.length) { p.set("speed", "all"); continue; }
+    state.f[k].forEach((v) => p.append(k, k === "speed" && v === "33⅓" ? "33" : v));
+  }
   if (state.visitors) p.set("guests", "1");
   const qs = p.toString();
   if (qs !== location.search.slice(1)) history.replaceState(null, "", location.pathname + (qs ? "?" + qs : "") + location.hash);
@@ -120,7 +129,7 @@ function passes(a, except = "") {
   if (!state.visitors && a.visitor) return false;
   return FACETS.every(([k, , keys]) => k === except || !state.f[k].length || keys(a).some((v) => state.f[k].includes(v)));
 }
-const anyFilter = () => FACETS.some(([k]) => state.f[k].length) || state.visitors;
+const anyFilter = () => FACETS.some(([k]) => state.f[k].length && !(k === "speed" && defaultSpeed())) || state.visitors;
 function drawFacets(q) {
   let html = "";
   for (const [k, title, keys] of FACETS) {
@@ -175,9 +184,12 @@ function render() {
   drawFacets(q);
   writeURL();
 
-  $("#count").textContent = q
-    ? `${songs.length} song${songs.length === 1 ? "" : "s"} · ${list.length} record${list.length === 1 ? "" : "s"} match “${state.q.trim()}”${close ? " (incl. close matches)" : ""}`
-    : `${list.length} record${list.length === 1 ? "" : "s"}`;
+  // 45s hidden by the default speed filter: say how many (that also match the search) and offer to show them.
+  const hidden45 = defaultSpeed() ? state.albums.filter((a) => rpmOf(a) === 45 && passes(a, "speed") && (!q || textHit(a, q))).length : 0;
+  $("#count").innerHTML = (q
+    ? `${songs.length} song${songs.length === 1 ? "" : "s"} · ${list.length} record${list.length === 1 ? "" : "s"} match “${esc(state.q.trim())}”${close ? " (incl. close matches)" : ""}`
+    : `${list.length} record${list.length === 1 ? "" : "s"}`) +
+    (hidden45 ? ` · <button class="show45" data-show45>show ${hidden45} 45${hidden45 === 1 ? "" : "s"}</button>` : "");
   $("#songs").hidden = !songs.length;
   $("#songs").innerHTML = songs.slice(0, 50).map(({ t, a }) =>
     `<li>♪ <b>${esc(t.title)}</b> <span>— ${esc(a.artist)}, <i>${esc(a.title)}</i>${badge(a) ? ` (${badge(a)})` : ""}</span></li>`).join("");
@@ -261,6 +273,7 @@ document.addEventListener("click", (e) => {
     state.visitors = false;
     return render();
   }
+  if (e.target.closest("[data-show45]")) { state.f.speed = []; return render(); }
   if (e.target.closest("[data-more]")) { ui.allStyles = !ui.allStyles; return render(); }
   if (e.target.closest("#fbtn")) return drawer(true);
   if (e.target.closest("#sideclose") || e.target === $("#scrim")) return drawer(false);
