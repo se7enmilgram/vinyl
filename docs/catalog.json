@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-10",
- "count": 286,
+ "count": 287,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -8523,6 +8523,88 @@
    "shelf_pos": null,
    "genre": "Rock",
    "styles": [
+    "Post-Punk"
+   ],
+   "musicbrainz": null
+  },
+  {
+   "id": "discogs:1674233",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-10T12:47:15-07:00",
+   "artist": "Joy Division, Joy Division",
+   "title": "Unknown Pleasures = アンノウン・プレジャーズ",
+   "year": "1984",
+   "cover": "covers/45-26b39e3d2cb9.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Disorder",
+     "len": 216.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Day Of The Lords",
+     "len": 283.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Candidate",
+     "len": 180.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Insight",
+     "len": 240.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "New Dawn Fades",
+     "len": 287.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "She’s Lost Control",
+     "len": 220.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Shadowplay",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Wilderness",
+     "len": 155.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Interzone",
+     "len": 130.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "I Remember Nothing",
+     "len": 360.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "New Wave",
     "Post-Punk"
    ],
    "musicbrainz": null
