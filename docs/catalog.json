@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "count": 286,
  "albums": [
   {
@@ -17169,13 +17169,13 @@
      "n": "A1",
      "title": "Strange Days",
      "len": 185.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "You’re Lost Little Girl",
      "len": 181.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
@@ -17227,7 +17227,7 @@
     }
    ],
    "last_played": "2026-12-09",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
