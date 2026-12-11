@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-10",
- "count": 287,
+ "count": 288,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -809,6 +809,111 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5"
+  },
+  {
+   "id": "rg:66e2fcdd-2338-4491-b128-bb0e2589d8c5",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-10T18:22:41-07:00",
+   "artist": "Big Gigantic",
+   "title": "Brighter Future",
+   "year": "2016",
+   "cover": "covers/66e2fcdd-2338-4491-b128-bb0e2589d8c5.jpg",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Odyssey, Pt. 1",
+     "len": 93.3,
+     "heard": true
+    },
+    {
+     "n": "2",
+     "title": "The Little Things",
+     "len": 286.8,
+     "heard": true
+    },
+    {
+     "n": "3",
+     "title": "Miss Primetime",
+     "len": 215.5,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "C'mon",
+     "len": 237.4,
+     "heard": true
+    },
+    {
+     "n": "5",
+     "title": "All of Me",
+     "len": 228.2,
+     "heard": true
+    },
+    {
+     "n": "6",
+     "title": "Got the Love",
+     "len": 306.3,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Highly Possible",
+     "len": 221.9,
+     "heard": true
+    },
+    {
+     "n": "8",
+     "title": "I've Gotta Know",
+     "len": 280.8,
+     "heard": true
+    },
+    {
+     "n": "9",
+     "title": "No Apologies",
+     "len": 214.9,
+     "heard": true
+    },
+    {
+     "n": "10",
+     "title": "Bring the Funk Back",
+     "len": 226.9,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "Wide Open",
+     "len": 280.3,
+     "heard": false
+    },
+    {
+     "n": "12",
+     "title": "Brighter Future",
+     "len": 227.0,
+     "heard": false
+    },
+    {
+     "n": "13",
+     "title": "Long Time Coming",
+     "len": 139.7,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-10",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop",
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Future Jazz",
+    "Dubstep",
+    "Downtempo"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/66e2fcdd-2338-4491-b128-bb0e2589d8c5"
   },
   {
    "id": "single:billy paul|bring the family back",
@@ -8541,55 +8646,55 @@
      "n": "A1",
      "title": "Disorder",
      "len": 216.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Day Of The Lords",
      "len": 283.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Candidate",
      "len": 180.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Insight",
      "len": 240.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "New Dawn Fades",
      "len": 287.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "She’s Lost Control",
      "len": 220.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Shadowplay",
      "len": 230.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Wilderness",
      "len": 155.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Interzone",
      "len": 130.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
@@ -8598,8 +8703,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-10",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -8966,25 +9071,25 @@
      "n": "B4",
      "title": "I Used to Love Him",
      "len": 340.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "Forgive Them Father",
      "len": 315.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Every Ghetto, Every City",
      "len": 315.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "Nothing Even Matters",
      "len": 351.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
@@ -9011,8 +9116,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-08",
-   "plays": 4,
+   "last_played": "2026-12-10",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
