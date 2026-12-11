@@ -878,29 +878,29 @@
      "n": "10",
      "title": "Bring the Funk Back",
      "len": 226.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "Wide Open",
      "len": 280.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
      "title": "Brighter Future",
      "len": 227.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "13",
      "title": "Long Time Coming",
      "len": 139.7,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-10",
-   "plays": 3,
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -6008,8 +6008,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-10-27",
-   "plays": 2,
+   "last_played": "2026-12-10",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -20130,7 +20130,7 @@
      "heard": false
     },
     {
-     "n": "b5",
+     "n": "B5",
      "title": "The Wurlitzer Prize (I Don’t Want to Get Over You)",
      "len": 125.0,
      "heard": false
