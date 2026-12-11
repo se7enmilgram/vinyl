@@ -202,7 +202,7 @@ def best_release(c, rgid, heard):
     res = mb(c, "release", **{"release-group": rgid, "inc": "media recordings", "limit": 100})
     cands = []
     for rel in res.get("releases", []):
-        tracks = [{"n": t.get("number") or str(t.get("position")), "title": t.get("title"), **mb_len(t)}
+        tracks = [{"n": norm_pos(t.get("number") or str(t.get("position"))), "title": t.get("title"), **mb_len(t)}
                   for m in rel.get("media", []) for t in m.get("tracks", [])]
         vinyl = any("vinyl" in (m.get("format") or "").lower() or '"' in (m.get("format") or "")
                     for m in rel.get("media", []))
@@ -408,6 +408,11 @@ def album_handful(tracks, heard_in_order, shazam_albums, title):
         return None
     span = f"{tracks[pos[0]].get('n') or pos[0] + 1}–{tracks[pos[-1]].get('n') or pos[-1] + 1}"
     return f"{len(pos)} songs in tracklist order ({span}), Shazam's album agrees ({agree}/{len(names)})"
+
+
+def norm_pos(n):
+    """Track position as printed, upper-cased side letters: MusicBrainz sometimes has 'b5' for B5."""
+    return n.upper() if isinstance(n, str) and re.fullmatch(r"[a-z]{1,2}[0-9]{0,2}", n) else n
 
 
 def build(c, verbose=True):
@@ -625,7 +630,7 @@ def export(c):
             **({"visitor": True} if r["visitor"] else {}),
             "artist": r["artist"], "title": r["title"], "year": r["year"],
             "cover": cover(r),
-            "tracks": [{"n": t["n"], "title": t["title"], **({"len": t["len"]} if t.get("len") else {}),
+            "tracks": [{"n": norm_pos(t["n"]), "title": t["title"], **({"len": t["len"]} if t.get("len") else {}),
                         "heard": any(same(h, t["title"]) for h in heard)} for t in tracks],
             "last_played": (r["last_played"] or "")[:10] or None,
             "plays": r["plays"] or 0,
