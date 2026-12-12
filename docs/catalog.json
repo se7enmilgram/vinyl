@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-10",
+ "generated": "2026-12-11",
  "count": 289,
  "albums": [
   {
@@ -3473,7 +3473,7 @@
      "n": "4",
      "title": "BLOOD ON MY HANDS",
      "len": 114.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
@@ -3512,8 +3512,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-11-27",
-   "plays": 2,
+   "last_played": "2026-12-11",
+   "plays": 6,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 12.0,
    "genre": "Hip Hop",
@@ -5263,7 +5263,7 @@
      "n": "ONE 6",
      "title": "Songbird",
      "len": 200.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "TWO 1",
@@ -5296,8 +5296,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-06",
-   "plays": 4,
+   "last_played": "2026-12-11",
+   "plays": 6,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 11.0,
    "genre": "Rock",
@@ -11480,43 +11480,43 @@
      "n": "9",
      "title": "Archipelago",
      "len": 263.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "100 Knives",
      "len": 233.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "Murphy Bed",
      "len": 140.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
      "title": "Pollen",
      "len": 147.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "13",
      "title": "Small Town",
      "len": 77.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "14",
      "title": "Water and Sleep",
      "len": 240.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "15",
      "title": "Telephone Wires",
      "len": 150.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "16",
@@ -11525,8 +11525,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-11-27",
-   "plays": 2,
+   "last_played": "2026-12-10",
+   "plays": 4,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 15.0,
    "genre": "Rock",
@@ -20749,40 +20749,40 @@
      "n": "B1",
      "title": "Get Loose",
      "len": 146.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Watch Me Walk",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Gimme Soul",
      "len": 192.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Bap Bap",
      "len": 158.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Love Inside",
      "len": 187.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Talkin'",
      "len": 149.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-10",
-   "plays": 1,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
