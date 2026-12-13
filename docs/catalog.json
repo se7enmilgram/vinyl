@@ -1536,9 +1536,17 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 0,
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Reggae"
+   ],
+   "styles": [
+    "Dub",
+    "Ambient"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/c0d18068-071d-3d83-a48b-f56813265684"
   },
   {
