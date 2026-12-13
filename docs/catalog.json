@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 290,
+ "count": 291,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1459,6 +1459,89 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9c1b8072-eb1d-33d2-af8c-984d46e40902"
   },
   {
+   "id": "rg:c0d18068-071d-3d83-a48b-f56813265684",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-13T16:53:21-07:00",
+   "artist": "Bob Marley",
+   "title": "Dreams of Freedom: Ambient Translations of Bob Marley in Dub",
+   "year": "1997",
+   "cover": "covers/c0d18068-071d-3d83-a48b-f56813265684.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Rebel Music (3 O’Clock Roadblock)",
+     "len": 619.3,
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "No Woman No Cry",
+     "len": 251.2,
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "The Heathen",
+     "len": 517.8,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Them Belly Full (but We Hungry)",
+     "len": 358.6,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Waiting in Vain",
+     "len": 279.9,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "So Much Trouble in the World",
+     "len": 290.4,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Exodus",
+     "len": 537.4,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Burnin’ and Lootin’",
+     "len": 250.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Is This Love",
+     "len": 271.6,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "One Love (People Get Ready)",
+     "len": 253.1,
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Midnight Ravers",
+     "len": 379.1,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/c0d18068-071d-3d83-a48b-f56813265684"
+  },
+  {
    "id": "rg:c06066c5-f153-3e81-82b8-5b4d889f60d5",
    "kind": "LP",
    "rpm": 33,
@@ -2622,25 +2705,25 @@
      "n": "B1",
      "title": "Birthday Cake",
      "len": 195.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Know Your Chicken",
      "len": 261.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "The Candy Man",
      "len": 192.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Le Pain Perdu",
      "len": 207.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
@@ -2650,7 +2733,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
