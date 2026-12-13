@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-11",
- "count": 289,
+ "generated": "2026-12-13",
+ "count": 290,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -2577,6 +2577,96 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
+  },
+  {
+   "id": "rg:19866bdd-fcdc-34dd-9031-64e50dc482a9",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-13T15:57:50-07:00",
+   "artist": "Cibo Matto",
+   "title": "Viva! La Woman",
+   "year": "1996",
+   "cover": "covers/19866bdd-fcdc-34dd-9031-64e50dc482a9.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Apple",
+     "len": 239.0,
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "Beef Jerky",
+     "len": 145.0,
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Sugar Water",
+     "len": 269.0,
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "White Pepper Ice Cream",
+     "len": 310.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Theme",
+     "len": 650.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Birthday Cake",
+     "len": 195.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Know Your Chicken",
+     "len": 261.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "The Candy Man",
+     "len": 192.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Le Pain Perdu",
+     "len": 207.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Artichoke",
+     "len": 398.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Hip Hop",
+    "Rock",
+    "Pop"
+   ],
+   "styles": [
+    "Downtempo",
+    "Leftfield",
+    "Trip Hop",
+    "Indie Pop",
+    "Shibuya-Kei"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/19866bdd-fcdc-34dd-9031-64e50dc482a9"
   },
   {
    "id": "rg:a8187372-cdb3-3988-8923-619923f2d246",
