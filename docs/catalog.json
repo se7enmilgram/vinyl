@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 301,
+ "count": 314,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1060,6 +1060,37 @@
     "Classic Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/cf3efe8c-3963-30c2-a9ba-a1b1117a5b1a"
+  },
+  {
+   "id": "rg:ac10b976-a3d6-4e32-b33b-e5a17f0ffcea",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Bob Dylan",
+   "title": "Rainy Day Women #12 & 35",
+   "year": null,
+   "cover": "covers/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea.jpg",
+   "tracks": [
+    {
+     "n": null,
+     "title": "Pledging My Time",
+     "heard": true
+    },
+    {
+     "n": null,
+     "title": "Rainy Day Women #12 & 35",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-09",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea"
   },
   {
    "id": "rg:fb48b1dc-412f-36aa-8820-1023c08c46c6",
@@ -4829,6 +4860,33 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/5059e0c2-ac7d-4317-a859-ea81a0d0f43a"
+  },
+  {
+   "id": "discogs:6501523",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Donna Summer",
+   "title": "She Works Hard For The Money",
+   "year": "1983",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "She Works Hard For The Money",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Do Believe (I Feel In Love)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "single:dorothy moore|i believe you",
@@ -9196,6 +9254,34 @@
    "musicbrainz": "https://musicbrainz.org/release-group/d88a20fe-80ea-33b0-a246-0413b77f4167"
   },
   {
+   "id": "discogs:12853188",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Kool & The Gang",
+   "title": "Open Sesame (Part 1) / Open Sesame (Part 2)",
+   "year": "1976",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Open Sesame (Part 1)",
+     "len": 228.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Open Sesame (Part 2)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:6c85ffba-ee47-3db3-a719-c0315c84b49b",
    "kind": "7\"",
    "rpm": 45,
@@ -9372,6 +9458,35 @@
     "Vocal"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/8691d12c-abd8-385c-b1eb-d841190124f7"
+  },
+  {
+   "id": "discogs:314539",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Le Pamplemousse",
+   "title": "Get Your Boom Boom Around The Room",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Get Your Boom Boom Around The Room",
+     "len": 215.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Gitcha Down",
+     "len": 204.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:a995c966-a779-4b73-9000-5aebc1f28f73",
@@ -9919,6 +10034,58 @@
    "musicbrainz": "https://musicbrainz.org/release-group/61de0438-6c34-363f-904e-b4d6267c79b9"
   },
   {
+   "id": "rg:c9a71dde-272b-4321-9be8-68339494cea5",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Lenny Williams",
+   "title": "Shoo Doo Fu Fu Ooh",
+   "year": null,
+   "cover": "covers/c9a71dde-272b-4321-9be8-68339494cea5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Shoo Doo Fu Fu Ooh",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "musicbrainz": "https://musicbrainz.org/release-group/c9a71dde-272b-4321-9be8-68339494cea5"
+  },
+  {
+   "id": "discogs:1395777",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Lenny Williams",
+   "title": "Choosing You",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Choosing You",
+     "len": 208.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Problem Solver",
+     "len": 230.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:7ee37114-7e03-4533-becb-f583d2dc2f5e",
    "kind": "LP",
    "rpm": 33,
@@ -10058,6 +10225,128 @@
     "Bluegrass"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/7ee37114-7e03-4533-becb-f583d2dc2f5e"
+  },
+  {
+   "id": "discogs:7441339",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Liamkins",
+   "title": "Reason Softly Speaks Or Just Make It Louder",
+   "year": "2013",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Reason Softly Speaks",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Strained",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Stranger",
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Through The Blur Of My Tears",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Bomb Of Desire",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "I Wanna Get You Back",
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "Help Me Take Off",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Sleeping Dog",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Countryside",
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "You Can't Come My Way",
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Only Because",
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Stolen Lives",
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "Caryba",
+     "heard": false
+    },
+    {
+     "n": "C5",
+     "title": "Breath Of Spring",
+     "heard": false
+    },
+    {
+     "n": "C6",
+     "title": "Forever And A Half",
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Water And Food",
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Birthday",
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Gnome",
+     "heard": false
+    },
+    {
+     "n": "D4",
+     "title": "Primal Dance",
+     "heard": false
+    },
+    {
+     "n": "D5",
+     "title": "Nowhere To Drive",
+     "heard": false
+    },
+    {
+     "n": "D6",
+     "title": "By Love",
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:75874ccb-ab3e-3f58-bb11-096ec50a4711",
@@ -11858,6 +12147,35 @@
     "Southern Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/bd6d88d5-c959-38aa-92e2-cbffd469a049"
+  },
+  {
+   "id": "discogs:5896630",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Morning",
+   "title": "Bite Your Granny / Feelin' Strong",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Bite Your Granny",
+     "len": 226.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Feelin' Strong",
+     "len": 345.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:17c86f9c-f12d-4c45-a9e7-cd7331fb0602",
@@ -13718,6 +14036,35 @@
     "Theme",
     "Disco"
    ],
+   "musicbrainz": null
+  },
+  {
+   "id": "discogs:12642990",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Smokey Robinson",
+   "title": "Vitamin U",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Vitamin U (Stereo)",
+     "len": 200.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Vitamin U (Mono)",
+     "len": 200.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
    "musicbrainz": null
   },
   {
@@ -19163,6 +19510,28 @@
    "musicbrainz": "https://musicbrainz.org/release-group/acf27390-2c75-411c-a5ab-169ce345898c"
   },
   {
+   "id": "single:the philadelphia international all stars lou rawls billy paul archie bell teddy pendergrass the ojays and dee dee sharp gamble|lets clean up the ghetto",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "The Philadelphia International All-Stars",
+   "title": "Let's Clean Up the Ghetto (12\" Version)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "Let's Clean Up the Ghetto (12\" Version)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:6e1c8668-8989-40ec-8af8-2a6c1bd01abc",
    "kind": "7\"",
    "rpm": 45,
@@ -19755,6 +20124,33 @@
    "musicbrainz": "https://musicbrainz.org/release-group/e4b8ca60-ed8a-4a33-97b7-e98a474138b1"
   },
   {
+   "id": "discogs:2898615",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "The Wailers",
+   "title": "Burnin And Lootin",
+   "year": "2009",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Rastaman Chant",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Burnin And Lootin",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:3b2ee045-63ac-41cd-a857-5c407b4949c5",
    "kind": "7\"",
    "rpm": 45,
@@ -19980,6 +20376,28 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/260d1c96-2062-423f-a123-c51431aea99a"
+  },
+  {
+   "id": "single:various artists|dance and shake your tambourine",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Various Artists",
+   "title": "Dance & Shake Your Tambourine (Beedle's Heavy Disco Edit)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "Dance & Shake Your Tambourine (Beedle's Heavy Disco Edit)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:65f493da-825e-3c4d-b012-3a4177c7f4ac",
@@ -20235,6 +20653,28 @@
    "shelf_pos": 6.0,
    "genre": "Rock",
    "musicbrainz": "https://musicbrainz.org/release-group/1d247c61-91af-37e4-9ba3-f1629cd1dc81"
+  },
+  {
+   "id": "rg:ef8fdd5a-378a-4d44-baa6-1bea255a5feb",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:46:42-07:00",
+   "artist": "Village People",
+   "title": "In Hollywood (Everybody is a Star)",
+   "year": null,
+   "cover": "covers/ef8fdd5a-378a-4d44-baa6-1bea255a5feb.jpg",
+   "tracks": [
+    {
+     "n": null,
+     "title": "In Hollywood (Everybody is a Star)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-11",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/ef8fdd5a-378a-4d44-baa6-1bea255a5feb"
   },
   {
    "id": "rg:4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4",
