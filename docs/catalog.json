@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 298,
+ "count": 299,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -4286,6 +4286,40 @@
     "Hip Hop"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/ee122b2e-bd56-4ef9-a884-b5b2548cd8a5"
+  },
+  {
+   "id": "discogs:1400262",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T20:43:02-07:00",
+   "artist": "Deniece Williams",
+   "title": "That's What Friends Are For",
+   "year": "1977",
+   "cover": "covers/45-729646be25b5.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "That's What Friends Are For",
+     "len": 226.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Watching Over",
+     "len": 233.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:05cada21-1204-4312-8699-6002f113f0df",
