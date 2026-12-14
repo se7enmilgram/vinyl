@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 294,
+ "count": 295,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -19524,6 +19524,40 @@
    "shelf_pos": 28.0,
    "genre": "Funk / Soul",
    "musicbrainz": null
+  },
+  {
+   "id": "rg:e4b8ca60-ed8a-4a33-97b7-e98a474138b1",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:48:38-07:00",
+   "artist": "The Undisputed Truth",
+   "title": "You + Me = Love (Single Version)",
+   "year": null,
+   "cover": "covers/e4b8ca60-ed8a-4a33-97b7-e98a474138b1.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "You + Me = Love (Single Version)",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "You + Me = Love (Single Version) (instrumental?)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/e4b8ca60-ed8a-4a33-97b7-e98a474138b1"
   },
   {
    "id": "rg:3b2ee045-63ac-41cd-a857-5c407b4949c5",
