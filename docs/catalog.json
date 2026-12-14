@@ -821,79 +821,79 @@
    "cover": "covers/66e2fcdd-2338-4491-b128-bb0e2589d8c5.jpg",
    "tracks": [
     {
-     "n": "1",
+     "n": "A1",
      "title": "Odyssey, Pt. 1",
      "len": 93.3,
      "heard": true
     },
     {
-     "n": "2",
+     "n": "A2",
      "title": "The Little Things",
      "len": 286.8,
      "heard": true
     },
     {
-     "n": "3",
+     "n": "A3",
      "title": "Miss Primetime",
      "len": 215.5,
      "heard": true
     },
     {
-     "n": "4",
+     "n": "B1",
      "title": "C'mon",
      "len": 237.4,
      "heard": true
     },
     {
-     "n": "5",
+     "n": "B2",
      "title": "All of Me",
      "len": 228.2,
      "heard": true
     },
     {
-     "n": "6",
+     "n": "B3",
      "title": "Got the Love",
      "len": 306.3,
      "heard": true
     },
     {
-     "n": "7",
+     "n": "C1",
      "title": "Highly Possible",
      "len": 221.9,
      "heard": true
     },
     {
-     "n": "8",
+     "n": "C2",
      "title": "I've Gotta Know",
      "len": 280.8,
      "heard": true
     },
     {
-     "n": "9",
+     "n": "C3",
      "title": "No Apologies",
      "len": 214.9,
      "heard": true
     },
     {
-     "n": "10",
+     "n": "D1",
      "title": "Bring the Funk Back",
      "len": 226.9,
      "heard": true
     },
     {
-     "n": "11",
+     "n": "D2",
      "title": "Wide Open",
      "len": 280.3,
      "heard": true
     },
     {
-     "n": "12",
+     "n": "D3",
      "title": "Brighter Future",
      "len": 227.0,
      "heard": true
     },
     {
-     "n": "13",
+     "n": "D4",
      "title": "Long Time Coming",
      "len": 139.7,
      "heard": true
@@ -12236,7 +12236,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -13673,8 +13673,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-13",
+   "plays": 2,
    "shelf": "45s crate",
    "shelf_pos": 35.0,
    "genre": "Funk / Soul",
