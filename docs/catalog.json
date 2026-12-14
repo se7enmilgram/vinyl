@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 291,
+ "count": 304,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -836,7 +836,7 @@
      "n": "3",
      "title": "Miss Primetime",
      "len": 215.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
@@ -854,7 +854,7 @@
      "n": "6",
      "title": "Got the Love",
      "len": 306.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
@@ -899,8 +899,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-10",
-   "plays": 5,
+   "last_played": "2026-12-13",
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -1060,6 +1060,37 @@
     "Classic Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/cf3efe8c-3963-30c2-a9ba-a1b1117a5b1a"
+  },
+  {
+   "id": "rg:ac10b976-a3d6-4e32-b33b-e5a17f0ffcea",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Bob Dylan",
+   "title": "Rainy Day Women #12 & 35 / Pledging My Time",
+   "year": null,
+   "cover": "covers/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Rainy Day Women #12 & 35",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Pledging My Time",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-09",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Folk Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea"
   },
   {
    "id": "rg:fb48b1dc-412f-36aa-8820-1023c08c46c6",
@@ -1459,6 +1490,33 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9c1b8072-eb1d-33d2-af8c-984d46e40902"
   },
   {
+   "id": "single:bob marley and the wailers|is this love",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Bob Marley",
+   "title": "Is This Love (Remix) / One Love / People Get Ready (Extended Version)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Is This Love (Remix)",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "One Love / People Get Ready (Extended Version)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:c0d18068-071d-3d83-a48b-f56813265684",
    "kind": "LP",
    "rpm": 33,
@@ -1484,31 +1542,31 @@
      "n": "B1",
      "title": "The Heathen",
      "len": 517.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Them Belly Full (but We Hungry)",
      "len": 358.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Waiting in Vain",
      "len": 279.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "So Much Trouble in the World",
      "len": 290.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Exodus",
      "len": 537.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
@@ -1536,7 +1594,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 1,
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -2153,7 +2211,7 @@
     {
      "n": "A",
      "title": "Kung Fu Fighting",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
@@ -2161,8 +2219,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-11-01",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 22.0,
    "genre": "Rock",
@@ -2668,6 +2726,37 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
+  },
+  {
+   "id": "single:cibo matto|white pepper ice cream",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Cibo Matto",
+   "title": "White Pepper Ice Cream / Theme",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "White Pepper Ice Cream",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Theme",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Rock"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:19866bdd-fcdc-34dd-9031-64e50dc482a9",
@@ -4314,6 +4403,33 @@
    "shelf_pos": 20.0,
    "genre": "Funk / Soul",
    "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df"
+  },
+  {
+   "id": "single:dolly parton|let it be",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Dolly Parton",
+   "title": "Let It Be (feat. Paul McCartney & Ringo Starr) / Free Bird (feat. Lynyrd Skynyrd)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Let It Be (feat. Paul McCartney & Ringo Starr)",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Free Bird (feat. Lynyrd Skynyrd)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-08",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:e13af55a-84e8-31d5-a4cd-f5681616235b",
@@ -6016,6 +6132,68 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/9f83fa77-e307-4653-8449-235e2fbc3601"
+  },
+  {
+   "id": "single:george benson|lady love me",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "George Benson",
+   "title": "Lady Love Me (One More Time) / In Search of a Dream",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Lady Love Me (One More Time)",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "In Search of a Dream",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
+   "id": "rg:17f41411-4f15-440d-9f83-eda8f7946b42",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "George Michael",
+   "title": "Careless Whisper",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Careless Whisper",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Careless Whisper (instrumental?)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-11-01",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Soul",
+    "Ballad"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/17f41411-4f15-440d-9f83-eda8f7946b42"
   },
   {
    "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
@@ -8721,6 +8899,33 @@
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
   },
   {
+   "id": "single:joy division|candidate",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Joy Division",
+   "title": "Candidate / Insight",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Candidate",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Insight",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-10",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
+  },
+  {
    "id": "discogs:21381187",
    "kind": "LP",
    "rpm": 33,
@@ -9384,6 +9589,28 @@
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a995c966-a779-4b73-9000-5aebc1f28f73"
+  },
+  {
+   "id": "rg:e0ea1df1-91ac-400c-b564-8330e9043f73",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Led Zeppelin",
+   "title": "Immigrant Song",
+   "year": null,
+   "cover": "covers/e0ea1df1-91ac-400c-b564-8330e9043f73.jpg",
+   "tracks": [
+    {
+     "n": null,
+     "title": "Immigrant Song",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-06",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/e0ea1df1-91ac-400c-b564-8330e9043f73"
   },
   {
    "id": "rg:53f80f76-f8af-3558-bfd5-e7221e055c75",
@@ -11163,16 +11390,16 @@
     {
      "n": "A",
      "title": "Got to Give It Up (Pt. I)",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
      "title": "Got to Give It Up (Pt. II)",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-11",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 17.0,
    "genre": "Funk / Soul",
@@ -11180,6 +11407,28 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162"
+  },
+  {
+   "id": "rg:d0136f49-f1c0-3da4-930c-edc58445beb8",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Meat Beat Manifesto",
+   "title": "Psyche-Out (Sex Skank Stripdown)",
+   "year": null,
+   "cover": "covers/d0136f49-f1c0-3da4-930c-edc58445beb8.jpg",
+   "tracks": [
+    {
+     "n": null,
+     "title": "Psyche-Out (Sex Skank Stripdown)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-09",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/d0136f49-f1c0-3da4-930c-edc58445beb8"
   },
   {
    "id": "rg:c9bff180-434f-3c93-aba5-ff579e3976aa",
@@ -12129,16 +12378,16 @@
     {
      "n": "A",
      "title": "Native New Yorker",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
      "title": "Ever Lovin' Sam",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-13",
+   "plays": 2,
    "shelf": "45s crate",
    "shelf_pos": 57.0,
    "genre": "Funk / Soul",
@@ -12833,16 +13082,16 @@
     {
      "n": "A",
      "title": "Super Freak (Part 1)",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
      "title": "Super Freak (Part 2)",
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-06",
+   "plays": 2,
    "shelf": "45s crate",
    "shelf_pos": 9.0,
    "genre": "Funk / Soul",
@@ -13471,7 +13720,7 @@
     {
      "n": "A",
      "title": "We Are Family",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
@@ -13479,8 +13728,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-11",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 35.0,
    "genre": "Funk / Soul",
@@ -13488,6 +13737,33 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/6351ac1d-26ac-4c7a-8cfe-2e69a62003f2"
+  },
+  {
+   "id": "single:smokey robinson|theme from big time",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "Smokey Robinson",
+   "title": "Theme from Big Time",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Theme from Big Time",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Theme from Big Time (instrumental?)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:09da6e7c-516f-4472-a681-9f429668f67c",
@@ -14554,6 +14830,38 @@
     "Southern Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/fcbee4c6-70fb-3347-9497-0c67a39885fd"
+  },
+  {
+   "id": "single:the avalanches|harmony",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "The Avalanches",
+   "title": "Harmony / Live a Lifetime Love",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Harmony",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Live a Lifetime Love",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-08",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Rock",
+    "Funk / Soul"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:28438e4f-3710-459f-a332-a1eba9dd1f26",
@@ -17524,6 +17832,38 @@
    "musicbrainz": null
   },
   {
+   "id": "single:the doors|when the musics over",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "The Doors",
+   "title": "When the Music's Over",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "When the Music's Over",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "When the Music's Over (instrumental?)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-09",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Psychedelic Rock"
+   ],
+   "musicbrainz": null
+  },
+  {
    "id": "rg:9b1acd78-3d19-37bb-8ca0-5816d44da439",
    "kind": "LP",
    "rpm": 33,
@@ -20239,6 +20579,33 @@
     "Disco"
    ],
    "musicbrainz": null
+  },
+  {
+   "id": "rg:672c2a71-147b-46c1-b248-7e1c2a93d2ac",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T19:28:46-07:00",
+   "artist": "War",
+   "title": "Galaxy",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Galaxy",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Galaxy (instrumental?)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/672c2a71-147b-46c1-b248-7e1c2a93d2ac"
   },
   {
    "id": "rg:b93cd475-3dcb-3284-a9ab-e0e4f724b85c",
