@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 297,
+ "count": 298,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12868,7 +12868,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -14326,6 +14326,38 @@
    "genre": "Funk / Soul",
    "styles": [
     "Disco"
+   ],
+   "musicbrainz": null
+  },
+  {
+   "id": "single:teddy pendergrass|get up get down get funky get loose",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T20:35:49-07:00",
+   "artist": "Teddy Pendergrass",
+   "title": "Get Up, Get Down, Get Funky, Get Loose / Close the Door",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Get Up, Get Down, Get Funky, Get Loose",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Close the Door",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco",
+    "Funk"
    ],
    "musicbrainz": null
   },
