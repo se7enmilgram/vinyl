@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 295,
+ "count": 296,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12814,6 +12814,37 @@
     "Country Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/cfa15015-50a8-31e3-b559-bb6a75367025"
+  },
+  {
+   "id": "rg:7333cb79-620e-4f5e-bbfd-c95bedb3ad08",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T20:06:41-07:00",
+   "artist": "Raydio",
+   "title": "Is This a Love Thing (7\" Version) / Let's Go All the Way",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Is This a Love Thing (7\" Version)",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Let's Go All the Way",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/7333cb79-620e-4f5e-bbfd-c95bedb3ad08"
   },
   {
    "id": "rg:abede259-3471-4a45-9054-f1b48a1ce487",
