@@ -489,6 +489,12 @@ def build(c, verbose=True):
         when = evs[-1]["ts"]
         try:
             if len(evs) == 1:                                     # one song on a side: a 45?
+                own = owned_match(c, artist, titles)
+                if own:          # ...unless it's a song on a record you own: a play of that (2026-12-13: Wildflower
+                    rec = {"kind": own["kind"], "artist": own["artist"], "title": own["title"], "rgid": own["rgid"],
+                           "release_id": own["release_id"], "tracks": json.loads(own["tracks"]), "year": own["year"]}
+                    merge(own["key"], rec, titles, when, None)   # sides with one recognised song were "45?" candidates)
+                    continue
                 pair = next((j for j in range(i + 1, len(gs)) if j not in used and len(gs[j][1]) == 1
                              and same(main_artist(gs[j][0]), main_artist(artist))
                              and 0 < (ts(gs[j][1][0]["ts"]) - ts(evs[0]["ts"])).total_seconds() <= FLIP_WINDOW), None)
