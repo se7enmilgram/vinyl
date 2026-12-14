@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 296,
+ "count": 297,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12845,6 +12845,38 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/7333cb79-620e-4f5e-bbfd-c95bedb3ad08"
+  },
+  {
+   "id": "rg:5214736d-136e-4edd-9ed3-48173d1459d6",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T20:24:13-07:00",
+   "artist": "Raydio",
+   "title": "Jack and Jill / Get Down",
+   "year": null,
+   "cover": "covers/5214736d-136e-4edd-9ed3-48173d1459d6.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Jack and Jill",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Get Down",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/5214736d-136e-4edd-9ed3-48173d1459d6"
   },
   {
    "id": "rg:abede259-3471-4a45-9054-f1b48a1ce487",
