@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-13",
- "count": 314,
+ "generated": "2026-12-14",
+ "count": 315,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12829,6 +12829,84 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
+  },
+  {
+   "id": "discogs:14588275",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-14T10:29:48-07:00",
+   "artist": "Prince",
+   "title": "Purple Rain Live",
+   "year": "2019",
+   "cover": "covers/45-484574749682.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Let's Go Crazy",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Take Me With U",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "The Beautiful Ones",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Computer Blue",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Darling Nikki",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "When Doves Cry",
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "I Would Die 4 U",
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Baby I'm A Star",
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Purple Rain",
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "17 Days",
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Erotic City",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "genres": [
+    "Funk / Soul",
+    "Blues",
+    "Pop"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:63b88b90-71f4-3ca9-86a4-3de315734e13",
