@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 299,
+ "count": 300,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12211,6 +12211,36 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347"
+  },
+  {
+   "id": "discogs:11272132",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:01:50-07:00",
+   "artist": "Ohio Players",
+   "title": "O-H-I-O",
+   "year": "1977",
+   "cover": "covers/45-8a77bb1879a0.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "O-H-I-O",
+     "len": 188.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Can You Still Love Me",
+     "len": 289.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "musicbrainz": null
   },
   {
    "id": "rg:99cc4789-b12d-354d-adf5-1dc8e9130f6d",
