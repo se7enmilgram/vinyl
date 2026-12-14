@@ -4886,6 +4886,13 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Funk / Soul"
+   ],
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -10083,6 +10090,10 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -12175,6 +12186,11 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -14065,6 +14081,10 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -20148,6 +20168,10 @@
    "plays": 1,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Reggae",
+   "styles": [
+    "Roots Reggae"
+   ],
    "musicbrainz": null
   },
   {
