@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 304,
+ "count": 299,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1065,7 +1065,7 @@
    "id": "rg:ac10b976-a3d6-4e32-b33b-e5a17f0ffcea",
    "kind": "7\"",
    "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
+   "added": "2026-12-13T19:32:23-07:00",
    "artist": "Bob Dylan",
    "title": "Rainy Day Women #12 & 35 / Pledging My Time",
    "year": null,
@@ -1493,7 +1493,7 @@
    "id": "single:bob marley and the wailers|is this love",
    "kind": "7\"",
    "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
+   "added": "2026-12-13T19:32:23-07:00",
    "artist": "Bob Marley",
    "title": "Is This Love (Remix) / One Love / People Get Ready (Extended Version)",
    "year": null,
@@ -1514,6 +1514,10 @@
    "plays": 2,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Reggae",
+   "styles": [
+    "Reggae"
+   ],
    "musicbrainz": null
   },
   {
@@ -2726,37 +2730,6 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/64310585-7ca3-418d-8123-4caee2779124"
-  },
-  {
-   "id": "single:cibo matto|white pepper ice cream",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
-   "artist": "Cibo Matto",
-   "title": "White Pepper Ice Cream",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": null,
-     "title": "White Pepper Ice Cream",
-     "heard": true
-    },
-    {
-     "n": null,
-     "title": "Theme",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-13",
-   "plays": 1,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Electronic",
-   "genres": [
-    "Rock"
-   ],
-   "musicbrainz": null
   },
   {
    "id": "rg:19866bdd-fcdc-34dd-9031-64e50dc482a9",
@@ -4403,39 +4376,6 @@
    "shelf_pos": 20.0,
    "genre": "Funk / Soul",
    "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df"
-  },
-  {
-   "id": "single:dolly parton|let it be",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
-   "artist": "Dolly Parton",
-   "title": "Let It Be (feat. Paul McCartney & Ringo Starr) / Free Bird (feat. Lynyrd Skynyrd)",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Let It Be (feat. Paul McCartney & Ringo Starr)",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Free Bird (feat. Lynyrd Skynyrd)",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-08",
-   "plays": 0,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Folk, World, & Country",
-   "genres": [
-    "Rock",
-    "Pop",
-    "Electronic"
-   ],
-   "musicbrainz": null
   },
   {
    "id": "rg:e13af55a-84e8-31d5-a4cd-f5681616235b",
@@ -6174,7 +6114,7 @@
    "id": "rg:17f41411-4f15-440d-9f83-eda8f7946b42",
    "kind": "7\"",
    "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
+   "added": "2026-12-13T19:32:23-07:00",
    "artist": "George Michael",
    "title": "Careless Whisper",
    "year": null,
@@ -8912,7 +8852,7 @@
    "id": "single:joy division|candidate",
    "kind": "7\"",
    "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
+   "added": "2026-12-13T19:32:23-07:00",
    "artist": "Joy Division",
    "title": "Candidate / Insight",
    "year": null,
@@ -8933,6 +8873,10 @@
    "plays": 2,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Indie Rock"
+   ],
    "musicbrainz": null
   },
   {
@@ -9599,34 +9543,6 @@
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 27.0,
    "musicbrainz": "https://musicbrainz.org/release-group/a995c966-a779-4b73-9000-5aebc1f28f73"
-  },
-  {
-   "id": "rg:e0ea1df1-91ac-400c-b564-8330e9043f73",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
-   "artist": "Led Zeppelin",
-   "title": "Immigrant Song",
-   "year": null,
-   "cover": "covers/e0ea1df1-91ac-400c-b564-8330e9043f73.jpg",
-   "tracks": [
-    {
-     "n": null,
-     "title": "Immigrant Song",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-06",
-   "plays": 3,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Rock",
-   "styles": [
-    "Blues Rock",
-    "Rock & Roll",
-    "Hard Rock"
-   ],
-   "musicbrainz": "https://musicbrainz.org/release-group/e0ea1df1-91ac-400c-b564-8330e9043f73"
   },
   {
    "id": "rg:53f80f76-f8af-3558-bfd5-e7221e055c75",
@@ -11423,28 +11339,6 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162"
-  },
-  {
-   "id": "rg:d0136f49-f1c0-3da4-930c-edc58445beb8",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
-   "artist": "Meat Beat Manifesto",
-   "title": "Psyche-Out (Sex Skank Stripdown)",
-   "year": null,
-   "cover": "covers/d0136f49-f1c0-3da4-930c-edc58445beb8.jpg",
-   "tracks": [
-    {
-     "n": null,
-     "title": "Psyche-Out (Sex Skank Stripdown)",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-09",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "musicbrainz": "https://musicbrainz.org/release-group/d0136f49-f1c0-3da4-930c-edc58445beb8"
   },
   {
    "id": "rg:c9bff180-434f-3c93-aba5-ff579e3976aa",
@@ -14861,7 +14755,7 @@
    "id": "single:the avalanches|harmony",
    "kind": "7\"",
    "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
+   "added": "2026-12-13T19:32:23-07:00",
    "artist": "The Avalanches",
    "title": "Harmony / Live a Lifetime Love",
    "year": null,
@@ -17854,33 +17748,6 @@
    "genre": "Funk / Soul",
    "styles": [
     "Soul"
-   ],
-   "musicbrainz": null
-  },
-  {
-   "id": "single:the doors|when the musics over",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:28:46-07:00",
-   "artist": "The Doors",
-   "title": "When the Music's Over",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": null,
-     "title": "When the Music's Over",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-09",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Rock",
-   "styles": [
-    "Blues Rock",
-    "Psychedelic Rock"
    ],
    "musicbrainz": null
   },
