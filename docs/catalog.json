@@ -364,7 +364,7 @@
      "n": "A",
      "title": "Alice’s Restaurant Massacree",
      "len": 1100.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -403,8 +403,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-11-26",
+   "plays": 1,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 2.0,
    "genre": "Rock",
@@ -900,7 +900,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 7,
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -1520,23 +1520,23 @@
      "n": "D1",
      "title": "Is This Love",
      "len": 271.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "One Love (People Get Ready)",
      "len": 253.1,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
      "title": "Midnight Ravers",
      "len": 379.1,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 3,
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -2122,7 +2122,7 @@
     {
      "n": "A",
      "title": "Kung Fu Fighting",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
@@ -2130,8 +2130,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-11-01",
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 1.0,
    "genre": "Rock",
@@ -2162,7 +2162,7 @@
     }
    ],
    "last_played": "2026-11-01",
-   "plays": 1,
+   "plays": 0,
    "shelf": "45s crate",
    "shelf_pos": 22.0,
    "genre": "Rock",
@@ -2701,13 +2701,13 @@
      "n": "A4",
      "title": "White Pepper Ice Cream",
      "len": 310.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Theme",
      "len": 650.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -2737,11 +2737,11 @@
      "n": "B5",
      "title": "Artichoke",
      "len": 398.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 2,
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -3925,7 +3925,7 @@
     }
    ],
    "last_played": "2026-12-07",
-   "plays": 6,
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
@@ -4678,17 +4678,17 @@
      "n": "H1",
      "title": "Let It Be",
      "len": 267.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "H2",
      "title": "Free Bird",
      "len": 644.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-08",
-   "plays": 6,
+   "plays": 8,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 11.0,
    "genre": "Rock",
@@ -5478,7 +5478,7 @@
     }
    ],
    "last_played": "2026-12-11",
-   "plays": 6,
+   "plays": 7,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 11.0,
    "genre": "Rock",
@@ -6023,23 +6023,23 @@
    "rpm": 45,
    "added": "2026-12-13T19:28:46-07:00",
    "artist": "George Benson",
-   "title": "Lady Love Me (One More Time)",
+   "title": "Lady Love Me (One More Time) / In Search of a Dream",
    "year": null,
    "cover": null,
    "tracks": [
     {
-     "n": null,
+     "n": "A",
      "title": "Lady Love Me (One More Time)",
      "heard": true
     },
     {
-     "n": null,
+     "n": "B",
      "title": "In Search of a Dream",
      "heard": true
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 1,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -8834,8 +8834,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-06",
-   "plays": 6,
+   "last_played": "2026-12-10",
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -8912,11 +8912,11 @@
      "n": "B5",
      "title": "I Remember Nothing",
      "len": 360.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-10",
-   "plays": 4,
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -9329,7 +9329,7 @@
     }
    ],
    "last_played": "2026-12-10",
-   "plays": 8,
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -9488,7 +9488,7 @@
     }
    ],
    "last_played": "2026-12-06",
-   "plays": 2,
+   "plays": 5,
    "shelf": "Led Zeppelin & country shelf",
    "shelf_pos": 6.0,
    "genre": "Rock",
@@ -10731,7 +10731,7 @@
     }
    ],
    "last_played": "2026-12-08",
-   "plays": 6,
+   "plays": 7,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 8.0,
    "genre": "Hip Hop",
@@ -12169,7 +12169,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 1,
+   "plays": 2,
    "shelf": "45s crate",
    "shelf_pos": 57.0,
    "genre": "Funk / Soul",
@@ -13531,8 +13531,13 @@
    "cover": null,
    "tracks": [
     {
-     "n": null,
+     "n": "A",
      "title": "Theme from Big Time",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Theme from Big Time (Instrumental?)",
      "heard": true
     }
    ],
@@ -14894,7 +14899,7 @@
     }
    ],
    "last_played": "2026-12-08",
-   "plays": 11,
+   "plays": 14,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 13.0,
    "genre": "Electronic",
@@ -17654,11 +17659,11 @@
      "n": "B4",
      "title": "When the Music's Over",
      "len": 660.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-09",
-   "plays": 2,
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -20314,8 +20319,13 @@
    "cover": null,
    "tracks": [
     {
-     "n": null,
+     "n": "A",
      "title": "Galaxy",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Galaxy (Instrumental)",
      "heard": true
     }
    ],
