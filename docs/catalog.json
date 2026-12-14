@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 300,
+ "count": 301,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12211,6 +12211,42 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347"
+  },
+  {
+   "id": "discogs:1523656",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-13T21:07:49-07:00",
+   "artist": "Ohio Players",
+   "title": "Body Vibes / Don't Fight My Love",
+   "year": "1977",
+   "cover": "covers/45-7d22f8920276.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Body Vibes",
+     "len": 208.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Don't Fight My Love",
+     "len": 253.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-13",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Rhythm & Blues",
+    "Soul",
+    "Funk",
+    "Disco"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "discogs:11272132",
