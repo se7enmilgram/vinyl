@@ -731,7 +731,7 @@ def cover(rec):
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(data)
             return f"covers/{path.name}"
-        except (urllib.error.URLError, TimeoutError):
+        except OSError:                          # URLError, timeouts, a reset connection: no cover this time
             continue
     return None
 
