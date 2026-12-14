@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-13",
- "count": 299,
+ "count": 294,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1062,37 +1062,6 @@
    "musicbrainz": "https://musicbrainz.org/release-group/cf3efe8c-3963-30c2-a9ba-a1b1117a5b1a"
   },
   {
-   "id": "rg:ac10b976-a3d6-4e32-b33b-e5a17f0ffcea",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:32:23-07:00",
-   "artist": "Bob Dylan",
-   "title": "Rainy Day Women #12 & 35 / Pledging My Time",
-   "year": null,
-   "cover": "covers/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea.jpg",
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Rainy Day Women #12 & 35",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Pledging My Time",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-09",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Rock",
-   "styles": [
-    "Folk Rock"
-   ],
-   "musicbrainz": "https://musicbrainz.org/release-group/ac10b976-a3d6-4e32-b33b-e5a17f0ffcea"
-  },
-  {
    "id": "rg:fb48b1dc-412f-36aa-8820-1023c08c46c6",
    "kind": "LP",
    "rpm": 33,
@@ -1488,37 +1457,6 @@
     "Acoustic"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/9c1b8072-eb1d-33d2-af8c-984d46e40902"
-  },
-  {
-   "id": "single:bob marley and the wailers|is this love",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:32:23-07:00",
-   "artist": "Bob Marley",
-   "title": "Is This Love (Remix) / One Love / People Get Ready (Extended Version)",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Is This Love (Remix)",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "One Love / People Get Ready (Extended Version)",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-13",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Reggae",
-   "styles": [
-    "Reggae"
-   ],
-   "musicbrainz": null
   },
   {
    "id": "rg:c0d18068-071d-3d83-a48b-f56813265684",
@@ -6085,23 +6023,23 @@
    "rpm": 45,
    "added": "2026-12-13T19:28:46-07:00",
    "artist": "George Benson",
-   "title": "Lady Love Me (One More Time) / In Search of a Dream",
+   "title": "Lady Love Me (One More Time)",
    "year": null,
    "cover": null,
    "tracks": [
     {
-     "n": "A",
+     "n": null,
      "title": "Lady Love Me (One More Time)",
      "heard": true
     },
     {
-     "n": "B",
+     "n": null,
      "title": "In Search of a Dream",
      "heard": true
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 2,
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -6109,41 +6047,6 @@
     "Disco"
    ],
    "musicbrainz": null
-  },
-  {
-   "id": "rg:17f41411-4f15-440d-9f83-eda8f7946b42",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:32:23-07:00",
-   "artist": "George Michael",
-   "title": "Careless Whisper",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Careless Whisper",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Careless Whisper (instrumental?)",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-11-01",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Funk / Soul",
-   "genres": [
-    "Pop"
-   ],
-   "styles": [
-    "Soul",
-    "Ballad"
-   ],
-   "musicbrainz": "https://musicbrainz.org/release-group/17f41411-4f15-440d-9f83-eda8f7946b42"
   },
   {
    "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
@@ -8847,37 +8750,6 @@
     "Pop Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/89ed7ed6-4292-3892-b0de-c9c27005c08d"
-  },
-  {
-   "id": "single:joy division|candidate",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:32:23-07:00",
-   "artist": "Joy Division",
-   "title": "Candidate / Insight",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Candidate",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Insight",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-10",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Rock",
-   "styles": [
-    "Indie Rock"
-   ],
-   "musicbrainz": null
   },
   {
    "id": "discogs:21381187",
@@ -12297,7 +12169,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 2,
+   "plays": 1,
    "shelf": "45s crate",
    "shelf_pos": 57.0,
    "genre": "Funk / Soul",
@@ -13659,13 +13531,8 @@
    "cover": null,
    "tracks": [
     {
-     "n": "A",
+     "n": null,
      "title": "Theme from Big Time",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Theme from Big Time (instrumental?)",
      "heard": true
     }
    ],
@@ -14750,38 +14617,6 @@
     "Southern Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/fcbee4c6-70fb-3347-9497-0c67a39885fd"
-  },
-  {
-   "id": "single:the avalanches|harmony",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-13T19:32:23-07:00",
-   "artist": "The Avalanches",
-   "title": "Harmony / Live a Lifetime Love",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Harmony",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Live a Lifetime Love",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-08",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Electronic",
-   "genres": [
-    "Rock",
-    "Funk / Soul"
-   ],
-   "musicbrainz": null
   },
   {
    "id": "rg:28438e4f-3710-459f-a332-a1eba9dd1f26",
@@ -20479,13 +20314,8 @@
    "cover": null,
    "tracks": [
     {
-     "n": "A",
+     "n": null,
      "title": "Galaxy",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Galaxy (instrumental?)",
      "heard": true
     }
    ],
