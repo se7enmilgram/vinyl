@@ -251,15 +251,43 @@ def resolve_album(c, artist, tracks, shazam_album):
     return best["rg"]
 
 
+def _single_has(c, rgid, titles):
+    """Does a release of this release group carry every one of `titles`? (One release fetch, cached.)"""
+    res = mb(c, "release", **{"release-group": rgid, "inc": "recordings", "limit": 5})
+    for rel in res.get("releases", []):
+        names = [t.get("title") for m in rel.get("media", []) for t in m.get("tracks", [])]
+        if all(any(same(n, t) for n in names) for t in titles):
+            return True
+    return False
+
+
 def resolve_single(c, artist, titles):
-    """Release group of type Single containing all given songs (A and B side when both heard)."""
+    """Release group of type Single/EP containing all given songs (A and B side when both heard).
+
+    1. songs search: singles every heard song appears on; 2. (2026-12-13) singles search by the first title,
+    verified against a release's track list - the songs search lists only some releases of each recording, so it
+    misses singles (George Benson, Lady Love Me (One More Time) / In Search of a Dream). A lone side (one title) only
+    resolves to a single NAMED after it: a song that is some other single's B-side is not that record."""
     groups = None
     for t in titles:
         rgs = {rg["id"]: rg for rg, _ in recordings(c, artist, t)
                if rg.get("primary-type") in ("Single", "EP")}
         groups = rgs if groups is None else {k: v for k, v in groups.items() if k in rgs}
-    return next(iter(groups.values()), None) if groups else None
-
+    named = lambda rg: any(same(part.strip(), titles[0]) for part in re.split(r"\s+/\s+", rg.get("title") or ""))
+    for rg in (groups or {}).values():
+        if len(titles) > 1 or named(rg):
+            return rg
+    a = main_artist(artist)
+    t0 = re.sub(r"\s*[\(\[][^\)\]]*[\)\]]", "", titles[0]).strip() or titles[0]
+    res = mb(c, "release-group", query=f"releasegroup:{q(t0)} AND artist:{q(a)} AND (primarytype:single OR primarytype:ep)",
+             limit=10)
+    for rg in res.get("release-groups", []):
+        credit = " ".join(x.get("name", "") for x in rg.get("artist-credit", []))
+        if rg.get("score", 0) < 80 or not same(main_artist(credit), a) or not named(rg):
+            continue
+        if len(titles) == 1 or _single_has(c, rg["id"], titles):
+            return rg
+    return None
 
 # ---------- events -> sides -> records ----------
 
@@ -279,24 +307,48 @@ def pull(c):
     return new
 
 
+MAX_45_SIDE = 8 * 60         # a 7" side runs at most this long (12" singles are asked, not auto-filed)
+END_GAPS = 45                # gaps this close to side_over are the side ending, not a gap between tracks
+
+
 def sides(c):
-    """Group match events into listening sides: split on side_over or long quiet."""
+    """Group match events into listening sides: split on side_over or long quiet. Each match event gets "_side":
+    {"secs": first event -> side end, "gaps": silences BETWEEN tracks} - a single's side has none."""
     evs = sorted((json.loads(r["data"]) for r in c.execute("SELECT data FROM events")), key=lambda e: ts(e["ts"]))
     out, cur, last = [], [], None
+    win = []                                     # every event of the current side window (gaps too)
+
+    def close(end, take_s=None):
+        if cur:
+            t0 = ts(win[0]["ts"]) if win else ts(cur[0]["ts"])
+            gaps = sum(1 for e in win if e["kind"] == "gap" and (end - ts(e["ts"])).total_seconds() > END_GAPS)
+            for e in cur:
+                e["_side"] = {"secs": (end - t0).total_seconds(), "gaps": gaps, "take_s": take_s}
+            out.append(list(cur))
+
     for e in evs:
         t = ts(e["ts"])
         if cur and last and (t - last).total_seconds() > SESSION_BREAK:
-            out.append(cur); cur = []
+            close(last); cur.clear(); win.clear()
         if e["kind"] == "side_over":
-            if cur:
-                out.append(cur); cur = []
-        elif e["kind"] == "match" and not any(same(x["title"], e["title"]) and same(x["artist"], e["artist"]) for x in cur):
+            close(t, e.get("take_s")); cur.clear(); win.clear()
+            last = t
+            continue
+        win.append(e)
+        if e["kind"] == "match" and not any(same(x["title"], e["title"]) and same(x["artist"], e["artist"]) for x in cur):
             cur.append(e)
         last = t
     if cur:
-        out.append(cur)
+        close(last)
     return out
 
+
+def single_side(e):
+    """Does this side look like one side of a single? Needs the side length MEASURED by the identifier (side_over
+    "take_s", 2026-12-13): the event window alone can't tell a 45 from an LP side where one song was recognised
+    (continuous ambient / dub sides have no gaps and one late match). Older sides without it never qualify."""
+    sd = e.get("_side") or {}
+    return sd.get("take_s") is not None and sd["take_s"] <= MAX_45_SIDE and sd.get("gaps", 99) == 0
 
 def groups(c):
     """Each side split by artist -> [(artist, [match events])] in time order."""
@@ -439,21 +491,40 @@ def build(c, verbose=True):
             if len(evs) == 1:                                     # one song on a side: a 45?
                 pair = next((j for j in range(i + 1, len(gs)) if j not in used and len(gs[j][1]) == 1
                              and same(main_artist(gs[j][0]), main_artist(artist))
-                             and 0 < (ts(gs[j][1][0]["ts"]) - ts(evs[0]["ts"])).total_seconds() <= FLIP_WINDOW
-                             and not same(gs[j][1][0]["title"], titles[0])), None)
-                both = titles + ([gs[pair][1][0]["title"]] if pair is not None else [])
-                rg = resolve_single(c, artist, both)
-                if pair is not None and rg:
+                             and 0 < (ts(gs[j][1][0]["ts"]) - ts(evs[0]["ts"])).total_seconds() <= FLIP_WINDOW), None)
+                if pair is not None and not (single_side(evs[0]) and single_side(gs[pair][1][0])):
+                    pair = None                  # one song heard on each of two LP sides is not a 45
+                if pair is not None:
+                    # Both sides heard, back to back: that IS the record (2026-12-13). MusicBrainz names it when it
+                    # has the single; otherwise it's filed from what was heard, sides in play order. Same title on
+                    # both sides = a vocal / instrumental 45.
                     used.add(pair)
+                    b = gs[pair][1][0]["title"]
+                    twin = same(b, titles[0])
+                    rg = resolve_single(c, artist, titles if twin else titles + [b])
                     when = gs[pair][1][-1]["ts"]
-                    reason = "both sides of the 45 heard"
-                else:
-                    rg = rg if pair is None else resolve_single(c, artist, titles)
-                    reason = None
+                    if rg:
+                        a_first = any(same(p.strip(), titles[0]) for p in re.split(r"\s+/\s+", rg["title"])) or \
+                            not any(same(p.strip(), b) for p in re.split(r"\s+/\s+", rg["title"]))
+                        reason = "both sides of the 45 heard"
+                    else:
+                        a_first = True
+                        reason = ("both sides of the 45 heard (same title both sides: vocal / instrumental? not in MusicBrainz)"
+                                  if twin else "both sides of the 45 heard (not in MusicBrainz: sides in play order)")
+                    sa, sb = (titles[0], b) if a_first else (b, titles[0])
+                    if twin:
+                        sb = f"{sb} (instrumental?)"
+                    key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(sa)}"
+                    rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
+                           "title": sa if twin else f"{sa} / {sb}", "release_id": None,
+                           "tracks": [{"n": "A", "title": sa}, {"n": "B", "title": sb}], "year": None}
+                    merge(key, rec, [titles[0], b], when, reason, 2)
+                    continue
+                rg = resolve_single(c, artist, titles)
                 key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(titles[0])}"
                 rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
-                       "title": " / ".join(both if reason else titles), "release_id": None, "tracks": [], "year": None}
-                merge(key, rec, both if reason else titles, when, reason, 2 if reason else 1)
+                       "title": titles[0], "release_id": None, "tracks": [], "year": None}
+                merge(key, rec, titles, when, None, 1)
                 continue
 
             own = owned_match(c, artist, titles)
