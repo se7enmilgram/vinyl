@@ -1511,7 +1511,7 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -2733,23 +2733,23 @@
    "rpm": 45,
    "added": "2026-12-13T19:28:46-07:00",
    "artist": "Cibo Matto",
-   "title": "White Pepper Ice Cream / Theme",
+   "title": "White Pepper Ice Cream",
    "year": null,
    "cover": null,
    "tracks": [
     {
-     "n": "A",
+     "n": null,
      "title": "White Pepper Ice Cream",
      "heard": true
     },
     {
-     "n": "B",
+     "n": null,
      "title": "Theme",
      "heard": true
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 2,
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -4429,6 +4429,12 @@
    "plays": 0,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Folk, World, & Country",
+   "genres": [
+    "Rock",
+    "Pop",
+    "Electronic"
+   ],
    "musicbrainz": null
   },
   {
@@ -6158,6 +6164,10 @@
    "plays": 2,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -8920,7 +8930,7 @@
     }
    ],
    "last_played": "2026-12-10",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -9607,9 +9617,15 @@
     }
    ],
    "last_played": "2026-12-06",
-   "plays": 0,
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Blues Rock",
+    "Rock & Roll",
+    "Hard Rock"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/e0ea1df1-91ac-400c-b564-8330e9043f73"
   },
   {
@@ -11425,7 +11441,7 @@
     }
    ],
    "last_played": "2026-12-09",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/d0136f49-f1c0-3da4-930c-edc58445beb8"
@@ -13763,6 +13779,16 @@
    "plays": 2,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Stage & Screen"
+   ],
+   "styles": [
+    "Soul",
+    "Funk",
+    "Theme",
+    "Disco"
+   ],
    "musicbrainz": null
   },
   {
@@ -17842,13 +17868,8 @@
    "cover": null,
    "tracks": [
     {
-     "n": "A",
+     "n": null,
      "title": "When the Music's Over",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "When the Music's Over (instrumental?)",
      "heard": true
     }
    ],
@@ -20602,9 +20623,14 @@
     }
    ],
    "last_played": "2026-12-13",
-   "plays": 3,
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk",
+    "Disco"
+   ],
    "musicbrainz": "https://musicbrainz.org/release-group/672c2a71-147b-46c1-b248-7e1c2a93d2ac"
   },
   {
