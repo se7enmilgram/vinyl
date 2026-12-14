@@ -163,6 +163,54 @@ def discogs(v, c, artist, titles, albums, name=None):
     return out
 
 
+def release(c, rid, artist=""):
+    """One Discogs release as a candidate dict (tracks, kind from its formats, cover), or None."""
+    d = _get(c, f"https://api.discogs.com/releases/{rid}", {"Authorization": f"Discogs token={DISCOGS_TOKEN}"})
+    if not d:
+        return None
+    tracks = [{"n": t.get("position") or None, "title": t["title"], **_dlen(t)} for t in d.get("tracklist", []) if t.get("type_") == "track"]
+    fmt = " ".join(f.get("name", "") + " " + " ".join(f.get("descriptions", [])) for f in d.get("formats", []))
+    img = next((i for i in d.get("images", []) if i.get("type") == "primary"), (d.get("images") or [None])[0])
+    return {"source": "discogs", "id": str(rid), "title": d.get("title"),
+            "artist": re.sub(r"\s*\(\d+\)$", "", ", ".join(a["name"] for a in d.get("artists", [])) or artist),
+            "year": str(d.get("year") or "") or None, "tracks": tracks, "url": d.get("uri"),
+            "cover_url": img and img.get("uri"), "kind": '7"' if '7"' in fmt else '12"' if '12"' in fmt and "LP" not in fmt else "LP",
+            "rpm": 45 if "45 RPM" in fmt else 33 if "33" in fmt else None,
+            "label": ", ".join(f"{l['name']} {l.get('catno', '')}".strip() for l in d.get("labels", [])[:1])}
+
+
+def discogs_release_for(v, c, artist, titles, per_page=50, fetch=6, single=False):
+    """The Discogs vinyl release carrying EVERY one of `titles` (both sides of a single, or one song). Each title is
+    searched; releases found by every search are tried first (2026-12-13 simulation: the first page for an A side
+    is full of pressings with other B sides, so George Benson's single was missed). -> (release | None, apart):
+    apart = both titles were found, complete result lists, never on one release = they are two different records
+    (Lenny Williams, Problem Solver is the B side of Choosing You, not of Shoo Doo Fu Fu Ooh)."""
+    if not DISCOGS_TOKEN:
+        return None, False
+    auth = {"Authorization": f"Discogs token={DISCOGS_TOKEN}"}
+    a0 = _first_artist(v, artist)
+    base = f"https://api.discogs.com/database/search?type=release&format=Vinyl&per_page={per_page}&"
+    lists, complete = [], True
+    for t in titles:
+        d = _get(c, base + urllib.parse.urlencode({"artist": v.main_artist(artist), "track": _bare(t)}), auth) or {}
+        lists.append([r["id"] for r in d.get("results", [])])
+        complete &= (d.get("pagination") or {}).get("items", 0) <= per_page
+    common = [i for i in lists[0] if all(i in l for l in lists[1:])]
+    order = common + [i for l in lists for i in l if i not in common]
+    seen = []
+    for rid in order:
+        if rid in seen or len(seen) >= fetch:
+            continue
+        seen.append(rid)
+        r = release(c, rid, artist)
+        if single and r and (r["kind"] == "LP" or len(r["tracks"]) > 4):
+            continue                                # a compilation LP carrying both songs is not the 45
+        if r and a0 and a0 in v.norm(r["artist"]) and all(any(v.same(t["title"], x) for t in r["tracks"]) for x in titles):
+            return r, False
+    apart = len(titles) > 1 and complete and all(lists) and not common
+    return None, apart
+
+
 def apple(v, c, artist, titles, albums, name=None):
     terms = [f"{artist} {name}"] if name else [f"{artist} {a}" for a in albums[:2]] + [artist]
     ids, want = [], _first_artist(v, artist)

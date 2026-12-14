@@ -343,6 +343,21 @@ def sides(c):
     return out
 
 
+def discogs_cover(key, dg):
+    """A Discogs record's cover, fetched once into the local covers (the catalog page's cover() finds it there)."""
+    path = local_cover(key)
+    if path.exists() or not dg.get("cover_url") or not lookup.DISCOGS_TOKEN:
+        return
+    try:
+        req = urllib.request.Request(dg["cover_url"], headers={"User-Agent": UA, "Authorization": f"Discogs token={lookup.DISCOGS_TOKEN}"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = r.read()
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+    except Exception as e:
+        print(f"  ! cover for {key}: {e}", file=sys.stderr)
+
+
 def single_side(e):
     """Does this side look like one side of a single? Needs the side length MEASURED by the identifier (side_over
     "take_s", 2026-12-13): the event window alone can't tell a 45 from an LP side where one song was recognised
@@ -508,6 +523,23 @@ def build(c, verbose=True):
                     b = gs[pair][1][0]["title"]
                     twin = same(b, titles[0])
                     rg = resolve_single(c, artist, titles if twin else titles + [b])
+                    dg = None
+                    if not rg:                          # MusicBrainz first, Discogs second (2026-12-13 simulation)
+                        dg, apart = lookup.discogs_release_for(sys.modules[__name__], c, artist, titles if twin else titles + [b], single=True)
+                        if apart:                       # Discogs knows both songs, never on one record: two records
+                            used.discard(pair)
+                            pair = None
+                if pair is not None and dg:
+                    when = gs[pair][1][-1]["ts"]
+                    tr = [t for t in dg["tracks"] if t.get("n")]
+                    key = f"discogs:{dg['id']}"
+                    rec = {"kind": dg["kind"], "artist": main_artist(artist), "rgid": None,
+                           "title": dg["title"], "release_id": None, "year": dg.get("year"),
+                           "tracks": [{"n": t["n"].upper(), "title": t["title"], **({"len": t["len"]} if t.get("len") else {})} for t in tr]}
+                    merge(key, rec, [titles[0], b], when, "both sides of the 45 heard (Discogs)", 2)
+                    discogs_cover(key, dg)
+                    continue
+                if pair is not None:
                     when = gs[pair][1][-1]["ts"]
                     if rg:
                         a_first = any(same(p.strip(), titles[0]) for p in re.split(r"\s+/\s+", rg["title"])) or \
@@ -527,6 +559,16 @@ def build(c, verbose=True):
                     merge(key, rec, [titles[0], b], when, reason, 2)
                     continue
                 rg = resolve_single(c, artist, titles)
+                if not rg:                              # a lone side: Discogs may name it - as a CANDIDATE only
+                    dg, _ = lookup.discogs_release_for(sys.modules[__name__], c, artist, titles)
+                    if dg:
+                        key = f"discogs:{dg['id']}"
+                        rec = {"kind": dg["kind"], "artist": main_artist(artist), "rgid": None, "title": dg["title"],
+                               "release_id": None, "year": dg.get("year"),
+                               "tracks": [{"n": (t["n"] or "").upper() or None, "title": t["title"],
+                                           **({"len": t["len"]} if t.get("len") else {})} for t in dg["tracks"]]}
+                        merge(key, rec, titles, when, None, 1)
+                        continue
                 key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(titles[0])}"
                 rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
                        "title": titles[0], "release_id": None, "tracks": [], "year": None}
