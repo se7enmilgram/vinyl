@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-14",
- "count": 315,
+ "generated": "2026-12-15",
+ "count": 316,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -2771,8 +2771,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-13",
-   "plays": 6,
+   "last_played": "2026-12-14",
+   "plays": 10,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -12843,47 +12843,47 @@
     {
      "n": "A1",
      "title": "Let's Go Crazy",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Take Me With U",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "The Beautiful Ones",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Computer Blue",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Darling Nikki",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "When Doves Cry",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "I Would Die 4 U",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Baby I'm A Star",
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "Purple Rain",
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
@@ -12896,8 +12896,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-14",
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -13241,6 +13241,102 @@
     "Classic Rock"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/75702ddf-a46c-3cac-bace-0a466eb3c37c"
+  },
+  {
+   "id": "discogs:8313216",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-15T09:41:43-07:00",
+   "artist": "Radiohead",
+   "title": "OK Computer",
+   "year": "2015",
+   "cover": "covers/45-155980b13376.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Airbag",
+     "len": 284.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Paranoid Android",
+     "len": 383.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Subterranean Homesick Alien",
+     "len": 267.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Exit Music (For A Film)",
+     "len": 264.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Let Down",
+     "len": 299.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Karma Police",
+     "len": 261.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "Fitter Happier",
+     "len": 117.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Electioneering",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Climbing Up The Walls",
+     "len": 285.0,
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "No Surprises",
+     "len": 228.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Lucky",
+     "len": 259.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "the Tourist",
+     "len": 324.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Rock"
+   ],
+   "styles": [
+    "Alternative Rock"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:cfa15015-50a8-31e3-b559-bb6a75367025",
