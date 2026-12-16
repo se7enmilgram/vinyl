@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-15",
- "count": 317,
+ "generated": "2026-12-16",
+ "count": 318,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -937,7 +937,7 @@
     }
    ],
    "last_played": "2026-12-15",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -19667,6 +19667,132 @@
    "shelf_pos": 23.0,
    "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/980bdc5e-01eb-4e82-8bae-71849e2f7c28"
+  },
+  {
+   "id": "rg:5afcfeac-118a-35e6-af0d-35ec9003354d",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-16T11:28:50-07:00",
+   "artist": "The Notorious B.I.G.",
+   "title": "Ready to Die",
+   "year": "1994",
+   "cover": "covers/5afcfeac-118a-35e6-af0d-35ec9003354d.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Intro",
+     "len": 204.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Things Done Changed",
+     "len": 237.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Gimme the Loot",
+     "len": 304.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Machine Gun Funk",
+     "len": 256.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Warning",
+     "len": 221.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Ready to Die",
+     "len": 264.0,
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "One More Chance",
+     "len": 283.0,
+     "heard": true
+    },
+    {
+     "n": "B3",
+     "title": "#!*@ Me (interlude)",
+     "len": 91.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "The What",
+     "len": 237.0,
+     "heard": true
+    },
+    {
+     "n": "B5",
+     "title": "Juicy",
+     "len": 305.0,
+     "heard": true
+    },
+    {
+     "n": "C1",
+     "title": "Everyday Struggle",
+     "len": 319.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Me & My Bitch",
+     "len": 240.0,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Big Poppa",
+     "len": 251.0,
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "Respect",
+     "len": 322.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Friend of Mine",
+     "len": 208.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Unbelievable",
+     "len": 223.0,
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Suicidal Thoughts",
+     "len": 174.0,
+     "heard": false
+    },
+    {
+     "n": "D4",
+     "title": "Who Shot Ya?",
+     "len": 320.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-16",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Hip Hop",
+   "musicbrainz": "https://musicbrainz.org/release-group/5afcfeac-118a-35e6-af0d-35ec9003354d"
   },
   {
    "id": "rg:5db94f8b-d397-4a99-aabf-dfecb28697e7",
