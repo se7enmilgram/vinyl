@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-15",
- "count": 316,
+ "count": 317,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -916,6 +916,38 @@
    "musicbrainz": "https://musicbrainz.org/release-group/66e2fcdd-2338-4491-b128-bb0e2589d8c5"
   },
   {
+   "id": "single:bill laswell|hindsight",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-15T22:36:01-07:00",
+   "artist": "Bill Laswell",
+   "title": "Hindsight / Uprising",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hindsight",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Uprising",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-15",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "genres": [
+    "Jazz",
+    "Reggae"
+   ],
+   "musicbrainz": null
+  },
+  {
    "id": "single:billy paul|bring the family back",
    "kind": "7\"",
    "rpm": 45,
@@ -1566,8 +1598,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-13",
-   "plays": 6,
+   "last_played": "2026-12-15",
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -2771,8 +2803,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-14",
-   "plays": 10,
+   "last_played": "2026-12-15",
+   "plays": 15,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -3955,8 +3987,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-07",
-   "plays": 8,
+   "last_played": "2026-12-15",
+   "plays": 10,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
@@ -9455,8 +9487,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-10",
-   "plays": 9,
+   "last_played": "2026-12-15",
+   "plays": 11,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -11256,8 +11288,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-06",
-   "plays": 6,
+   "last_played": "2026-12-15",
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -12896,8 +12928,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-14",
-   "plays": 5,
+   "last_played": "2026-12-15",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -13256,77 +13288,77 @@
      "n": "A1",
      "title": "Airbag",
      "len": 284.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Paranoid Android",
      "len": 383.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Subterranean Homesick Alien",
      "len": 267.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Exit Music (For A Film)",
      "len": 264.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Let Down",
      "len": 299.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Karma Police",
      "len": 261.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "Fitter Happier",
      "len": 117.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Electioneering",
      "len": 230.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "Climbing Up The Walls",
      "len": 285.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C4",
      "title": "No Surprises",
      "len": 228.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
      "title": "Lucky",
      "len": 259.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "the Tourist",
      "len": 324.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-15",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -19253,8 +19285,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-08",
-   "plays": 7,
+   "last_played": "2026-12-15",
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
