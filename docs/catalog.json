@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "count": 318,
  "albums": [
   {
@@ -5191,27 +5191,27 @@
     {
      "n": "A1",
      "title": "Gone With the Wind",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Misty",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "The Lady Is a Tramp",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "The Man I Love",
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Summertime",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -5234,8 +5234,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-16",
+   "plays": 1,
    "shelf": "Beatles & Dylan shelf (cube 6)",
    "shelf_pos": 26.0,
    "genre": "Jazz",
@@ -9487,8 +9487,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-15",
-   "plays": 11,
+   "last_played": "2026-12-16",
+   "plays": 13,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -13357,8 +13357,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-15",
-   "plays": 4,
+   "last_played": "2026-12-16",
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -15666,8 +15666,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-08",
-   "plays": 14,
+   "last_played": "2026-12-16",
+   "plays": 15,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 13.0,
    "genre": "Electronic",
@@ -19285,8 +19285,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-15",
-   "plays": 9,
+   "last_played": "2026-12-16",
+   "plays": 11,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
@@ -19688,13 +19688,13 @@
      "n": "A2",
      "title": "Things Done Changed",
      "len": 237.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Gimme the Loot",
      "len": 304.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
@@ -19706,7 +19706,7 @@
      "n": "A5",
      "title": "Warning",
      "len": 221.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -19742,25 +19742,25 @@
      "n": "C1",
      "title": "Everyday Struggle",
      "len": 319.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Me & My Bitch",
      "len": 240.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
      "title": "Big Poppa",
      "len": 251.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C4",
      "title": "Respect",
      "len": 322.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
@@ -19788,7 +19788,7 @@
     }
    ],
    "last_played": "2026-12-16",
-   "plays": 1,
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
@@ -21994,8 +21994,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-06",
-   "plays": 14,
+   "last_played": "2026-12-16",
+   "plays": 15,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
