@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-17",
- "count": 318,
+ "count": 319,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12861,6 +12861,81 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
+  },
+  {
+   "id": "rg:5436e902-e53d-3ab8-82b7-3b96a04d6f40",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-17T15:16:39-07:00",
+   "artist": "Prince",
+   "title": "Prince",
+   "year": "1979",
+   "cover": "covers/5436e902-e53d-3ab8-82b7-3b96a04d6f40.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "I Wanna Be Your Lover",
+     "len": 350.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Why You Wanna Treat Me So Bad?",
+     "len": 229.4,
+     "heard": true
+    },
+    {
+     "n": "A3",
+     "title": "Sexy Dancer",
+     "len": 258.6,
+     "heard": true
+    },
+    {
+     "n": "A4",
+     "title": "When We’re Dancing Close and Slow",
+     "len": 323.7,
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "With You",
+     "len": 240.2,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Bambi",
+     "len": 263.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Still Waiting",
+     "len": 264.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "I Feel for You",
+     "len": 204.2,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "It’s Gonna Be Lonely",
+     "len": 327.6,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-17",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Punk"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/5436e902-e53d-3ab8-82b7-3b96a04d6f40"
   },
   {
    "id": "discogs:14588275",
