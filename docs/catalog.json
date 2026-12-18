@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-17",
- "count": 319,
+ "count": 320,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -4580,8 +4580,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 2,
+   "last_played": "2026-12-17",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Folk, World, & Country",
@@ -11069,19 +11069,19 @@
      "n": "7",
      "title": "In Case of Fire",
      "len": 199.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "This Is a Man's World?",
      "len": 300.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "Is It Worth It?",
      "len": 200.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
@@ -11096,8 +11096,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-08",
-   "plays": 7,
+   "last_played": "2026-12-17",
+   "plays": 11,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 8.0,
    "genre": "Hip Hop",
@@ -11568,8 +11568,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-17",
+   "plays": 3,
    "shelf": "45s crate",
    "shelf_pos": 17.0,
    "genre": "Funk / Soul",
@@ -12103,8 +12103,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-10",
-   "plays": 4,
+   "last_played": "2026-12-17",
+   "plays": 6,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 15.0,
    "genre": "Rock",
@@ -12876,7 +12876,7 @@
      "n": "A1",
      "title": "I Wanna Be Your Lover",
      "len": 350.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
@@ -12900,35 +12900,35 @@
      "n": "B1",
      "title": "With You",
      "len": 240.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Bambi",
      "len": 263.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Still Waiting",
      "len": 264.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "I Feel for You",
      "len": 204.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "It’s Gonna Be Lonely",
      "len": 327.6,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-17",
-   "plays": 1,
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
@@ -14358,8 +14358,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-17",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -19952,8 +19952,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-17",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -20824,8 +20824,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-17",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": null
@@ -21101,11 +21101,50 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-17",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "musicbrainz": "https://musicbrainz.org/release-group/ef8fdd5a-378a-4d44-baa6-1bea255a5feb"
+  },
+  {
+   "id": "discogs:1968285",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-17T21:27:46-07:00",
+   "artist": "Village People",
+   "title": "Just A Gigolo / I Ain't Got Nobody",
+   "year": "1978",
+   "cover": "covers/45-8bda3f4a932f.jpg",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Just A Gigolo",
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "I Ain't Got Nobody",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Key West",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-17",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4",
