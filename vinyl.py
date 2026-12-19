@@ -640,7 +640,8 @@ def build(c, verbose=True):
                          artist=excluded.artist, title=excluded.title,
                          year=excluded.year, rgid=excluded.rgid, release_id=excluded.release_id,
                          status=excluded.status, confirmed_by=excluded.confirmed_by,
-                         reason=COALESCE(records.reason, excluded.reason), tracks=excluded.tracks,
+                         reason=COALESCE(records.reason, excluded.reason),
+                         tracks=CASE WHEN excluded.tracks = '[]' THEN records.tracks ELSE excluded.tracks END,
                          heard=excluded.heard, first_heard=MIN(records.first_heard, excluded.first_heard),
                          last_played=MAX(records.last_played, excluded.last_played)""",
                   (key, r["kind"], r["artist"], r["title"], r["year"], r["rgid"], r["release_id"], status, by,
@@ -752,7 +753,10 @@ def export(c):
     albums = []
     for r in c.execute("SELECT * FROM records WHERE status='confirmed' ORDER BY artist COLLATE NOCASE, year, title"):
         heard = json.loads(r["heard"])
-        tracks = json.loads(r["tracks"]) or [{"n": None, "title": h} for h in heard]
+        # no tracklist (filed from what was heard): positions in play order - a single's sides A, B..., else 1, 2...
+        # (a null position broke the catalog contract and kept the record out of the archive's music library)
+        tracks = json.loads(r["tracks"]) or [{"n": chr(65 + i) if r["kind"] in ('7"', '12"') else str(i + 1), "title": h}
+                                             for i, h in enumerate(heard)]
         albums.append({
             "id": r["key"], "kind": r["kind"], "rpm": rpm_of(r), "added": r["added"],
             **({"visitor": True} if r["visitor"] else {}),
