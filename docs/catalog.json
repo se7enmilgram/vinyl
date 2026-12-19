@@ -6123,17 +6123,17 @@
    "rpm": 45,
    "added": "2026-12-18T17:26:41-07:00",
    "artist": "Garth Brooks",
-   "title": "Friends In Low Places",
+   "title": "Friends In Low Places / Nobody Gets Off In This Town",
    "year": null,
    "cover": "covers/34b8ef65-d361-470e-ab09-4e56ceee082a.jpg",
    "tracks": [
     {
-     "n": null,
+     "n": "A",
      "title": "Friends In Low Places",
      "heard": true
     },
     {
-     "n": null,
+     "n": "B",
      "title": "Nobody Gets Off In This Town",
      "heard": true
     }
