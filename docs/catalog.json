@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-19",
- "etag": "217a515a42ec",
- "count": 328,
+ "etag": "5467f2a8765b",
+ "count": 329,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1022,6 +1022,80 @@
     "Jazz",
     "Reggae"
    ]
+  },
+  {
+   "id": "rg:d8f03d5d-b5f3-3cf7-ab17-c08149acc658",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-19T00:40:00Z",
+   "artist": "Bill Laswell",
+   "title": "Baselines",
+   "year": "1983",
+   "cover": null,
+   "release": "mb:3626f9ab-0519-40df-8eb9-7077052d1902",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Activate",
+     "len": 200.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Work Song",
+     "len": 431.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Hindsight",
+     "len": 234.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Uprising",
+     "len": 63.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Barricade",
+     "len": 246.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Upright Man",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Moving Target",
+     "len": 111.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Lowlands",
+     "len": 264.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Conservation",
+     "len": 291.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/d8f03d5d-b5f3-3cf7-ab17-c08149acc658"
   },
   {
    "id": "single:billy paul|bring the family back",
@@ -12328,7 +12402,7 @@
      "n": "B2",
      "title": "Unreflected",
      "len": 218.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
@@ -12349,8 +12423,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-19",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Alternative Rock",
