@@ -4906,7 +4906,7 @@
     {
      "n": "A",
      "title": "She Works Hard For The Money",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
@@ -4914,8 +4914,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-11",
-   "plays": 1,
+   "last_played": "2026-12-18",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -6125,7 +6125,7 @@
    "artist": "Garth Brooks",
    "title": "Friends In Low Places",
    "year": null,
-   "cover": null,
+   "cover": "covers/34b8ef65-d361-470e-ab09-4e56ceee082a.jpg",
    "tracks": [
     {
      "n": null,
