@@ -60,6 +60,11 @@ def main_artist(s):
     return re.split(r"\s+(?:&|and|feat\.?|ft\.?|featuring|x|with)\s+|,\s*", s or "", flags=re.I)[0].strip()
 
 
+def credit_of(rg):
+    """MusicBrainz artist credit -> the name on the record ("Kool" + " & " + "The Gang"); "" without one."""
+    return "".join(x.get("name", "") + x.get("joinphrase", "") for x in (rg or {}).get("artist-credit") or []).strip()
+
+
 def ts(s):
     return dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z")
 
@@ -490,6 +495,10 @@ def build(c, verbose=True):
 
     def merge(key, rec, heard, when, reason, sides=1):
         r = found.setdefault(key, {**rec, "heard": [], "first": when, "last": when, "reason": None, "plays": 0})
+        if rec.get("tracks") and not r.get("tracks"):
+            # first filed from a lone side (no tracklist), now known better - e.g. both sides of the 45 heard.
+            # Keeping the first version lost the sides (Garth Brooks 2026-12-18: tracks [] -> n null in catalog.json)
+            r.update(rec)
         r["plays"] += sides                       # one listening side (a 45 heard on both sides = 2)
         r["heard"] += [h for h in heard if not any(same(h, x) for x in r["heard"])]
         r["first"], r["last"] = min(r["first"], when), max(r["last"], when)
@@ -533,7 +542,7 @@ def build(c, verbose=True):
                     when = gs[pair][1][-1]["ts"]
                     tr = [t for t in dg["tracks"] if t.get("n")]
                     key = f"discogs:{dg['id']}"
-                    rec = {"kind": dg["kind"], "artist": main_artist(artist), "rgid": None,
+                    rec = {"kind": dg["kind"], "artist": dg.get("artist") or artist, "rgid": None,
                            "title": dg["title"], "release_id": None, "year": dg.get("year"),
                            "tracks": [{"n": t["n"].upper(), "title": t["title"], **({"len": t["len"]} if t.get("len") else {})} for t in tr]}
                     merge(key, rec, [titles[0], b], when, "both sides of the 45 heard (Discogs)", 2)
@@ -553,7 +562,7 @@ def build(c, verbose=True):
                     if twin:
                         sb = f"{sb} (instrumental?)"
                     key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(sa)}"
-                    rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
+                    rec = {"kind": '7"', "artist": credit_of(rg) or artist, "rgid": rg and rg["id"],
                            "title": sa if twin else f"{sa} / {sb}", "release_id": None,
                            "tracks": [{"n": "A", "title": sa}, {"n": "B", "title": sb}], "year": None}
                     merge(key, rec, [titles[0], b], when, reason, 2)
@@ -563,14 +572,14 @@ def build(c, verbose=True):
                     dg, _ = lookup.discogs_release_for(sys.modules[__name__], c, artist, titles)
                     if dg:
                         key = f"discogs:{dg['id']}"
-                        rec = {"kind": dg["kind"], "artist": main_artist(artist), "rgid": None, "title": dg["title"],
+                        rec = {"kind": dg["kind"], "artist": dg.get("artist") or artist, "rgid": None, "title": dg["title"],
                                "release_id": None, "year": dg.get("year"),
                                "tracks": [{"n": (t["n"] or "").upper() or None, "title": t["title"],
                                            **({"len": t["len"]} if t.get("len") else {})} for t in dg["tracks"]]}
                         merge(key, rec, titles, when, None, 1)
                         continue
                 key = f"rg:{rg['id']}" if rg else f"single:{norm(artist)}|{norm(titles[0])}"
-                rec = {"kind": '7"', "artist": main_artist(artist), "rgid": rg and rg["id"],
+                rec = {"kind": '7"', "artist": credit_of(rg) or artist, "rgid": rg and rg["id"],
                        "title": titles[0], "release_id": None, "tracks": [], "year": None}
                 merge(key, rec, titles, when, None, 1)
                 continue
