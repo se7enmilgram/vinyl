@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-19",
- "etag": "f0dcc74a19a0",
- "count": 327,
+ "etag": "fbcc93da8c7f",
+ "count": 328,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12275,6 +12275,58 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:431153",
+   "kind": "10\"",
+   "rpm": 33,
+   "added": "2026-12-19T19:16:56Z",
+   "artist": "Mazzy Star",
+   "title": "Fade Into You",
+   "year": "1993",
+   "cover": "covers/aaa55ceea5df.jpg",
+   "release": "discogs:431153",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Fade Into You",
+     "len": 293.2,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Five String Serenade",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Under My Car",
+     "len": 215.8,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Bells Ring (Acoustic Version)",
+     "len": 276.3,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Alternative Rock",
+   "styles": [
+    "Folk Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/081fabdc-d422-429d-a562-e7c4617076f9",
+   "genres": [
+    "Alternative Rock",
+    "Dream Pop",
+    "Alternative Country",
+    "Psychedelic Folk",
+    "Rock"
    ]
   },
   {
