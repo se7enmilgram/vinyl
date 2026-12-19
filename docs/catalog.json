@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-18",
- "count": 321,
+ "count": 322,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12893,6 +12893,37 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/2ad85f5f-7625-4484-bdb5-686d559bc46e"
+  },
+  {
+   "id": "discogs:14945087",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:44:43-07:00",
+   "artist": "People's Choice",
+   "title": "Jam, Jam, Jam / Cold Blooded & Down-Right-Funky",
+   "year": "1976",
+   "cover": "covers/45-0ad46e03ebae.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Cold Blooded & Down-Right-Funky",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Jam, Jam, Jam ",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-18",
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": null
   },
   {
    "id": "rg:5436e902-e53d-3ab8-82b7-3b96a04d6f40",
