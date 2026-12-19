@@ -248,7 +248,7 @@ function open(id) {
     <div class="dhead">${a.cover ? art(a) : ""}<div><h2>${esc(a.title)}</h2>
       <div class="a">${esc(a.artist)}${a.year ? " · " + esc(a.year) : ""} · ${speed(a)}</div>
       <div class="y">${a.visitor ? "👤 A guest brought this one to play: it isn't in the collection" : `📍 ${where(a)}`}</div>
-      ${a.genre ? `<div class="genre">${esc([a.genre, ...(a.genres || [])].join(" / "))}${a.styles?.length ? " · " + esc(a.styles.join(", ")) : ""}</div>` : ""}
+      ${a.genre ? `<div class="genre">${esc([a.genre, ...(a.genres || []).filter((g) => g !== a.genre)].join(" / "))}${a.styles?.length ? " · " + esc(a.styles.join(", ")) : ""}</div>` : ""}
       ${a.plays ? `<div class="y">Played ${a.plays} side${a.plays === 1 ? "" : "s"}</div>` : ""}
       ${playedText(a) ? `<div class="y">Last played ${playedText(a)}</div>` : ""}
       ${a.added ? `<div class="y">Added ${esc(new Date(a.added).toLocaleDateString([], { month: "short", day: "numeric", year: "numeric" }))}</div>` : ""}
