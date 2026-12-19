@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-17",
- "count": 320,
+ "generated": "2026-12-18",
+ "count": 321,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -6116,6 +6116,38 @@
    "shelf_pos": 26.0,
    "genre": "Folk, World, & Country",
    "musicbrainz": "https://musicbrainz.org/release-group/723f1ee5-790b-4e2e-9252-2db26b81c7e9"
+  },
+  {
+   "id": "rg:34b8ef65-d361-470e-ab09-4e56ceee082a",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:26:41-07:00",
+   "artist": "Garth Brooks",
+   "title": "Friends In Low Places",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "Friends In Low Places",
+     "heard": true
+    },
+    {
+     "n": null,
+     "title": "Nobody Gets Off In This Town",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-18",
+   "plays": 3,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country",
+    "Honky Tonk"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/34b8ef65-d361-470e-ab09-4e56ceee082a"
   },
   {
    "id": "rg:9f83fa77-e307-4653-8449-235e2fbc3601",
@@ -21134,7 +21166,7 @@
     }
    ],
    "last_played": "2026-12-17",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
