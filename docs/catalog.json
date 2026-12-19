@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-19",
- "etag": "f0dcc74a19a0",
- "count": 327,
+ "etag": "217a515a42ec",
+ "count": 328,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12275,6 +12275,99 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a2caf0c2-7036-424c-9fc5-0135a212b162",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "rg:2863caa0-14e9-3016-83e4-4f0cdab55f4f",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-19T19:17:02Z",
+   "artist": "Mazzy Star",
+   "title": "So Tonight That I Might See",
+   "year": "1993",
+   "cover": "covers/79d676afa161.jpg",
+   "release": "mb:c06f218c-b216-49e2-b4fa-218c449e0bfc",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Fade Into You",
+     "len": 292.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Bells Ring",
+     "len": 268.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Mary of Silence",
+     "len": 358.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Five String Serenade",
+     "len": 261.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Blue Light",
+     "len": 307.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "She’s My Baby",
+     "len": 262.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Unreflected",
+     "len": 218.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Wasted",
+     "len": 329.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Into Dust",
+     "len": 332.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "So Tonight That I Might See",
+     "len": 439.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Alternative Rock",
+   "styles": [
+    "Ethereal",
+    "Shoegaze",
+    "Dream Pop",
+    "Psychedelic Rock",
+    "Slowcore"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/2863caa0-14e9-3016-83e4-4f0cdab55f4f",
+   "genres": [
+    "Alternative Rock",
+    "Rock",
+    "Shoegaze",
+    "Dream Pop",
+    "Psychedelic Folk"
    ]
   },
   {
