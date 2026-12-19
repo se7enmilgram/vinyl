@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-18",
- "count": 322,
+ "count": 327,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -711,6 +711,33 @@
     "Disco"
    ],
    "musicbrainz": "https://musicbrainz.org/release-group/ac69cc33-c08c-4752-a9d6-3b4e526ab1f3"
+  },
+  {
+   "id": "rg:ef6880ef-9240-3378-9e8b-bbb99358c4fa",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:57:05-07:00",
+   "artist": "Basement Jaxx",
+   "title": "Take Me Back to Your House",
+   "year": null,
+   "cover": "covers/ef6880ef-9240-3378-9e8b-bbb99358c4fa.jpg",
+   "tracks": [
+    {
+     "n": null,
+     "title": "Take Me Back to Your House",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-10-31",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "styles": [
+    "House",
+    "Acid House"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/ef6880ef-9240-3378-9e8b-bbb99358c4fa"
   },
   {
    "id": "rg:f3cc5901-8895-3a8c-ab57-c3485e78ea93",
@@ -6212,6 +6239,63 @@
    "musicbrainz": null
   },
   {
+   "id": "rg:17f41411-4f15-440d-9f83-eda8f7946b42",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:57:05-07:00",
+   "artist": "George Michael",
+   "title": "Careless Whisper",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "Careless Whisper",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-11-01",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "genres": [
+    "Pop"
+   ],
+   "styles": [
+    "Soul",
+    "Ballad"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/17f41411-4f15-440d-9f83-eda8f7946b42"
+  },
+  {
+   "id": "rg:24ccdf0b-8bb3-3821-825b-c92c4ee8c191",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:57:05-07:00",
+   "artist": "Gladys Knight & The Pips",
+   "title": "The Way We Were / Try to Remember",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "The Way We Were / Try to Remember",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-06",
+   "plays": 1,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/24ccdf0b-8bb3-3821-825b-c92c4ee8c191"
+  },
+  {
    "id": "rg:8c998562-cd41-402e-9b67-ac130e1312ff",
    "kind": "7\"",
    "rpm": 45,
@@ -9154,6 +9238,36 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a1374867-00a6-3a09-854c-e7eb614298e7"
   },
   {
+   "id": "discogs:2117986",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:57:05-07:00",
+   "artist": "Kellee Patterson",
+   "title": "If It Don't Fit, Don't Force It / Be Happy",
+   "year": "1977",
+   "cover": "covers/45-bd1608767f49.jpg",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "If It Don't Fit, Don't Force It",
+     "len": 219.0,
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Be Happy",
+     "len": 191.0,
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-18",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "musicbrainz": null
+  },
+  {
    "id": "rg:dac553a2-f49d-3b3a-b5ad-0164c0a58299",
    "kind": "LP",
    "rpm": 33,
@@ -9410,6 +9524,32 @@
    "shelf": "45s crate",
    "shelf_pos": 84.0,
    "genre": "Rock",
+   "musicbrainz": null
+  },
+  {
+   "id": "single:latyrx|arrest the president",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-18T17:57:05-07:00",
+   "artist": "Latyrx",
+   "title": "Arrest the President (feat. Tronald Dump) [Bonus Track]",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": null,
+     "title": "Arrest the President (feat. Tronald Dump) [Bonus Track]",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-17",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Hip Hop",
+   "genres": [
+    "Electronic"
+   ],
    "musicbrainz": null
   },
   {
@@ -12916,7 +13056,7 @@
     }
    ],
    "last_played": "2026-12-18",
-   "plays": 0,
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
