@@ -582,11 +582,23 @@ function drawNow() {
       <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening" + (hlsWanted ? ` (${transport === "hls" ? "HLS" : "MP3"})` : "")) : "press ▶ to listen"}</div></div>
       <a class="ice" href="${STREAM}" title="Icecast (MP3) stream for VLC and other players: click to copy the URL"
          aria-label="Copy the Icecast MP3 stream URL">${ICE_SVG}</a></div>
-    ${party ? `<div class="reqs"><div class="rh">Requests${groups.length === 1 ? ` · ${groups[0][0]}` : ""}</div>
-      ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</div>` : ""}`;
+    ${party ? `<details class="reqs"${reqsOpen() ? " open" : ""}><summary class="rh">${reqsSummary(n.requests)}</summary>
+      ${groups.length === 1 ? `<div class="rsub">${groups[0][0]}</div>` : ""}
+      ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</details>` : ""}`;
+  const det = box.querySelector("details.reqs");
+  if (det) det.addEventListener("toggle", () => { try { localStorage.vinylReqsOpen = det.open ? "1" : ""; } catch {} });
   box.querySelector(".play").onclick = () => setPlaying(!playing);
   box.querySelector(".ice").onclick = copyStreamUrl;
   box.hidden = false;
+}
+
+// Requests are folded by default; the summary says how many records, how many requests (votes), and how many are yours.
+const reqsOpen = () => { try { return localStorage.vinylReqsOpen === "1"; } catch { return false; } };
+function reqsSummary(rs) {
+  if (!rs.length) return "Requests · none yet";
+  const votes = rs.reduce((t, r) => t + (r.votes || 0), 0), mine = rs.filter((r) => hasVoted(r.id)).length;
+  const pl = (k, w) => `${k} ${w}${k === 1 ? "" : "s"}`;
+  return `Requests · ${pl(rs.length, "record")} · ${pl(votes, "request")}${mine ? ` · ${mine} yours` : ""}`;
 }
 
 // The catalog record on the turntable now (matched from now-playing's album + artist), or null.
