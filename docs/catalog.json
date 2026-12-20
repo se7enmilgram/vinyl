@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-19",
- "etag": "5467f2a8765b",
+ "generated": "2026-12-20",
+ "etag": "dbdc5ca3e6f9",
  "count": 329,
  "albums": [
   {
@@ -1038,25 +1038,25 @@
      "n": "A1",
      "title": "Activate",
      "len": 200.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Work Song",
      "len": 431.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Hindsight",
      "len": 234.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Uprising",
      "len": 63.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -1089,8 +1089,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-19",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": null,
@@ -12366,31 +12366,31 @@
      "n": "A1",
      "title": "Fade Into You",
      "len": 292.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Bells Ring",
      "len": 268.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Mary of Silence",
      "len": 358.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "Five String Serenade",
      "len": 261.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Blue Light",
      "len": 307.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -12424,7 +12424,7 @@
     }
    ],
    "last_played": "2026-12-19",
-   "plays": 1,
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Alternative Rock",
@@ -22708,8 +22708,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-18",
-   "plays": 9,
+   "last_played": "2026-12-20",
+   "plays": 11,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
