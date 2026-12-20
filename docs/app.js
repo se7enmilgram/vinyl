@@ -582,6 +582,7 @@ function drawNow() {
       <div class="from">${from ? from + " · " : ""}${playing ? (reconnecting ? "reconnecting…" : "listening" + (hlsWanted ? ` (${transport === "hls" ? "HLS" : "MP3"})` : "")) : "press ▶ to listen"}</div></div>
       <a class="ice" href="${STREAM}" title="Icecast (MP3) stream for VLC and other players: click to copy the URL"
          aria-label="Copy the Icecast MP3 stream URL">${ICE_SVG}</a></div>
+    ${deckLine(n)}
     ${party ? `<details class="reqs"${reqsOpen() ? " open" : ""}><summary class="rh">${reqsSummary(n.requests)}</summary>
       ${groups.length === 1 ? `<div class="rsub">${groups[0][0]}</div>` : ""}
       ${reqs || `<p class="from">No requests yet. Tap any record below to request it.</p>`}</details>` : ""}`;
@@ -590,6 +591,15 @@ function drawNow() {
   box.querySelector(".play").onclick = () => setPlaying(!playing);
   box.querySelector(".ice").onclick = copyStreamUrl;
   box.hidden = false;
+}
+
+// On deck: the host said they're putting this request on next. Shown above the (folded) requests.
+function deckLine(n) {
+  const d = n && n.on_deck;
+  if (!d) return "";
+  const a = state.albums.find((x) => x.id === d.id), cover = (a && a.cover) || d.cover;
+  return `<div class="deck"><button class="rq" data-open="${esc(d.id)}">${cover ? `<img src="${esc(cover)}" alt="">` : "<span>💿</span>"}
+      <span><small>ON DECK</small><br><b>${esc(d.title)}</b>${d.artist ? ` <small>· ${esc(d.artist)}</small>` : ""}</span></button></div>`;
 }
 
 // Requests are folded by default; the summary says how many records, how many requests (votes), and how many are yours.
@@ -614,6 +624,7 @@ function drawDialogButton() {
   if (!slot) return;
   const id = slot.dataset.id;
   if (!live || !live.party || state.albums.find((x) => x.id === id)?.visitor) { slot.innerHTML = ""; return; }
+  if (live.on_deck && live.on_deck.id === id) { slot.innerHTML = `<button class="reqbtn" disabled>⏭ On deck: going on next</button>`; return; }
   const r = live.requests.find((x) => x.id === id), v = hasVoted(id);
   // An LP (33⅓) is playing and this is a 45: confirm first (the speed has to change mid-party).
   const tgt = state.albums.find((x) => x.id === id), cur = nowRecord();
