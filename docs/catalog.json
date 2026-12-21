@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "9d7b804f0cef",
- "count": 330,
+ "etag": "1b207c0e9708",
+ "count": 331,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -7757,13 +7757,13 @@
      "n": "A1",
      "title": "Call Me the Breeze",
      "len": 159.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Call the Doctor",
      "len": 148.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
@@ -7775,59 +7775,59 @@
      "n": "A4",
      "title": "Woman I Love",
      "len": 159.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Magnolia",
      "len": 205.1,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A6",
      "title": "Clyde",
      "len": 153.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Crazy Mama",
      "len": 145.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Nowhere to Run",
      "len": 147.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "After Midnight",
      "len": 146.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "River Runs Deep",
      "len": 162.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Bringing It Back",
      "len": 165.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B6",
      "title": "Crying Eyes",
      "len": 193.3,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-21",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Blues",
@@ -12450,6 +12450,35 @@
    ]
   },
   {
+   "id": "local:2",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-21T03:54:12Z",
+   "artist": "Massive Attack",
+   "title": "Inertia Creeps / Exchange",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Inertia Creeps",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Exchange",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:2863caa0-14e9-3016-83e4-4f0cdab55f4f",
    "kind": "LP",
    "rpm": 33,
@@ -14529,8 +14558,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-16",
-   "plays": 5,
+   "last_played": "2026-12-21",
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
