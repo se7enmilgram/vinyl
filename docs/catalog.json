@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "1b207c0e9708",
- "count": 331,
+ "etag": "6c650f08b73f",
+ "count": 332,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12462,11 +12462,40 @@
     {
      "n": "A",
      "title": "Inertia Creeps",
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
      "title": "Exchange",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-21",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
+   "id": "local:3",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-21T04:43:11Z",
+   "artist": "Massive Attack",
+   "title": "Man Next Door / Black Milk",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Man Next Door",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Black Milk",
      "heard": false
     }
    ],
