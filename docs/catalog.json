@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "190fad602eab",
- "count": 332,
+ "etag": "eb18fd0404ac",
+ "count": 350,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -532,6 +532,30 @@
    "genres": [
     "Folk, World, & Country"
    ]
+  },
+  {
+   "id": "single:arthur moon|water and sleep",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Arthur Moon",
+   "title": "Water and Sleep (feat. Aviva Jaye)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Water and Sleep (feat. Aviva Jaye)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:d3fa9381-05a0-4423-a1f5-92377eccc08f",
@@ -2704,6 +2728,92 @@
    ]
   },
   {
+   "id": "rg:0810de5c-4c5f-418d-805a-1d2b7af15abd",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Cerrone",
+   "title": "The Best Of Cerrone",
+   "year": "1989",
+   "cover": null,
+   "release": "mb:eb8a874c-d6cd-44be-b227-a310aff54c36",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Love In C Minor",
+     "len": 897.0,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Black Is Black",
+     "len": 303.0,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Got To Have Loving",
+     "len": 425.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Give Me Love",
+     "len": 363.0,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Look For Love",
+     "len": 313.0,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "Africanism",
+     "len": 365.0,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Standing In The Rain",
+     "len": 361.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Je Suis Music",
+     "len": 364.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Supernature",
+     "len": 365.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "House Of The Rising Sun",
+     "len": 364.0,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "Cerrone's Paradise",
+     "len": 362.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/0810de5c-4c5f-418d-805a-1d2b7af15abd"
+  },
+  {
    "id": "rg:f718b53e-5dda-4dfc-bfb3-9bbe1cb97bbd",
    "kind": "LP",
    "rpm": 33,
@@ -3929,6 +4039,30 @@
    "genres": [
     "Funk / Soul"
    ]
+  },
+  {
+   "id": "rg:e0ef4fe1-8c15-48a5-a1fe-5861a31e4721",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-19T01:08:33Z",
+   "artist": "Curtis Mayfield",
+   "title": "Superfly (Single Mix)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Superfly (Single Mix)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/e0ef4fe1-8c15-48a5-a1fe-5861a31e4721"
   },
   {
    "id": "rg:3983e82c-8989-4aea-bf24-800db810d663",
@@ -10021,6 +10155,50 @@
    ]
   },
   {
+   "id": "unresolved:kesha|animal cannibal",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Kesha",
+   "title": "Animal + Cannibal",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Blah Blah Blah (feat. 3OH!3)",
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Hungover",
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Party At A Rich Dude's House",
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Backstabber (Alternate Lyric Mix)",
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Blind",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "discogs:12853188",
    "kind": "7\"",
    "rpm": 45,
@@ -10266,6 +10444,30 @@
    "genres": [
     "Funk / Soul"
    ]
+  },
+  {
+   "id": "single:le pamplemouse|la spank",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-19T00:40:00Z",
+   "artist": "Le Pamplemouse",
+   "title": "La Spank",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "La Spank",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
   },
   {
    "id": "discogs:314539",
@@ -12450,6 +12652,86 @@
    ]
   },
   {
+   "id": "rg:8f25b1de-33ac-4b5e-8342-1aad8fc22236",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-11T22:43:27Z",
+   "artist": "Marvin Gaye",
+   "title": "Got to Give It Up",
+   "year": "2000",
+   "cover": null,
+   "release": "mb:3b8eefe3-6b0f-4303-8341-0296f6a90a02",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Got to Give It Up",
+     "len": 536.0,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "After the Dance (interlude)",
+     "len": 81.0,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Come Get to This",
+     "len": 213.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Let’s Get It On",
+     "len": 394.0,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "After the Dance",
+     "len": 359.0,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "If This World Were Mine",
+     "len": 351.0,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Ain’t No Mountain High Enough",
+     "len": 92.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "How Sweet It Is to Be Loved by You",
+     "len": 295.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "I Want You",
+     "len": 277.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Inner City Blues",
+     "len": 309.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/8f25b1de-33ac-4b5e-8342-1aad8fc22236"
+  },
+  {
    "id": "rg:6f9f6899-c0d3-311d-ae87-a10ae6bc53a9",
    "kind": "LP",
    "rpm": 33,
@@ -12464,19 +12746,19 @@
      "n": "A1",
      "title": "Angel",
      "len": 378.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Risingson",
      "len": 298.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Teardrop",
      "len": 329.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -12494,7 +12776,7 @@
      "n": "B3",
      "title": "Dissolved Girl",
      "len": 367.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
@@ -12527,8 +12809,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-21",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Trip Hop",
@@ -13481,6 +13763,30 @@
    ]
   },
   {
+   "id": "single:nccu|bull city party",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-19T01:08:33Z",
+   "artist": "NCCU",
+   "title": "Bull City Party",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Bull City Party",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:b25419cf-71bf-3a54-8cd4-2161c61056a0",
    "kind": "LP",
    "rpm": 33,
@@ -13652,6 +13958,30 @@
    ]
   },
   {
+   "id": "single:night shop and la louma|telephone wires",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Night Shop",
+   "title": "Telephone Wires",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Telephone Wires",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347",
    "kind": "7\"",
    "rpm": 45,
@@ -13684,6 +14014,81 @@
    "musicbrainz": "https://musicbrainz.org/release-group/fc1f29cf-e1d6-4e5b-89fe-bc6944b7d347",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "rg:72a8cf52-bcde-38f2-af2c-d44e6e2d37b1",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-14T04:07:51Z",
+   "artist": "Ohio Players",
+   "title": "Angel",
+   "year": "1977",
+   "cover": "covers/846a9b274a07.jpg",
+   "release": "mb:050fe760-f073-4569-a530-7971705b470d",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Angel",
+     "len": 448.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Merry Go Round",
+     "len": 255.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Glad to Know You're Mine",
+     "len": 246.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Don't Fight My Love",
+     "len": 253.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Body Vibes",
+     "len": 430.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Can You Still Love Me",
+     "len": 290.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "O-H-I-O",
+     "len": 187.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Faith",
+     "len": 330.4,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk",
+   "styles": [
+    "Soul",
+    "Funk"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/72a8cf52-bcde-38f2-af2c-d44e6e2d37b1",
+   "genres": [
+    "Funk",
+    "Soul"
    ]
   },
   {
@@ -13842,6 +14247,30 @@
    ]
   },
   {
+   "id": "single:otis redding|the happy song",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Otis Redding",
+   "title": "The Happy Song (Dum-Dum)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "The Happy Song (Dum-Dum)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "single:page three|hold on to love",
    "kind": "7\"",
    "rpm": 45,
@@ -13874,6 +14303,30 @@
    "genres": [
     "Funk / Soul"
    ]
+  },
+  {
+   "id": "single:palehound|small town",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Palehound",
+   "title": "Small Town",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Small Town",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
   },
   {
    "id": "rg:d2f108a7-0614-35e8-922f-4d8d5ebc5d93",
@@ -14795,6 +15248,78 @@
    ]
   },
   {
+   "id": "rg:903e990b-9e93-436a-9714-5c87e66011ed",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-14T02:57:09Z",
+   "artist": "Raydio",
+   "title": "Raydio",
+   "year": "1978",
+   "cover": "covers/1b8d61f6dc36.jpg",
+   "release": "mb:3745042c-a2da-446d-8477-be99bd5ad8da",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Is This a Love Thing",
+     "len": 376.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "You Need This (to Satisfy That)",
+     "len": 274.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Betcha You Can’t Love Me Just Once",
+     "len": 278.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Honey I’m Rich",
+     "len": 190.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Jack & Jill",
+     "len": 273.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Me",
+     "len": 298.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Let’s Go All the Way",
+     "len": 207.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Get Down",
+     "len": 260.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk",
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/903e990b-9e93-436a-9714-5c87e66011ed",
+   "genres": [
+    "Funk",
+    "Disco"
+   ]
+  },
+  {
    "id": "rg:abede259-3471-4a45-9054-f1b48a1ce487",
    "kind": "7\"",
    "rpm": 45,
@@ -15348,6 +15873,30 @@
    ]
   },
   {
+   "id": "single:shamir|pollen",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Shamir",
+   "title": "Pollen",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Pollen",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:ff016440-1dce-37a0-90ae-3fd74fd64225",
    "kind": "7\"",
    "rpm": 45,
@@ -15510,6 +16059,79 @@
    ]
   },
   {
+   "id": "rg:acb1aa80-3ede-3a65-a862-5b0730c92607",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-14T04:20:18Z",
+   "artist": "Sister Sledge",
+   "title": "We Are Family",
+   "year": "1979",
+   "cover": "covers/66724ef5cc5a.jpg",
+   "release": "mb:4b4b26f7-7e2f-4029-94bd-8a94ebf79eff",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "He’s the Greatest Dancer",
+     "len": 364.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Lost in Music",
+     "len": 282.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Somebody Loves Me",
+     "len": 288.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Thinking of You",
+     "len": 260.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "We Are Family",
+     "len": 486.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Easier to Love",
+     "len": 295.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "You’re a Friend to Me",
+     "len": 320.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "One More Time",
+     "len": 187.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Disco",
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/acb1aa80-3ede-3a65-a862-5b0730c92607",
+   "genres": [
+    "Disco"
+   ]
+  },
+  {
    "id": "rg:6351ac1d-26ac-4c7a-8cfe-2e69a62003f2",
    "kind": "7\"",
    "rpm": 45,
@@ -15616,6 +16238,59 @@
    "genres": [
     "Funk / Soul"
    ]
+  },
+  {
+   "id": "discogs:12367010",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-19T01:08:33Z",
+   "artist": "Smokey Robinson",
+   "title": "Vitamin U / Holly",
+   "year": "1977",
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Vitamin U",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Holly",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
+   "id": "rg:faddc4ff-3aae-4e33-bee1-e5426a3e74ee",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-19T00:40:00Z",
+   "artist": "SoulChef",
+   "title": "Write This Down (Instrumental)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Write This Down (Instrumental)",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/faddc4ff-3aae-4e33-bee1-e5426a3e74ee"
   },
   {
    "id": "rg:09da6e7c-516f-4472-a681-9f429668f67c",
@@ -19728,6 +20403,30 @@
    ]
   },
   {
+   "id": "single:the blow|words cannot describe",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "The Blow",
+   "title": "Words Cannot Describe",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Words Cannot Describe",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "single:the chakachas|jungle fever",
    "kind": "7\"",
    "rpm": 45,
@@ -23019,6 +23718,61 @@
    "musicbrainz": "https://musicbrainz.org/release-group/672c2a71-147b-46c1-b248-7e1c2a93d2ac",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "rg:2b095e82-83a5-3abb-9154-33a29bd735d9",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-14T02:21:17Z",
+   "artist": "War",
+   "title": "Galaxy",
+   "year": "1977",
+   "cover": "covers/7fd0a1ab22fb.jpg",
+   "release": "mb:2e8b535f-9701-4acd-be7d-a199abbcbe2b",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Galaxy",
+     "len": 494.3,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Baby Face (She Said Do Do Do Do)",
+     "len": 307.8,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Sweet Fighting Lady",
+     "len": 432.3,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Hey Señorita",
+     "len": 350.6,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "The Seven Tin Soldiers",
+     "len": 855.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Disco",
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/2b095e82-83a5-3abb-9154-33a29bd735d9",
+   "genres": [
+    "Disco",
+    "Funk",
+    "Soul"
    ]
   },
   {
