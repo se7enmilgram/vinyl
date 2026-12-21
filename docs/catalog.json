@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "0f0533a3bf11",
- "count": 352,
+ "etag": "80b1fe8a3888",
+ "count": 354,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1980,6 +1980,91 @@
     "Rock",
     "Blues",
     "Folk, World, & Country"
+   ]
+  },
+  {
+   "id": "discogs:1468211",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T18:56:27Z",
+   "artist": "Bomb The Bass",
+   "title": "Future Chaos",
+   "year": "2008",
+   "cover": "covers/0097da54c709.jpg",
+   "release": "discogs:1468211",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Smog",
+     "len": 330.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Butterfingers",
+     "len": 334.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Burn The Bunker",
+     "len": 325.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "So Special",
+     "len": 355.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Old John",
+     "len": 272.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "No Bones",
+     "len": 297.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Black River",
+     "len": 254.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Hold Me Up",
+     "len": 293.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Fuzzbox",
+     "len": 327.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "styles": [
+    "Leftfield",
+    "Electro",
+    "Downtempo"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/c90d8aa2-b1c4-32be-85ac-8745680bbd18",
+   "genres": [
+    "Electronic",
+    "Electronica",
+    "Downtempo",
+    "Electro",
+    "Leftfield"
    ]
   },
   {
@@ -10451,6 +10536,90 @@
    ]
   },
   {
+   "id": "discogs:2714237",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T20:13:43Z",
+   "artist": "LCD Soundsystem",
+   "title": "London Sessions",
+   "year": "2010",
+   "cover": "covers/3428f59ae477.jpg",
+   "release": "discogs:2714237",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Us V Them (London Sessions)",
+     "len": 482.0,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "All I Want (London Sessions)",
+     "len": 388.0,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Drunk Girls (London Sessions)",
+     "len": 220.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Get Innocuous! (London Sessions)",
+     "len": 412.0,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Daft Punk Is Playing At My House (London Sessions)",
+     "len": 303.0,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "All My Friends (London Sessions)",
+     "len": 450.0,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Pow Pow (London Sessions)",
+     "len": 489.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "I Can Change (London Sessions)",
+     "len": 408.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Yr City Is A Sucker (London Sessions)",
+     "len": 349.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Disco",
+   "styles": [
+    "Indie Rock",
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/2f0702fe-d9d7-4388-9199-f6f831632076",
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Indie Rock",
+    "New Wave",
+    "Rock"
+   ]
+  },
+  {
    "id": "rg:2f0702fe-d9d7-4388-9199-f6f831632076",
    "kind": "LP",
    "rpm": 33,
@@ -10483,7 +10652,7 @@
      "n": "B2",
      "title": "Get Innocuous!",
      "len": 412.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
@@ -10516,8 +10685,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-21",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Disco",
