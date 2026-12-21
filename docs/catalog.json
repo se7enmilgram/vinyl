@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "e6a5ea7ff0e8",
- "count": 333,
+ "etag": "190fad602eab",
+ "count": 332,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12450,62 +12450,101 @@
    ]
   },
   {
-   "id": "local:2",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-21T03:54:12Z",
+   "id": "rg:6f9f6899-c0d3-311d-ae87-a10ae6bc53a9",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T03:26:18Z",
    "artist": "Massive Attack",
-   "title": "Inertia Creeps / Exchange",
-   "year": null,
-   "cover": null,
+   "title": "Mezzanine",
+   "year": "1998",
+   "cover": "covers/846c2ca05c88.jpg",
+   "release": "mb:4c203600-7998-4f15-bf3d-3a8f00f3dfa8",
    "tracks": [
     {
-     "n": "A",
+     "n": "A1",
+     "title": "Angel",
+     "len": 378.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Risingson",
+     "len": 298.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Teardrop",
+     "len": 329.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
      "title": "Inertia Creeps",
-     "heard": true
+     "len": 356.0,
+     "heard": false
     },
     {
-     "n": "B",
+     "n": "B2",
      "title": "Exchange",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-21",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": null,
-   "styles": null,
-   "musicbrainz": null
-  },
-  {
-   "id": "local:3",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-21T04:43:11Z",
-   "artist": "Massive Attack",
-   "title": "Man Next Door / Black Milk",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Man Next Door",
-     "heard": true
+     "len": 251.0,
+     "heard": false
     },
     {
-     "n": "B",
+     "n": "B3",
+     "title": "Dissolved Girl",
+     "len": 367.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "Man Next Door",
+     "len": 355.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
      "title": "Black Milk",
-     "heard": true
+     "len": 380.0,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Mezzanine",
+     "len": 354.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Group Four",
+     "len": 493.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "(Exchange)",
+     "len": 248.0,
+     "heard": false
     }
    ],
-   "last_played": "2026-12-21",
-   "plays": 2,
+   "last_played": null,
+   "plays": 0,
    "shelf": null,
    "shelf_pos": null,
-   "genre": null,
-   "styles": null,
-   "musicbrainz": null
+   "genre": "Trip Hop",
+   "styles": [
+    "Leftfield",
+    "Trip Hop",
+    "Downtempo"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/6f9f6899-c0d3-311d-ae87-a10ae6bc53a9",
+   "genres": [
+    "Trip Hop",
+    "Electronic",
+    "Downtempo",
+    "Electronica",
+    "Leftfield"
+   ]
   },
   {
    "id": "rg:2863caa0-14e9-3016-83e4-4f0cdab55f4f",
@@ -12579,8 +12618,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-19",
-   "plays": 4,
+   "last_played": "2026-12-21",
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Alternative Rock",
@@ -14141,8 +14180,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-18",
-   "plays": 7,
+   "last_played": "2026-12-21",
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
