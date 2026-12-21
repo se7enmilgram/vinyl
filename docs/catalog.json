@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-20",
- "etag": "dbdc5ca3e6f9",
- "count": 329,
+ "generated": "2026-12-21",
+ "etag": "9d7b804f0cef",
+ "count": 330,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -7740,6 +7740,104 @@
    "genres": [
     "Funk / Soul",
     "Pop"
+   ]
+  },
+  {
+   "id": "rg:a5e655a1-acd0-3d4d-982a-4ab5281db04c",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T01:25:49Z",
+   "artist": "J.J. Cale",
+   "title": "Naturally",
+   "year": "1971",
+   "cover": "covers/fe0bd5d30770.jpg",
+   "release": "mb:1b335bbf-03cd-4d9c-84d5-9b4972385989",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Call Me the Breeze",
+     "len": 159.5,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Call the Doctor",
+     "len": 148.3,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Don’t Go to Strangers",
+     "len": 145.4,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Woman I Love",
+     "len": 159.4,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Magnolia",
+     "len": 205.1,
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Clyde",
+     "len": 153.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Crazy Mama",
+     "len": 145.2,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Nowhere to Run",
+     "len": 147.9,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "After Midnight",
+     "len": 146.6,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "River Runs Deep",
+     "len": 162.5,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Bringing It Back",
+     "len": 165.9,
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Crying Eyes",
+     "len": 193.3,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Blues",
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/a5e655a1-acd0-3d4d-982a-4ab5281db04c",
+   "genres": [
+    "Blues",
+    "Blues Rock",
+    "Folk Rock",
+    "Rock"
    ]
   },
   {
