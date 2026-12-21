@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "4ee424dbba44",
- "count": 351,
+ "etag": "0f0533a3bf11",
+ "count": 352,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -10451,6 +10451,90 @@
    ]
   },
   {
+   "id": "rg:2f0702fe-d9d7-4388-9199-f6f831632076",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T20:20:57Z",
+   "artist": "LCD Soundsystem",
+   "title": "London Sessions",
+   "year": "2010",
+   "cover": "covers/f36b5912bfbd.jpg",
+   "release": "mb:272face3-69ae-464a-ac34-7217a1f0cf2b",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Us V Them",
+     "len": 482.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "All I Want",
+     "len": 388.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Drunk Girls",
+     "len": 220.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Get Innocuous!",
+     "len": 412.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Daft Punk Is Playing at My House",
+     "len": 303.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "All My Friends",
+     "len": 450.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Pow Pow",
+     "len": 489.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "I Can Change",
+     "len": 408.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Yr City Is a Sucker",
+     "len": 349.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Disco",
+   "styles": [
+    "Indie Rock",
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/2f0702fe-d9d7-4388-9199-f6f831632076",
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Indie Rock",
+    "New Wave",
+    "Rock"
+   ]
+  },
+  {
    "id": "single:le pamplemouse|la spank",
    "kind": "7\"",
    "rpm": 45,
@@ -12771,13 +12855,13 @@
      "n": "B1",
      "title": "Inertia Creeps",
      "len": 356.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Exchange",
      "len": 251.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
@@ -12789,13 +12873,13 @@
      "n": "C1",
      "title": "Man Next Door",
      "len": 355.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Black Milk",
      "len": 380.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C3",
@@ -12817,7 +12901,7 @@
     }
    ],
    "last_played": "2026-12-21",
-   "plays": 4,
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Trip Hop",
