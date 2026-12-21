@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-21",
- "etag": "eb18fd0404ac",
- "count": 350,
+ "etag": "fec3a6a396f0",
+ "count": 351,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -12794,7 +12794,7 @@
      "n": "C3",
      "title": "Mezzanine",
      "len": 354.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
@@ -12810,7 +12810,7 @@
     }
    ],
    "last_played": "2026-12-21",
-   "plays": 3,
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Trip Hop",
@@ -12920,6 +12920,98 @@
     "Dream Pop",
     "Psychedelic Folk"
    ]
+  },
+  {
+   "id": "rg:cd6f4a73-a18f-405e-8067-0f3bcdf6cac2",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-11T07:20:29Z",
+   "artist": "Megadeth",
+   "title": "Megadeth",
+   "year": "2026",
+   "cover": null,
+   "release": "mb:4f0397bb-56df-4f63-a89e-8a14ffafe64b",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Tipping Point",
+     "len": 268.8,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "I Don’t Care",
+     "len": 189.9,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Hey, God?!",
+     "len": 208.5,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Let There Be Shred",
+     "len": 238.3,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Puppet Parade",
+     "len": 280.9,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Another Bad Day",
+     "len": 217.4,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "Made to Kill",
+     "len": 241.3,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Obey the Call",
+     "len": 260.2,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "I Am War",
+     "len": 226.2,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "The Last Note",
+     "len": 330.8,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Ride the Lightning",
+     "len": 371.2,
+     "heard": false
+    },
+    {
+     "n": "D3",
+     "title": "Bloodlust",
+     "len": 227.8,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/cd6f4a73-a18f-405e-8067-0f3bcdf6cac2"
   },
   {
    "id": "rg:c9bff180-434f-3c93-aba5-ff579e3976aa",
