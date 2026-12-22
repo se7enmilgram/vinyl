@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-22",
- "etag": "570dc13c61c8",
- "count": 354,
+ "etag": "185f299efdf8",
+ "count": 356,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -10701,6 +10701,92 @@
     "Indie Rock",
     "New Wave",
     "Rock"
+   ]
+  },
+  {
+   "id": "rg:8898e5eb-48aa-4eea-8569-d3a2e9adaf02",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-22T23:25:08Z",
+   "artist": "LCD Soundsystem",
+   "title": "This Is Happening",
+   "year": "2010",
+   "cover": "covers/f8c47348a666.jpg",
+   "release": "mb:362e99bc-35ea-4c09-b1cf-1b5ac396f40e",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Dance Yrself Clean",
+     "len": 536.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Drunk Girls",
+     "len": 222.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "One Touch",
+     "len": 466.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "All I Want",
+     "len": 402.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "I Can Change",
+     "len": 356.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "You Wanted a Hit",
+     "len": 546.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Pow Pow",
+     "len": 503.0,
+     "heard": false
+    },
+    {
+     "n": "D1",
+     "title": "Somebody’s Calling Me",
+     "len": 413.0,
+     "heard": false
+    },
+    {
+     "n": "D2",
+     "title": "Home",
+     "len": 473.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Dance-Punk",
+   "styles": [
+    "Leftfield",
+    "Indie Rock",
+    "Disco",
+    "Post-Punk"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/8898e5eb-48aa-4eea-8569-d3a2e9adaf02",
+   "genres": [
+    "Dance-Punk",
+    "Electronic",
+    "Alternative Dance",
+    "Indietronica",
+    "Dance-Punk Revival"
    ]
   },
   {
@@ -24701,6 +24787,113 @@
    "musicbrainz": "https://musicbrainz.org/release-group/cb1c5a19-7cce-3409-b8b3-9a06193a8faf",
    "genres": [
     "Folk, World, & Country"
+   ]
+  },
+  {
+   "id": "discogs:153749",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-21T23:18:36Z",
+   "artist": "Wu-Tang Clan",
+   "title": "Enter The Wu-Tang (36 Chambers)",
+   "year": "1993",
+   "cover": "covers/56a00622635f.jpg",
+   "release": "discogs:153749",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Bring Da Ruckus",
+     "len": 250.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Shame On A Nigga",
+     "len": 177.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Clan In Da Front",
+     "len": 273.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Wu-Tang: 7th Chamber",
+     "len": 365.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Can It Be All So Simple",
+     "len": 286.0,
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Protect Ya Neck (Intermission)",
+     "len": 408.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Da Mystery Of Chessboxin'",
+     "len": 288.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Wu-Tang Clan Ain't Nuthing Ta F' Wit",
+     "len": 216.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "C.R.E.A.M.",
+     "len": 252.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Method Man",
+     "len": 350.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Tearz",
+     "len": 257.0,
+     "heard": false
+    },
+    {
+     "n": "12",
+     "title": "Wu-Tang: 7th Chamber - Part II",
+     "len": 308.0,
+     "heard": false
+    },
+    {
+     "n": "13",
+     "title": "Conclusion",
+     "len": 62.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Boom Bap",
+   "styles": [
+    "Boom Bap",
+    "Hardcore Hip-Hop"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/610fb60f-900a-3c42-ac7d-f6b6aa8035f9",
+   "genres": [
+    "Boom Bap",
+    "Hardcore Hip Hop",
+    "Hip Hop",
+    "East Coast Hip Hop"
    ]
   },
   {
