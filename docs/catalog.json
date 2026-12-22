@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-21",
- "etag": "80b1fe8a3888",
+ "generated": "2026-12-22",
+ "etag": "570dc13c61c8",
  "count": 354,
  "albums": [
   {
@@ -2048,8 +2048,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-21",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -6825,8 +6825,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-11-01",
-   "plays": 2,
+   "last_played": "2026-12-22",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk / Soul",
@@ -9232,8 +9232,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-11-27",
-   "plays": 6,
+   "last_played": "2026-12-22",
+   "plays": 7,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 15.0,
    "genre": "Rock",
@@ -16510,8 +16510,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-13",
-   "plays": 2,
+   "last_played": "2026-12-21",
+   "plays": 3,
    "shelf": "45s crate",
    "shelf_pos": 35.0,
    "genre": "Funk / Soul",
