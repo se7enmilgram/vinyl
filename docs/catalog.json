@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-23",
- "etag": "cd9095aa999f",
+ "etag": "7faabdde3a1e",
  "count": 355,
  "albums": [
   {
@@ -4299,7 +4299,7 @@
    "artist": "Dan Hartman",
    "title": "Instant Replay",
    "year": "1978",
-   "cover": null,
+   "cover": "covers/e50ac59bee01.jpg",
    "release": "mb:c5a45268-6484-4f58-baa8-b29e496db2a7",
    "tracks": [
     {
