@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-23",
- "etag": "725ba63bb9bb",
+ "etag": "027002ac9dec",
  "count": 357,
  "albums": [
   {
@@ -1056,7 +1056,7 @@
    "artist": "Bill Laswell",
    "title": "Baselines",
    "year": "1983",
-   "cover": null,
+   "cover": "covers/ac70c45e60da.jpg",
    "release": "mb:3626f9ab-0519-40df-8eb9-7077052d1902",
    "tracks": [
     {
@@ -5416,7 +5416,7 @@
    "artist": "Donna Summer",
    "title": "She Works Hard For The Money",
    "year": "1983",
-   "cover": null,
+   "cover": "covers/336d8daccae5.jpg",
    "tracks": [
     {
      "n": "A",
@@ -13312,7 +13312,7 @@
      "n": "6",
      "title": "Lonely Soldier",
      "len": 325.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
@@ -13324,7 +13324,7 @@
      "n": "8",
      "title": "Return to Bass",
      "len": 238.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
@@ -13339,8 +13339,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-23",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dub",
