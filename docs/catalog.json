@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-23",
- "etag": "b941745f8b47",
- "count": 356,
+ "etag": "cd9095aa999f",
+ "count": 355,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1012,40 +1012,6 @@
    "genres": [
     "Hip Hop",
     "Funk / Soul"
-   ]
-  },
-  {
-   "id": "single:bill laswell|hindsight",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-15T22:36:01-07:00",
-   "artist": "Bill Laswell",
-   "title": "Hindsight / Uprising",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Hindsight",
-     "len": 222.3,
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Uprising",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-15",
-   "plays": 2,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": "Electronic",
-   "styles": null,
-   "musicbrainz": null,
-   "genres": [
-    "Jazz",
-    "Reggae"
    ]
   },
   {
