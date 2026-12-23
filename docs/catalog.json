@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-22",
- "etag": "185f299efdf8",
- "count": 356,
+ "generated": "2026-12-23",
+ "etag": "725ba63bb9bb",
+ "count": 357,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -10718,7 +10718,7 @@
      "n": "A1",
      "title": "Dance Yrself Clean",
      "len": 536.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
@@ -10730,31 +10730,31 @@
      "n": "B1",
      "title": "One Touch",
      "len": 466.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "All I Want",
      "len": 402.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "I Can Change",
      "len": 356.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "You Wanted a Hit",
      "len": 546.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
      "title": "Pow Pow",
      "len": 503.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
@@ -10766,11 +10766,11 @@
      "n": "D2",
      "title": "Home",
      "len": 473.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-23",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dance-Punk",
@@ -13265,6 +13265,103 @@
     "Shoegaze",
     "Dream Pop",
     "Psychedelic Folk"
+   ]
+  },
+  {
+   "id": "rg:fa0c30a2-ef74-3bb4-9cc4-c88eeac9046e",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-23T00:45:54Z",
+   "artist": "Meat Beat Manifesto",
+   "title": "Autoimmune",
+   "year": "2008",
+   "cover": "covers/f823926519d8.jpg",
+   "release": "mb:4ff8f8e8-99c2-4749-aaec-32b0868e155f",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "I Hold the Mic!",
+     "len": 293.0,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Children of Earth",
+     "len": 246.0,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "House of Unique Stink",
+     "len": 300.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "(Live) and Direct (live)",
+     "len": 240.0,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Less",
+     "len": 431.0,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "Lonely Soldier",
+     "len": 325.0,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Spanish Vocoder",
+     "len": 280.0,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Return to Bass",
+     "len": 238.0,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Guns ’n’ Lovers",
+     "len": 352.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Hellfire (remix)",
+     "len": 320.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Dub",
+   "styles": [
+    "Leftfield",
+    "Dub",
+    "Dubstep",
+    "Breakbeat",
+    "Abstract",
+    "Experimental",
+    "Big Beat",
+    "Electro",
+    "Bass Music"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/fa0c30a2-ef74-3bb4-9cc4-c88eeac9046e",
+   "genres": [
+    "Dub",
+    "Dubstep",
+    "Electronic",
+    "Experimental",
+    "Electro"
    ]
   },
   {
