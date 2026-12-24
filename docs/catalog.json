@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-23",
- "etag": "7faabdde3a1e",
- "count": 355,
+ "generated": "2026-12-24",
+ "etag": "6c91b5a1c46f",
+ "count": 356,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -5686,6 +5686,81 @@
    "musicbrainz": "https://musicbrainz.org/release-group/75fc9859-b9d5-4b12-85de-ddcd79e74198",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:1439030",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-24T00:10:28Z",
+   "artist": "Ebonee Webb",
+   "title": "Ebonee Webb",
+   "year": "1981",
+   "cover": "covers/ff2cd9630f59.jpg",
+   "release": "discogs:1439030",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Keep On Steppin'",
+     "len": 275.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Something About You",
+     "len": 330.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Woman",
+     "len": 287.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Throw Down",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Anybody Wanna Dance",
+     "len": 331.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Do Me Right (Everybody Needs A Little Love)",
+     "len": 250.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Stop Teasing Me",
+     "len": 234.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Gonna Get Cha'",
+     "len": 229.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk",
+   "styles": [
+    "Disco",
+    "Funk",
+    "Boogie"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/3588d123-7ca0-477d-984b-911b49fe9625",
+   "genres": [
+    "Funk"
    ]
   },
   {
