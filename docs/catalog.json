@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-24",
- "etag": "b9bbe56f7c9d",
+ "etag": "149089f42ed0",
  "count": 357,
  "albums": [
   {
@@ -10337,7 +10337,7 @@
    "artist": "Kool & The Gang",
    "title": "Open Sesame (Part 1) / Open Sesame (Part 2)",
    "year": "1976",
-   "cover": null,
+   "cover": "covers/2f8a7de9db00.jpg",
    "tracks": [
     {
      "n": "A",
@@ -10779,7 +10779,7 @@
    "artist": "Le Pamplemousse",
    "title": "Get Your Boom Boom Around The Room",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/68dddf1201ee.jpg",
    "tracks": [
     {
      "n": "A",
@@ -11408,7 +11408,7 @@
    "artist": "Lenny Williams",
    "title": "Choosing You",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/cb51d6b04d81.jpg",
    "tracks": [
     {
      "n": "A",
@@ -11589,7 +11589,7 @@
    "artist": "Liamkins",
    "title": "Reason Softly Speaks Or Just Make It Louder",
    "year": "2013",
-   "cover": null,
+   "cover": "covers/17f253cdc0b5.jpg",
    "tracks": [
     {
      "n": "A1",
@@ -12253,7 +12253,7 @@
    "artist": "Love Unlimited",
    "title": "It May Be Winter Outside (But in My Heart It's Spring) / I Love You So, Never Gonna Let You Go",
    "year": "1974",
-   "cover": null,
+   "cover": "covers/fffbdcaddf6c.jpg",
    "release": "mb:5d7f2e21-0091-4ae3-a184-0fcb925477a7",
    "tracks": [
     {
@@ -13329,7 +13329,7 @@
    "artist": "Megadeth",
    "title": "Megadeth",
    "year": "2026",
-   "cover": null,
+   "cover": "covers/c673bd1a014d.jpg",
    "release": "mb:4f0397bb-56df-4f63-a89e-8a14ffafe64b",
    "tracks": [
     {
@@ -14061,7 +14061,7 @@
    "artist": "Morning",
    "title": "Bite Your Granny / Feelin' Strong",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/b4c76b85f5f8.jpg",
    "tracks": [
     {
      "n": "A",
@@ -16710,7 +16710,7 @@
    "artist": "Smokey Robinson",
    "title": "Vitamin U",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/70c8a93854af.jpg",
    "tracks": [
     {
      "n": "A",
@@ -16746,7 +16746,7 @@
    "artist": "Smokey Robinson",
    "title": "Vitamin U / Holly",
    "year": "1977",
-   "cover": null,
+   "cover": "covers/7d1da55e8dcd.jpg",
    "tracks": [
     {
      "n": "A",
@@ -16776,7 +16776,7 @@
    "artist": "SoulChef",
    "title": "Write This Down (Instrumental)",
    "year": null,
-   "cover": null,
+   "cover": "covers/b2a788d62e42.jpg",
    "tracks": [
     {
      "n": "A",
@@ -24231,8 +24231,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-20",
-   "plays": 11,
+   "last_played": "2026-12-24",
+   "plays": 12,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Rock",
