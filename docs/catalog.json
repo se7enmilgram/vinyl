@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-24",
- "etag": "149089f42ed0",
- "count": 357,
+ "etag": "088d6c076c70",
+ "count": 358,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -1975,7 +1975,7 @@
      "n": "A3",
      "title": "Burn The Bunker",
      "len": 325.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
@@ -2014,8 +2014,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-21",
-   "plays": 4,
+   "last_played": "2026-12-24",
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -7197,8 +7197,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 4,
+   "last_played": "2026-12-24",
+   "plays": 7,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 9.0,
    "genre": "Electronic",
@@ -8034,7 +8034,7 @@
      "n": "A3",
      "title": "Don’t Go to Strangers",
      "len": 145.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
@@ -8091,8 +8091,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-21",
-   "plays": 4,
+   "last_played": "2026-12-24",
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Blues",
@@ -10681,7 +10681,7 @@
      "n": "A2",
      "title": "Drunk Girls",
      "len": 222.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -10717,7 +10717,7 @@
      "n": "D1",
      "title": "Somebody’s Calling Me",
      "len": 413.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
@@ -10726,8 +10726,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-23",
-   "plays": 4,
+   "last_played": "2026-12-24",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dance-Punk",
@@ -12360,6 +12360,35 @@
    ]
   },
   {
+   "id": "local:4",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-24T16:48:58Z",
+   "artist": "Luciano Pavarotti, National Philharmonic Orchestra & Kurt Herbert Adler",
+   "title": "Le sette ultime parole di nostro Signore sulla croce: Qual Ciglio Candido / Ave Maria, D. 839 (Arr. Gamley)",
+   "year": null,
+   "cover": null,
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Le sette ultime parole di nostro Signore sulla croce: Qual Ciglio Candido",
+     "heard": true
+    },
+    {
+     "n": "B",
+     "title": "Ave Maria, D. 839 (Arr. Gamley)",
+     "heard": true
+    }
+   ],
+   "last_played": "2026-12-24",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": null
+  },
+  {
    "id": "rg:37f8e934-8e95-41ef-b73e-35eedec522a2",
    "kind": "LP",
    "rpm": 33,
@@ -13112,8 +13141,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-21",
-   "plays": 8,
+   "last_played": "2026-12-24",
+   "plays": 10,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Trip Hop",
@@ -24984,7 +25013,7 @@
      "n": "B1",
      "title": "Da Mystery Of Chessboxin'",
      "len": 288.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
@@ -24996,19 +25025,19 @@
      "n": "B3",
      "title": "C.R.E.A.M.",
      "len": 252.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Method Man",
      "len": 350.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "Tearz",
      "len": 257.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
@@ -25023,8 +25052,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-24",
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Boom Bap",
@@ -25124,8 +25153,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-16",
-   "plays": 15,
+   "last_played": "2026-12-24",
+   "plays": 16,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Hip Hop",
