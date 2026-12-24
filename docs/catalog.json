@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-24",
- "etag": "6c91b5a1c46f",
- "count": 356,
+ "etag": "b9bbe56f7c9d",
+ "count": 357,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -5703,13 +5703,13 @@
      "n": "A1",
      "title": "Keep On Steppin'",
      "len": 275.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Something About You",
      "len": 330.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
@@ -5721,7 +5721,7 @@
      "n": "A4",
      "title": "Throw Down",
      "len": 230.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -5748,8 +5748,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-23",
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk",
@@ -23909,6 +23909,96 @@
    "musicbrainz": "https://musicbrainz.org/release-group/4ddf8c4e-1d6a-4ead-8720-e6f98ddfd7d4",
    "genres": [
     "Stage & Screen"
+   ]
+  },
+  {
+   "id": "rg:616a1d80-83d0-3234-bf71-fe3de8109f99",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-24T00:39:25Z",
+   "artist": "Violent Femmes",
+   "title": "Violent Femmes",
+   "year": "1983",
+   "cover": "covers/9bee98cfcd91.jpg",
+   "release": "mb:47db7a62-72b5-458d-9877-efd463a13f32",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Blister in the Sun",
+     "len": 144.3,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Kiss Off",
+     "len": 176.7,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Please Do Not Go",
+     "len": 255.6,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Add It Up",
+     "len": 283.8,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Confessions",
+     "len": 332.2,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "Prove My Love",
+     "len": 158.8,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Promise",
+     "len": 169.3,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "To the Kill",
+     "len": 240.4,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Gone Daddy Gone",
+     "len": 186.3,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Good Feeling",
+     "len": 230.5,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Alternative Rock",
+   "styles": [
+    "Alternative Rock",
+    "Indie Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/616a1d80-83d0-3234-bf71-fe3de8109f99",
+   "genres": [
+    "Alternative Rock",
+    "Rock",
+    "Indie Rock",
+    "Folk Punk",
+    "New Wave"
    ]
   },
   {
