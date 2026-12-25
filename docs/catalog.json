@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-24",
- "etag": "088d6c076c70",
+ "generated": "2026-12-25",
+ "etag": "b91c5d547d8c",
  "count": 358,
  "albums": [
   {
@@ -10591,13 +10591,13 @@
      "n": "A1",
      "title": "Us V Them",
      "len": 482.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "All I Want",
      "len": 388.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
@@ -10615,7 +10615,7 @@
      "n": "B3",
      "title": "Daft Punk Is Playing at My House",
      "len": 303.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
@@ -10642,8 +10642,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-21",
-   "plays": 2,
+   "last_played": "2026-12-25",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Disco",
@@ -10726,8 +10726,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-24",
-   "plays": 8,
+   "last_played": "2026-12-25",
+   "plays": 9,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dance-Punk",
@@ -12344,8 +12344,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-24",
+   "plays": 1,
    "shelf": "Easy listening, Christmas & box sets shelf",
    "shelf_pos": 16.0,
    "genre": "Classical",
@@ -12380,8 +12380,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-24",
-   "plays": 2,
+   "last_played": "2026-12-25",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": null,
