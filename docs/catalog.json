@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-25",
- "etag": "b91c5d547d8c",
- "count": 358,
+ "generated": "2026-12-26",
+ "etag": "75cfb6d4fe3c",
+ "count": 359,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -3181,8 +3181,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-18",
-   "plays": 22,
+   "last_played": "2026-12-25",
+   "plays": 23,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -9273,8 +9273,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-22",
-   "plays": 7,
+   "last_played": "2026-12-25",
+   "plays": 8,
    "shelf": "Metal rack — section with the face-out cover",
    "shelf_pos": 15.0,
    "genre": "Rock",
@@ -9643,6 +9643,91 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a9c587b2-ce61-4fe3-9252-86c0c0367484",
    "genres": [
     "Stage & Screen"
+   ]
+  },
+  {
+   "id": "rg:039f2ae4-36dd-3608-9103-67ce7f6c9288",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-26T02:08:54Z",
+   "artist": "Joni Mitchell",
+   "title": "Hejira",
+   "year": "1976",
+   "cover": "covers/c4c0aa7b0be7.jpg",
+   "release": "mb:75da5361-0b3c-460a-9b75-043453c4f1fa",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Coyote",
+     "len": 300.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Amelia",
+     "len": 360.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Furry Sings the Blues",
+     "len": 303.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "A Strange Boy",
+     "len": 255.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Hejira",
+     "len": 395.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Song for Sharon",
+     "len": 510.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Black Crow",
+     "len": 260.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Blue Motel Room",
+     "len": 303.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Refuge of the Roads",
+     "len": 397.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Folk",
+   "styles": [
+    "Acoustic",
+    "Soft Rock",
+    "Folk Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/039f2ae4-36dd-3608-9103-67ce7f6c9288",
+   "genres": [
+    "Folk",
+    "Folk Rock",
+    "Vocal Jazz",
+    "Folk Pop",
+    "Jazz"
    ]
   },
   {
