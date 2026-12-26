@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-26",
- "etag": "5922dd2e64a9",
- "count": 361,
+ "etag": "8927c05a392b",
+ "count": 362,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -3215,25 +3215,25 @@
      "n": "1",
      "title": "Sugar Water",
      "len": 270.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "Spoon",
      "len": 246.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "Sci-Fi Wasabi",
      "len": 223.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
      "title": "Clouds",
      "len": 206.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
@@ -3245,19 +3245,19 @@
      "n": "6",
      "title": "Moonchild",
      "len": 311.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
      "title": "Flowers",
      "len": 178.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "Stone",
      "len": 195.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
@@ -3305,19 +3305,19 @@
      "n": "16",
      "title": "Swords and a Paintbrush",
      "len": 225.7,
-     "heard": false
+     "heard": true
     },
     {
      "n": "17",
      "title": "Backseat",
      "len": 290.1,
-     "heard": false
+     "heard": true
     },
     {
      "n": "18",
      "title": "Vamos a La Playa",
      "len": 202.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "19",
@@ -3326,8 +3326,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-25",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -5889,8 +5889,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-23",
-   "plays": 5,
+   "last_played": "2026-12-26",
+   "plays": 6,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk",
@@ -18101,6 +18101,56 @@
    "musicbrainz": "https://musicbrainz.org/release-group/422b969e-81f1-39ab-af7a-e1e9d07a7935",
    "genres": [
     "Blues"
+   ]
+  },
+  {
+   "id": "discogs:3431429",
+   "kind": "12\"",
+   "rpm": 33,
+   "added": "2026-12-26T17:11:45Z",
+   "artist": "The 2 Bears",
+   "title": "Bear Hug",
+   "year": "2011",
+   "cover": "covers/52a5e55045c5.jpg",
+   "release": "discogs:3431429",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Take A Look Around",
+     "len": 415.0,
+     "heard": true
+    },
+    {
+     "n": "A2",
+     "title": "In My Brain Is Like A Computer (Telling Me What To Do)",
+     "len": 324.0,
+     "heard": true
+    },
+    {
+     "n": "B1",
+     "title": "Banger",
+     "len": 463.0,
+     "heard": true
+    },
+    {
+     "n": "B2",
+     "title": "Bear Hug",
+     "len": 268.0,
+     "heard": false
+    }
+   ],
+   "last_played": "2026-12-26",
+   "plays": 2,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "styles": [
+    "House",
+    "Electro"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/1a17fb59-ee01-4649-a9b9-579f0742e850",
+   "genres": [
+    "Electronic"
    ]
   },
   {
