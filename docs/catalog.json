@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-26",
- "etag": "75cfb6d4fe3c",
- "count": 359,
+ "etag": "5922dd2e64a9",
+ "count": 361,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -3198,6 +3198,147 @@
     "Hip Hop",
     "Rock",
     "Pop"
+   ]
+  },
+  {
+   "id": "rg:ba9f0605-1e5b-3852-a784-4941775a6710",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-25T22:47:38Z",
+   "artist": "Cibo Matto",
+   "title": "Pom Pom: The Essential Cibo Matto",
+   "year": "2007",
+   "cover": "covers/35e3f00d027c.jpg",
+   "release": "mb:58977a00-1794-4d93-9e80-e0f8cc72f1b7",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Sugar Water",
+     "len": 270.0,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Spoon",
+     "len": 246.6,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Sci-Fi Wasabi",
+     "len": 223.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Clouds",
+     "len": 206.3,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "King of Silence (Dan the Automator remix)",
+     "len": 300.1,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "Moonchild",
+     "len": 311.6,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Flowers",
+     "len": 178.2,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Stone",
+     "len": 195.5,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "White Pepper Ice Cream",
+     "len": 311.5,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Know Your Chicken",
+     "len": 261.7,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "Birthday Cake",
+     "len": 196.9,
+     "heard": false
+    },
+    {
+     "n": "12",
+     "title": "Beef Jerky",
+     "len": 147.3,
+     "heard": false
+    },
+    {
+     "n": "13",
+     "title": "Working for Vacation",
+     "len": 200.1,
+     "heard": false
+    },
+    {
+     "n": "14",
+     "title": "Le Pain Perdu",
+     "len": 208.9,
+     "heard": false
+    },
+    {
+     "n": "15",
+     "title": "Artichoke",
+     "len": 396.4,
+     "heard": false
+    },
+    {
+     "n": "16",
+     "title": "Swords and a Paintbrush",
+     "len": 225.7,
+     "heard": false
+    },
+    {
+     "n": "17",
+     "title": "Backseat",
+     "len": 290.1,
+     "heard": false
+    },
+    {
+     "n": "18",
+     "title": "Vamos a La Playa",
+     "len": 202.5,
+     "heard": false
+    },
+    {
+     "n": "19",
+     "title": "Apple",
+     "len": 240.1,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Electronic",
+   "styles": [
+    "Alternative Rock",
+    "Downtempo"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/ba9f0605-1e5b-3852-a784-4941775a6710",
+   "genres": [
+    "Electronic",
+    "Rock"
    ]
   },
   {
@@ -9660,59 +9801,59 @@
      "n": "A1",
      "title": "Coyote",
      "len": 300.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Amelia",
      "len": 360.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Furry Sings the Blues",
      "len": 303.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
      "title": "A Strange Boy",
      "len": 255.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A5",
      "title": "Hejira",
      "len": 395.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B1",
      "title": "Song for Sharon",
      "len": 510.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Black Crow",
      "len": 260.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
      "title": "Blue Motel Room",
      "len": 303.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B4",
      "title": "Refuge of the Roads",
      "len": 397.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-26",
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Folk",
@@ -10811,8 +10952,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-25",
-   "plays": 9,
+   "last_played": "2026-12-26",
+   "plays": 13,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dance-Punk",
@@ -11989,6 +12130,121 @@
    "musicbrainz": null,
    "genres": [
     "Blues"
+   ]
+  },
+  {
+   "id": "discogs:26055802",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-26T06:27:20Z",
+   "artist": "Link Wray",
+   "title": "Rumble (1956-62)",
+   "year": "2023",
+   "cover": "covers/4c216f4fb5cd.jpg",
+   "release": "discogs:26055802",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "I Sez Baby",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Rumble",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "The Swag",
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Raw-Hide",
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "The Dixie-Doodle",
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "Comanche",
+     "heard": false
+    },
+    {
+     "n": "A7",
+     "title": "Slinky",
+     "heard": false
+    },
+    {
+     "n": "A8",
+     "title": "Ain't That Lovin' You Babe",
+     "heard": false
+    },
+    {
+     "n": "A9",
+     "title": "Mary Ann",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Jack The Ripper",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "El Toro",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Big City After Dark",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "Poppin' Popeye",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Big City Stomp",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "Ramble",
+     "heard": false
+    },
+    {
+     "n": "B7",
+     "title": "Run, Chicken, Run",
+     "heard": false
+    },
+    {
+     "n": "B8",
+     "title": "The Black Widow",
+     "heard": false
+    },
+    {
+     "n": "B9",
+     "title": "Ace Of Spades",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Rockabilly"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock"
    ]
   },
   {
@@ -14072,11 +14328,11 @@
      "n": "16",
      "title": "Words Cannot Describe",
      "len": 142.5,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": "2026-12-17",
-   "plays": 6,
+   "last_played": "2026-12-26",
+   "plays": 7,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 15.0,
    "genre": "Rock",
