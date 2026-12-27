@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-26",
- "etag": "716a36d7a647",
+ "generated": "2026-12-27",
+ "etag": "0a732e6b815b",
  "count": 362,
  "albums": [
   {
@@ -5856,7 +5856,7 @@
      "n": "A3",
      "title": "Woman",
      "len": 287.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
@@ -5868,7 +5868,7 @@
      "n": "B1",
      "title": "Anybody Wanna Dance",
      "len": 331.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
@@ -5886,11 +5886,11 @@
      "n": "B4",
      "title": "Gonna Get Cha'",
      "len": 229.0,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": "2026-12-26",
-   "plays": 6,
+   "last_played": "2026-12-27",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Funk",
@@ -13615,7 +13615,7 @@
      "n": "2",
      "title": "Children of Earth",
      "len": 246.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
@@ -13627,7 +13627,7 @@
      "n": "4",
      "title": "(Live) and Direct (live)",
      "len": 240.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
@@ -13666,8 +13666,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-23",
-   "plays": 4,
+   "last_played": "2026-12-27",
+   "plays": 7,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dub",
@@ -18104,54 +18104,48 @@
    ]
   },
   {
-   "id": "discogs:3431429",
-   "kind": "12\"",
+   "id": "rg:1a17fb59-ee01-4649-a9b9-579f0742e850",
+   "kind": "LP",
    "rpm": 33,
-   "added": "2026-12-26T17:11:45Z",
+   "added": "2026-12-26T16:43:13Z",
    "artist": "The 2 Bears",
    "title": "Bear Hug",
    "year": "2011",
-   "cover": "covers/52a5e55045c5.jpg",
-   "release": "discogs:3431429",
+   "cover": "covers/61e40456936e.jpg",
+   "release": "mb:f39e393f-1128-4e22-9cc3-850b9946c4e7",
    "tracks": [
     {
-     "n": "A1",
-     "title": "Take A Look Around",
+     "n": "1",
+     "title": "Take a Look Around",
      "len": 415.0,
-     "heard": true
+     "heard": false
     },
     {
-     "n": "A2",
-     "title": "In My Brain Is Like A Computer (Telling Me What To Do)",
+     "n": "2",
+     "title": "In My Brain Is Like a Computer (Telling Me What to Do)",
      "len": 324.0,
-     "heard": true
+     "heard": false
     },
     {
-     "n": "B1",
-     "title": "Banger",
-     "len": 463.0,
-     "heard": true
-    },
-    {
-     "n": "B2",
+     "n": "3",
      "title": "Bear Hug",
      "len": 268.0,
+     "heard": true
+    },
+    {
+     "n": "4",
+     "title": "Banger",
+     "len": 463.0,
      "heard": true
     }
    ],
    "last_played": "2026-12-26",
-   "plays": 3,
+   "plays": 1,
    "shelf": null,
    "shelf_pos": null,
-   "genre": "Electronic",
-   "styles": [
-    "House",
-    "Electro"
-   ],
-   "musicbrainz": "https://musicbrainz.org/release-group/1a17fb59-ee01-4649-a9b9-579f0742e850",
-   "genres": [
-    "Electronic"
-   ]
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/1a17fb59-ee01-4649-a9b9-579f0742e850"
   },
   {
    "id": "rg:0b1189ad-0bdf-34bc-89e4-ff05133ec51b",
