@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-26",
- "etag": "8927c05a392b",
+ "etag": "716a36d7a647",
  "count": 362,
  "albums": [
   {
@@ -18136,11 +18136,11 @@
      "n": "B2",
      "title": "Bear Hug",
      "len": 268.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-26",
-   "plays": 2,
+   "plays": 3,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
