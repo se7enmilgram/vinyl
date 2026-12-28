@@ -321,14 +321,17 @@ fetch("catalog.json", { cache: "no-cache" })
 // State comes from Needlestack's public component over SSE: the whole live state as a "now" event on every connection
 // and on every change, "ping" every 15 s. Requests and votes go to the same /api (forwarded to the turntable).
 const BASE = "https://chombo.tail051b6f.ts.net";
-const STREAM = BASE + "/live.mp3", API = BASE + "/api";
+// Served by the public component itself (stream.coldvoid.org, behind Fastly): the live API and the RSS are same-origin.
+const HERE = location.hostname === "stream.coldvoid.org" ? "" : BASE;
+const STREAM = BASE + "/live.mp3", API = HERE + "/api";
 // HLS: the same MP3 cut into 4 s segments (chombo /hls), served through Fastly. The default; ?hls=0 switches this
 // browser to the direct MP3 stream (sticky), ?hls=1 back.
 const HLS_URL = "https://stream.coldvoid.org/hls/live.m3u8", HLS_JS = "hls.light.min.js?v=1.7.5";   // Fastly → chombo /hls
 const HLS_DEFAULT = true;
 // Listening heartbeat -> chombo vinyl-presence (join pushes, listener count + log across HLS and MP3). One random id
 // per listen (no cookies); MP3 also carries it on /live.mp3 so the relay and the heartbeat count as one listener.
-const PRESENCE = [BASE + "/presence", API + "/presence"]   // chombo presence (join pushes, HLS log) + the public component (/now places), HB_MS = 20000;
+// chombo presence (join pushes, HLS log) + the public component (/now places)
+const PRESENCE = [BASE + "/presence", API + "/presence"], HB_MS = 20000;
 let listenSid = null, beatStarted = false;
 const newSid = () => (crypto.randomUUID ? crypto.randomUUID() : (Math.random().toString(36).slice(2) + Date.now().toString(36)).padEnd(12, "0"));
 function beat(ev) {
@@ -687,7 +690,7 @@ connect();
 // ---------- Recently played: composed from the turntable's RSS feed ----------
 // Each <item> names its catalog record in <vinyl:record>. Re-read on load, a few seconds after every new
 // track (vinyl-id logs the play before it announces it), and every 5 min. Last-Modified makes re-reads cheap.
-const RECENT = BASE + "/recent.rss", RSS_NS = "https://se7enmilgram.github.io/vinyl/#rss";
+const RECENT = HERE + "/recent.rss", RSS_NS = "https://se7enmilgram.github.io/vinyl/#rss";
 const MEDIA_NS = "http://search.yahoo.com/mrss/";
 const mainArtist = (s) => norm(s).split(/\s*(?:&|,|\+|\band\b|\bfeat\.?|\bft\.?|\bwith\b|\bx\b)\s*/)[0].trim();
 const GROUP_GAP_MS = 30 * 60000;          // plays further apart than this are separate sessions
