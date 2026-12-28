@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-27",
- "etag": "0a732e6b815b",
- "count": 362,
+ "generated": "2026-12-28",
+ "etag": "348826110d8b",
+ "count": 361,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -10147,7 +10147,7 @@
    "artist": "Joy Division, Joy Division",
    "title": "Unknown Pleasures = アンノウン・プレジャーズ",
    "year": "1984",
-   "cover": "covers/26b39e3d2cb9.jpg",
+   "cover": "covers/07e4d89a1e36.jpg",
    "tracks": [
     {
      "n": "A1",
@@ -12701,35 +12701,6 @@
    ]
   },
   {
-   "id": "local:4",
-   "kind": "7\"",
-   "rpm": 45,
-   "added": "2026-12-24T16:48:58Z",
-   "artist": "Luciano Pavarotti, National Philharmonic Orchestra & Kurt Herbert Adler",
-   "title": "Le sette ultime parole di nostro Signore sulla croce: Qual Ciglio Candido / Ave Maria, D. 839 (Arr. Gamley)",
-   "year": null,
-   "cover": null,
-   "tracks": [
-    {
-     "n": "A",
-     "title": "Le sette ultime parole di nostro Signore sulla croce: Qual Ciglio Candido",
-     "heard": true
-    },
-    {
-     "n": "B",
-     "title": "Ave Maria, D. 839 (Arr. Gamley)",
-     "heard": true
-    }
-   ],
-   "last_played": "2026-12-25",
-   "plays": 6,
-   "shelf": null,
-   "shelf_pos": null,
-   "genre": null,
-   "styles": null,
-   "musicbrainz": null
-  },
-  {
    "id": "rg:37f8e934-8e95-41ef-b73e-35eedec522a2",
    "kind": "LP",
    "rpm": 33,
@@ -12890,8 +12861,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-05",
-   "plays": 3,
+   "last_played": "2026-12-27",
+   "plays": 5,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 13.0,
    "genre": "Hip Hop",
@@ -13666,8 +13637,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-27",
-   "plays": 7,
+   "last_played": "2026-12-28",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Dub",
@@ -18118,13 +18089,13 @@
      "n": "1",
      "title": "Take a Look Around",
      "len": 415.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "In My Brain Is Like a Computer (Telling Me What to Do)",
      "len": 324.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
@@ -18139,8 +18110,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-26",
-   "plays": 1,
+   "last_played": "2026-12-27",
+   "plays": 4,
    "shelf": null,
    "shelf_pos": null,
    "genre": null,
@@ -18358,19 +18329,19 @@
      "n": "A1",
      "title": "Since I Left You",
      "len": 263.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A2",
      "title": "Stay Another Season",
      "len": 136.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A3",
      "title": "Radio",
      "len": 292.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "A4",
@@ -18400,19 +18371,19 @@
      "n": "B4",
      "title": "Diners Only",
      "len": 103.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B5",
      "title": "A Different Feeling",
      "len": 263.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
      "title": "Electricity",
      "len": 209.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C2",
@@ -18424,37 +18395,37 @@
      "n": "C3",
      "title": "Pablo's Cruise",
      "len": 54.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C4",
      "title": "Frontier Psychiatrist",
      "len": 287.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D1",
      "title": "Etoh",
      "len": 303.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
      "title": "Summer Crane",
      "len": 279.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D3",
      "title": "Little Journey",
      "len": 114.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "Live at Dominoes",
      "len": 352.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D5",
@@ -18463,8 +18434,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-06",
-   "plays": 2,
+   "last_played": "2026-12-28",
+   "plays": 6,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 6.0,
    "genre": "Electronic",
