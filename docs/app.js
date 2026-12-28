@@ -318,8 +318,8 @@ fetch("catalog.json", { cache: "no-cache" })
   .catch(() => { $("#count").textContent = "Couldn't load the catalog."; });
 
 // ---------- Live: now playing, player, listening-party requests ----------
-// State comes from the turntable over SSE: a full "state" event on every connection, then "delta"s.
-// The server completes each response after ~60 s; the browser reconnects and gets a fresh full state.
+// State comes from Needlestack's public component over SSE: the whole live state as a "now" event on every connection
+// and on every change, "ping" every 15 s. Requests and votes go to the same /api (forwarded to the turntable).
 const BASE = "https://chombo.tail051b6f.ts.net";
 const STREAM = BASE + "/live.mp3", API = BASE + "/api";
 // HLS: the same MP3 cut into 4 s segments (chombo /hls), served through Fastly. The default; ?hls=0 switches this
@@ -328,12 +328,12 @@ const HLS_URL = "https://stream.coldvoid.org/hls/live.m3u8", HLS_JS = "hls.light
 const HLS_DEFAULT = true;
 // Listening heartbeat -> chombo vinyl-presence (join pushes, listener count + log across HLS and MP3). One random id
 // per listen (no cookies); MP3 also carries it on /live.mp3 so the relay and the heartbeat count as one listener.
-const PRESENCE = BASE + "/presence", HB_MS = 20000;
+const PRESENCE = [BASE + "/presence", API + "/presence"]   // chombo presence (join pushes, HLS log) + the public component (/now places), HB_MS = 20000;
 let listenSid = null, beatStarted = false;
 const newSid = () => (crypto.randomUUID ? crypto.randomUUID() : (Math.random().toString(36).slice(2) + Date.now().toString(36)).padEnd(12, "0"));
 function beat(ev) {
   if (!listenSid) return;
-  try { navigator.sendBeacon(PRESENCE, JSON.stringify({ sid: listenSid, ev, t: transport })); } catch { /* never break playback */ }
+  try { const b = JSON.stringify({ sid: listenSid, ev, t: transport }); PRESENCE.forEach((u) => navigator.sendBeacon(u, b)); } catch { /* never break playback */ }
 }
 const hlsWanted = (() => {
   try {
@@ -508,15 +508,20 @@ function toast(msg) {
   clearTimeout(toast.timer); toast.timer = setTimeout(() => (t.hidden = true), 3000);
 }
 
-async function send(path, id) {
+async function send(kind, id) {
+  const a = state.albums.find((x) => x.id === id) || {};
+  const url = kind === "vote" ? `${API}/requests/${id}/vote` : `${API}/requests`;
+  const body = kind === "vote" ? undefined : JSON.stringify({ record_id: id, artist: a.artist || "", title: a.title || id });
   try {
-    const r = await fetch(API + path, { method: "POST", headers: { "Content-Type": "application/json" },
-                                        body: JSON.stringify({ album: id, voter }) });
-    const j = await r.json();
-    if (j.ok) markVoted(id);
-    toast(j.message);
-    drawNow(); drawDialogButton();
+    const r = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json", "X-Listener": voter }, body });
+    const j = await r.json().catch(() => ({}));
+    if (r.ok) {
+      markVoted(id);
+      const n = j.votes || 1, t = j.title || a.title || "it";
+      toast(kind === "vote" || n > 1 ? `▲ Upvoted: ${t} (${n} vote${n === 1 ? "" : "s"})` : `🙋 Requested: ${t}`);
+    } else toast(j.error || "That didn't work. Try again in a moment.");
   } catch { toast("Couldn't reach the turntable."); }
+  drawNow(); drawDialogButton();
 }
 
 // "🎧 3 listening" opens a live-updating popup of coarse listener places (GeoIP on the turntable; never IPs).
@@ -637,20 +642,11 @@ function drawDialogButton() {
     r ? `▲ Upvote this request (${r.votes})` : "🙋 Request this record"}</button>`;
 }
 
-function applyDelta(d) {
-  Object.assign(live, d.set || {});
-  if (d.requests) {
-    const m = new Map(live.requests.map((r) => [r.id, r]));
-    (d.requests.remove || []).forEach((id) => m.delete(id));
-    (d.requests.upsert || []).forEach((r) => m.set(r.id, r));
-    live.requests = [...m.values()].sort((a, b) => b.votes - a.votes || a.at - b.at);
-  }
-}
 
 // We own reconnection instead of trusting EventSource's built-in retry: browsers differ, and Chrome was seen
 // going silent (no error, no open) on a retry after an outage. Every error — including the server's planned
 // ~60 s cycle end — closes the source and reconnects with backoff (~1 s doubling to 30 s, jittered);
-// an attempt that hasn't delivered "state" within 10 s is treated as stuck.
+// an attempt that hasn't delivered "now" within 10 s is treated as stuck.
 let es = null, lastMsg = 0, backoff = 1000, retryTimer = null, openTimer = null;
 function seen() { lastMsg = Date.now(); backoff = 1000; clearTimeout(openTimer); openTimer = null; }
 function retryLater() {
@@ -667,8 +663,7 @@ function connect() {
   es = new EventSource(API + "/events");
   clearTimeout(openTimer);
   openTimer = setTimeout(retryLater, 10000);              // no full state within 10 s: this attempt is stuck
-  es.addEventListener("state", (e) => { live = JSON.parse(e.data); seen(); trackChanged(); drawNow(); drawDialogButton(); drawListenersDialog(); sseRecovered(); });
-  es.addEventListener("delta", (e) => { if (live) { applyDelta(JSON.parse(e.data)); trackChanged(); drawNow(); drawDialogButton(); drawListenersDialog(); } seen(); });
+  es.addEventListener("now", (e) => { live = JSON.parse(e.data); seen(); trackChanged(); drawNow(); drawDialogButton(); drawListenersDialog(); sseRecovered(); });
   es.addEventListener("ping", seen);
   es.onerror = retryLater;
 }
@@ -681,9 +676,9 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden && Da
 document.addEventListener("click", (e) => {
   if (e.target.closest("[data-listeners]")) return drawListenersDialog(true);
   const up = e.target.closest("[data-up]");
-  if (up) return send("/vote", up.dataset.up);
+  if (up) return send("vote", up.dataset.up);
   const req = e.target.closest("[data-req]");
-  if (req) return send("/request", req.dataset.req);
+  if (req) return send(live?.requests?.some((r) => r.id === req.dataset.req) ? "vote" : "request", req.dataset.req);
   const o = e.target.closest("[data-open]");
   if (o) return open(o.dataset.open);
 });
