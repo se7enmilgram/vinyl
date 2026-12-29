@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-29",
- "etag": "0d1ded3863dc",
- "count": 363,
+ "etag": "36493e4483fa",
+ "count": 364,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -15548,16 +15548,19 @@
     {
      "n": "C1",
      "title": "I Would Die 4 U",
+     "len": 163.3,
      "heard": true
     },
     {
      "n": "C2",
      "title": "Baby I'm A Star",
+     "len": 259.9,
      "heard": true
     },
     {
      "n": "C3",
      "title": "Purple Rain",
+     "len": 501.2,
      "heard": true
     },
     {
@@ -24380,6 +24383,123 @@
    "musicbrainz": "https://musicbrainz.org/release-group/1d247c61-91af-37e4-9ba3-f1629cd1dc81",
    "genres": [
     "Rock"
+   ]
+  },
+  {
+   "id": "rg:79247386-d530-3abd-884e-45d0a2c7d1df",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-29T08:04:31Z",
+   "artist": "Various Artists",
+   "title": "The Crow: Original Motion Picture Soundtrack",
+   "year": "1994",
+   "cover": "covers/bc8493f03882.jpg",
+   "release": "mb:5994d5fd-6b63-4c51-bef8-19e354d3f354",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Burn",
+     "len": 399.0,
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "Golgotha Tenement Blues",
+     "len": 238.0,
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Big Empty",
+     "len": 295.0,
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "Dead Souls",
+     "len": 292.0,
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Darkness",
+     "len": 221.0,
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "Color Me Once",
+     "len": 250.0,
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "Ghostrider",
+     "len": 344.0,
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Milktoast",
+     "len": 239.0,
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "The Badge",
+     "len": 233.0,
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "Slip Slide Melting",
+     "len": 345.0,
+     "heard": false
+    },
+    {
+     "n": "C1",
+     "title": "After The Flesh",
+     "len": 178.0,
+     "heard": false
+    },
+    {
+     "n": "C2",
+     "title": "Snakedriver",
+     "len": 219.0,
+     "heard": false
+    },
+    {
+     "n": "C3",
+     "title": "Time Baby III",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "C4",
+     "title": "It Can't Rain All The Time",
+     "len": 334.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Alternative Rock",
+   "styles": [
+    "Soundtrack",
+    "Alternative Rock",
+    "Industrial",
+    "Goth Rock",
+    "Heavy Metal"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/79247386-d530-3abd-884e-45d0a2c7d1df",
+   "genres": [
+    "Alternative Rock",
+    "Electronic",
+    "Heavy Metal",
+    "Rock",
+    "Rock And Roll"
    ]
   },
   {
