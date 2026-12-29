@@ -1,7 +1,7 @@
 {
  "version": 1,
- "generated": "2026-12-28",
- "etag": "348826110d8b",
+ "generated": "2026-12-29",
+ "etag": "3f61a5848e87",
  "count": 361,
  "albums": [
   {
@@ -7232,8 +7232,8 @@
      "heard": true
     }
    ],
-   "last_played": "2026-12-10",
-   "plays": 7,
+   "last_played": "2026-12-28",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Electronic",
@@ -10868,8 +10868,8 @@
      "heard": false
     }
    ],
-   "last_played": "2026-12-25",
-   "plays": 4,
+   "last_played": "2026-12-28",
+   "plays": 8,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Disco",
@@ -18111,7 +18111,7 @@
     }
    ],
    "last_played": "2026-12-27",
-   "plays": 4,
+   "plays": 5,
    "shelf": null,
    "shelf_pos": null,
    "genre": null,
@@ -21687,37 +21687,37 @@
      "n": "7",
      "title": "To Each His Own",
      "len": 191.7,
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "My Prayer",
      "len": 195.7,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "Puttin' and Takin'",
      "len": 172.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "That's Where I Came In",
      "len": 169.1,
-     "heard": false
+     "heard": true
     },
     {
      "n": "11",
      "title": "So Sorry",
      "len": 200.9,
-     "heard": false
+     "heard": true
     },
     {
      "n": "12",
      "title": "A Lovely Way to Spend an Evening",
      "len": 197.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "13",
@@ -24311,65 +24311,65 @@
      "n": "1",
      "title": "Blister in the Sun",
      "len": 144.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "2",
      "title": "Kiss Off",
      "len": 176.7,
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "Please Do Not Go",
      "len": 255.6,
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
      "title": "Add It Up",
      "len": 283.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
      "title": "Confessions",
      "len": 332.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "6",
      "title": "Prove My Love",
      "len": 158.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
      "title": "Promise",
      "len": 169.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "8",
      "title": "To the Kill",
      "len": 240.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "9",
      "title": "Gone Daddy Gone",
      "len": 186.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "10",
      "title": "Good Feeling",
      "len": 230.5,
-     "heard": false
+     "heard": true
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-28",
+   "plays": 2,
    "shelf": null,
    "shelf_pos": null,
    "genre": "Alternative Rock",
