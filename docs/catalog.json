@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated": "2026-12-29",
- "etag": "dbf3d98cb1df",
+ "etag": "0d1ded3863dc",
  "count": 363,
  "albums": [
   {
@@ -5365,31 +5365,31 @@
      "n": "G1",
      "title": "What’s Up",
      "len": 277.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "G2",
      "title": "You’re No Good",
      "len": 194.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "G3",
      "title": "Heartbreaker",
      "len": 219.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "G4",
      "title": "Bittersweet",
      "len": 242.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "G5",
      "title": "I Dreamed About Elvis",
      "len": 219.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "H1",
@@ -12146,56 +12146,67 @@
     {
      "n": "A1",
      "title": "I Sez Baby",
+     "len": 117.0,
      "heard": false
     },
     {
      "n": "A2",
      "title": "Rumble",
+     "len": 142.3,
      "heard": false
     },
     {
      "n": "A3",
      "title": "The Swag",
+     "len": 136.6,
      "heard": false
     },
     {
      "n": "A4",
      "title": "Raw-Hide",
+     "len": 122.8,
      "heard": false
     },
     {
      "n": "A5",
      "title": "The Dixie-Doodle",
+     "len": 126.8,
      "heard": false
     },
     {
      "n": "A6",
      "title": "Comanche",
+     "len": 121.0,
      "heard": false
     },
     {
      "n": "A7",
      "title": "Slinky",
+     "len": 148.4,
      "heard": false
     },
     {
      "n": "A8",
      "title": "Ain't That Lovin' You Babe",
+     "len": 162.9,
      "heard": false
     },
     {
      "n": "A9",
      "title": "Mary Ann",
+     "len": 145.2,
      "heard": false
     },
     {
      "n": "B1",
      "title": "Jack The Ripper",
+     "len": 152.0,
      "heard": false
     },
     {
      "n": "B2",
      "title": "El Toro",
+     "len": 148.3,
      "heard": false
     },
     {
@@ -12211,16 +12222,19 @@
     {
      "n": "B5",
      "title": "Big City Stomp",
+     "len": 136.6,
      "heard": false
     },
     {
      "n": "B6",
      "title": "Ramble",
+     "len": 131.4,
      "heard": false
     },
     {
      "n": "B7",
      "title": "Run, Chicken, Run",
+     "len": 118.7,
      "heard": false
     },
     {
@@ -12231,6 +12245,7 @@
     {
      "n": "B9",
      "title": "Ace Of Spades",
+     "len": 772.0,
      "heard": false
     }
    ],
