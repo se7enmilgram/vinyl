@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-29",
- "etag": "3f61a5848e87",
- "count": 361,
+ "etag": "dbf3d98cb1df",
+ "count": 363,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -14395,6 +14395,92 @@
    ]
   },
   {
+   "id": "rg:f905d8ba-eeab-47bf-982c-e59e5b436d01",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-28T05:50:49Z",
+   "artist": "Moontricks",
+   "title": "Currents",
+   "year": "2022",
+   "cover": "covers/7ab324613dc8.jpg",
+   "release": "mb:4b3a4f01-8a59-43b8-959e-4fe7ba7bf8b9",
+   "tracks": [
+    {
+     "n": "1",
+     "title": "Forest of My Soul",
+     "len": 220.9,
+     "heard": false
+    },
+    {
+     "n": "2",
+     "title": "Animals",
+     "len": 265.2,
+     "heard": false
+    },
+    {
+     "n": "3",
+     "title": "Birdtimes",
+     "len": 287.0,
+     "heard": false
+    },
+    {
+     "n": "4",
+     "title": "Currents",
+     "len": 283.9,
+     "heard": false
+    },
+    {
+     "n": "5",
+     "title": "Parting Ways",
+     "len": 240.9,
+     "heard": false
+    },
+    {
+     "n": "6",
+     "title": "The Edge",
+     "len": 225.6,
+     "heard": false
+    },
+    {
+     "n": "7",
+     "title": "Embers",
+     "len": 238.2,
+     "heard": false
+    },
+    {
+     "n": "8",
+     "title": "Merlot",
+     "len": 213.4,
+     "heard": false
+    },
+    {
+     "n": "9",
+     "title": "Dark Matter",
+     "len": 201.0,
+     "heard": false
+    },
+    {
+     "n": "10",
+     "title": "Ballet in the Underground",
+     "len": 205.1,
+     "heard": false
+    },
+    {
+     "n": "11",
+     "title": "Waves",
+     "len": 228.9,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": null,
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/f905d8ba-eeab-47bf-982c-e59e5b436d01"
+  },
+  {
    "id": "discogs:5896630",
    "kind": "7\"",
    "rpm": 45,
@@ -21637,6 +21723,91 @@
    ]
   },
   {
+   "id": "discogs:5020473",
+   "kind": "LP",
+   "rpm": 33,
+   "added": "2026-12-28T04:02:26Z",
+   "artist": "The Ink Spots",
+   "title": "Torch Time",
+   "year": "1958",
+   "cover": "covers/f5fe10ad6bcd.jpg",
+   "release": "discogs:5020473",
+   "tracks": [
+    {
+     "n": "A1",
+     "title": "Ring Telephone Ring",
+     "heard": false
+    },
+    {
+     "n": "A2",
+     "title": "When The Swallows Come Back To Capistrano",
+     "heard": false
+    },
+    {
+     "n": "A3",
+     "title": "Driftwood",
+     "heard": false
+    },
+    {
+     "n": "A4",
+     "title": "It's A Sin To Tell A Lie",
+     "heard": false
+    },
+    {
+     "n": "A5",
+     "title": "Ev'ry Night About This Time",
+     "heard": false
+    },
+    {
+     "n": "A6",
+     "title": "When You Come To The End Of The Day",
+     "heard": false
+    },
+    {
+     "n": "B1",
+     "title": "To Each His Own",
+     "heard": false
+    },
+    {
+     "n": "B2",
+     "title": "My Prayer",
+     "heard": false
+    },
+    {
+     "n": "B3",
+     "title": "Puttin' And Takin'",
+     "heard": false
+    },
+    {
+     "n": "B4",
+     "title": "That's Where I Came In",
+     "heard": false
+    },
+    {
+     "n": "B5",
+     "title": "So Sorry",
+     "heard": false
+    },
+    {
+     "n": "B6",
+     "title": "A Lovely Way To Spend An Evening",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Pop"
+   ]
+  },
+  {
    "id": "rg:873aea21-603e-49d2-9b18-328ae623a671",
    "kind": "LP",
    "rpm": 33,
@@ -22839,7 +23010,7 @@
      "n": "D1",
      "title": "Friend of Mine",
      "len": 208.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D2",
@@ -22851,13 +23022,13 @@
      "n": "D3",
      "title": "Suicidal Thoughts",
      "len": 174.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "D4",
      "title": "Who Shot Ya?",
      "len": 320.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": "2026-12-18",
