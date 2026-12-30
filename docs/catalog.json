@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-30",
- "etag": "d2f35288927f",
- "count": 370,
+ "etag": "108d953ded0c",
+ "count": 373,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -10693,6 +10693,47 @@
    "musicbrainz": "https://musicbrainz.org/release-group/6c85ffba-ee47-3db3-a719-c0315c84b49b",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:2897890",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:07:02Z",
+   "artist": "Kool & The Gang",
+   "title": "Joanna",
+   "year": "1983",
+   "cover": "covers/099b89e92a75.jpg",
+   "release": "discogs:2897890",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Joanna",
+     "len": 238.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Place For Us",
+     "len": 220.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk",
+   "styles": [
+    "Funk",
+    "Ballad",
+    "Soul"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/4378fa4f-a0d8-4f30-a023-91e581274b7d",
+   "genres": [
+    "Funk",
+    "Pop",
+    "Soul"
    ]
   },
   {
@@ -21602,6 +21643,44 @@
    "musicbrainz": null
   },
   {
+   "id": "discogs:8842713",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T05:27:53Z",
+   "artist": "The Blue Emotions",
+   "title": "Sincerely",
+   "year": "1982",
+   "cover": "covers/db4fc6242fff.jpg",
+   "release": "discogs:8842713",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Sincerely",
+     "len": 135.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Sincerely",
+     "len": 135.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Doo Wop"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock",
+    "Pop"
+   ]
+  },
+  {
    "id": "single:the chakachas|jungle fever",
    "kind": "7\"",
    "rpm": 45,
@@ -22226,6 +22305,43 @@
    "styles": [
     "Pop Rock",
     "Soul"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:15644830",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T05:50:49Z",
+   "artist": "The Jimmy Castor Bunch",
+   "title": "King Kong",
+   "year": "1975",
+   "cover": "covers/c135c2063d02.jpg",
+   "release": "discogs:15644830",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "King Kong Pt. I",
+     "len": 241.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "King Kong Pt. II",
+     "len": 199.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk"
    ],
    "musicbrainz": null,
    "genres": [
