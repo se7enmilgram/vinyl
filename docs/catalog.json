@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-30",
- "etag": "8fe69bace5b6",
- "count": 368,
+ "etag": "d2f35288927f",
+ "count": 370,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -5065,6 +5065,39 @@
    "musicbrainz": "https://musicbrainz.org/release-group/05cada21-1204-4312-8699-6002f113f0df",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:15750014",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T20:16:47Z",
+   "artist": "Deuces Wild",
+   "title": "Sweet Mist",
+   "year": null,
+   "cover": "covers/daaa811db260.jpg",
+   "release": "discogs:15750014",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Sweet Mist",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Want A Little Girl",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Jazz",
+   "styles": null,
+   "musicbrainz": null,
+   "genres": [
+    "Jazz"
    ]
   },
   {
@@ -16702,6 +16735,44 @@
    "musicbrainz": null,
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:1526141",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T20:19:02Z",
+   "artist": "Sam Cooke",
+   "title": "Win Your Love For Me",
+   "year": "1958",
+   "cover": "covers/4ea34baee54c.jpg",
+   "release": "discogs:1526141",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Win Your Love For Me",
+     "len": 146.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Love Song From \"Houseboat\" (Almost In Your Arms)",
+     "len": 121.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Rhythm & Blues"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul",
+    "Pop"
    ]
   },
   {
