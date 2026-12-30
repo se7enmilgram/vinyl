@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-30",
- "etag": "108d953ded0c",
- "count": 373,
+ "etag": "ab061142e7a9",
+ "count": 388,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -116,6 +116,47 @@
    "musicbrainz": "https://musicbrainz.org/release-group/89ff416f-e2af-46bb-9f92-11bbaac08329",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:1442426",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:21:27Z",
+   "artist": "ABBA",
+   "title": "Dancing Queen",
+   "year": "1977",
+   "cover": "covers/9c7cbf75d536.jpg",
+   "release": "discogs:1442426",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Dancing Queen",
+     "len": 230.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "That's Me",
+     "len": 195.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Disco",
+   "styles": [
+    "Disco"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/4ee9c48e-5b91-3d83-9899-5e94892d3230",
+   "genres": [
+    "Disco",
+    "Electronic",
+    "Europop",
+    "Pop",
+    "Rock"
    ]
   },
   {
@@ -644,6 +685,43 @@
    ]
   },
   {
+   "id": "discogs:5353417",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:28:05Z",
+   "artist": "B.J. Thomas And The Triumphs",
+   "title": "Never Tell / Billy And Sue",
+   "year": "1964",
+   "cover": "covers/d8fff2c91bc6.jpg",
+   "release": "discogs:5353417",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Never Tell",
+     "len": 105.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Billy And Sue",
+     "len": 168.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/7bb8d903-4a06-4a14-94f6-8a3d62388ceb",
+   "genres": [
+    "Rock"
+   ]
+  },
+  {
    "id": "rg:187d5cec-81b6-3d6d-a2c9-df5eb86b9e9a",
    "kind": "LP",
    "rpm": 33,
@@ -906,6 +984,41 @@
    "musicbrainz": "https://musicbrainz.org/release-group/2cab1f9d-5ab1-4b90-bc8f-7fa2edf228b5",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:3484901",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:52:08Z",
+   "artist": "Bert Weedon",
+   "title": "Bert's Boogie / Blue Guitar",
+   "year": "1959",
+   "cover": "covers/54454047b349.jpg",
+   "release": "discogs:3484901",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Bert's Boogie",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Blue Guitar",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Instrumental"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock"
    ]
   },
   {
@@ -3082,6 +3195,44 @@
    ]
   },
   {
+   "id": "discogs:3820444",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:23:23Z",
+   "artist": "Chet \"Poison\" Ivey And His Fabulous Avengers",
+   "title": "Sadie, Sadie, Sadie / Golden Love",
+   "year": null,
+   "cover": "covers/e9138827b4f0.jpg",
+   "release": "discogs:3820444",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Sadie, Sadie, Sadie",
+     "len": 167.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Golden Love",
+     "len": 142.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul",
+    "Funk"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul"
+   ]
+  },
+  {
    "id": "single:chic|everybody dance",
    "kind": "7\"",
    "rpm": 45,
@@ -3380,6 +3531,43 @@
    "genres": [
     "Electronic",
     "Rock"
+   ]
+  },
+  {
+   "id": "discogs:6461061",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:52:56Z",
+   "artist": "Claudia Whitten / Ned Towns",
+   "title": "Bring Me All The Love You've Got / I Just Can't Let You Go",
+   "year": "1968",
+   "cover": "covers/21824f2eea45.jpg",
+   "release": "discogs:6461061",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Bring Me All The Love You've Got",
+     "len": 171.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Just Can't Let You Go",
+     "len": 155.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Soul"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul"
    ]
   },
   {
@@ -6958,6 +7146,45 @@
    ]
   },
   {
+   "id": "discogs:7815168",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:51:18Z",
+   "artist": "Frankie Valli",
+   "title": "The Girl I'll Never Know (Angels Never Fly This Low)",
+   "year": "1969",
+   "cover": "covers/86c406569061.jpg",
+   "release": "discogs:7815168",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "The Girl I'll Never Know (Angels Never Fly This Low)",
+     "len": 213.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "A Face Without A Name",
+     "len": 258.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Vocal",
+    "Pop Rock"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock",
+    "Pop"
+   ]
+  },
+  {
    "id": "rg:34b8ef65-d361-470e-ab09-4e56ceee082a",
    "kind": "7\"",
    "rpm": 45,
@@ -7027,6 +7254,44 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9f83fa77-e307-4653-8449-235e2fbc3601",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:6218943",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:51:39Z",
+   "artist": "Gene Vincent",
+   "title": "Story Of The Rockers",
+   "year": "1977",
+   "cover": "covers/b0445930f209.jpg",
+   "release": "discogs:6218943",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Story Of The Rockers",
+     "len": 191.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Pickin' Poppies",
+     "len": 131.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Rockabilly",
+    "Rock & Roll"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock"
    ]
   },
   {
@@ -8220,6 +8485,45 @@
    "genres": [
     "Funk / Soul",
     "Pop"
+   ]
+  },
+  {
+   "id": "discogs:3494329",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:25:15Z",
+   "artist": "Ike & Tina Turner",
+   "title": "I Know / Bold Soul Sister",
+   "year": "1969",
+   "cover": "covers/610e31d157e1.jpg",
+   "release": "discogs:3494329",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "I Know",
+     "len": 150.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Bold Soul Sister",
+     "len": 155.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk",
+   "styles": [
+    "Soul",
+    "Funk"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/3b49cccf-268f-485b-bd65-ee1933b82e8a",
+   "genres": [
+    "Funk",
+    "Soul"
    ]
   },
   {
@@ -11711,6 +12015,41 @@
    "musicbrainz": "https://musicbrainz.org/release-group/61de0438-6c34-363f-904e-b4d6267c79b9",
    "genres": [
     "Rock"
+   ]
+  },
+  {
+   "id": "discogs:5443776",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:52:06Z",
+   "artist": "Lenny Welch",
+   "title": "Six Million Dollar Woman / I Thank You Love",
+   "year": "1977",
+   "cover": "covers/358769585cea.jpg",
+   "release": "discogs:5443776",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Six Million Dollar Woman",
+     "len": 210.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "I Thank You Love",
+     "len": 198.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": null,
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul"
    ]
   },
   {
@@ -16487,6 +16826,80 @@
    ]
   },
   {
+   "id": "discogs:1482846",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:24:49Z",
+   "artist": "Rick Nelson",
+   "title": "A Happy Guy / Don't Breathe A Word",
+   "year": "1964",
+   "cover": "covers/5f3aebf3d2c4.jpg",
+   "release": "discogs:1482846",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "A Happy Guy",
+     "len": 129.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Don't Breathe A Word",
+     "len": 120.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Pop Rock"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock"
+   ]
+  },
+  {
+   "id": "discogs:2136691",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:24:09Z",
+   "artist": "Rick Nelson",
+   "title": "There's Nothing I Can Say / Lonely Corner",
+   "year": "1964",
+   "cover": "covers/4983b07c663b.jpg",
+   "release": "discogs:2136691",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "There's Nothing I Can Say",
+     "len": 122.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Lonely Corner",
+     "len": 120.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Pop"
+   ]
+  },
+  {
    "id": "discogs:15108777",
    "kind": "7\"",
    "rpm": 45,
@@ -17096,6 +17509,46 @@
    "musicbrainz": "https://musicbrainz.org/release-group/ff016440-1dce-37a0-90ae-3fd74fd64225",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:13634961",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:50:56Z",
+   "artist": "Shirley & Squirrely",
+   "title": "A Squirrely Christmas / Deck The Halls",
+   "year": "1976",
+   "cover": "covers/6179f8b4c035.jpg",
+   "release": "discogs:13634961",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "A Squirrely Christmas",
+     "len": 161.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Deck The Halls",
+     "len": 125.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": [
+    "Country",
+    "Novelty",
+    "Holiday"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Pop",
+    "Folk, World, & Country"
    ]
   },
   {
@@ -21971,6 +22424,79 @@
    ]
   },
   {
+   "id": "discogs:1416947",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:50:15Z",
+   "artist": "The Everly Brothers",
+   "title": "Like Strangers / Brand New Heartache",
+   "year": "1960",
+   "cover": "covers/3d38b6bf1427.jpg",
+   "release": "discogs:1416947",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Like Strangers",
+     "len": 119.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Brand New Heartache",
+     "len": 133.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": [
+    "Vocal"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/4eec00fa-5c08-4b4d-8f3f-d6d34218cf8f",
+   "genres": [
+    "Pop"
+   ]
+  },
+  {
+   "id": "discogs:6266621",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:21:49Z",
+   "artist": "The Fidelitys",
+   "title": "The Things I Love",
+   "year": null,
+   "cover": "covers/91175445c128.jpg",
+   "release": "discogs:6266621",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "The Things I Love",
+     "len": 163.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Hold On To What You've Got",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": null,
+   "musicbrainz": null,
+   "genres": [
+    "Rock",
+    "Funk / Soul",
+    "Pop"
+   ]
+  },
+  {
    "id": "rg:a4355766-1e1e-4457-9ed8-dcf6d82caa7f",
    "kind": "7\"",
    "rpm": 45,
@@ -24193,6 +24719,48 @@
    "musicbrainz": "https://musicbrainz.org/release-group/3b2ee045-63ac-41cd-a857-5c407b4949c5",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:1486075",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T21:52:30Z",
+   "artist": "Thomas Wayne With The DeLons",
+   "title": "Tragedy",
+   "year": "2021",
+   "cover": "covers/502dadf0755e.jpg",
+   "release": "discogs:1486075",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Tragedy",
+     "len": 125.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Saturday Date",
+     "len": 95.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": [
+    "Doo Wop",
+    "Vocal",
+    "Ballad"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/fbbcf7c8-cb17-4bbd-a122-746eb6045b0f",
+   "genres": [
+    "Pop",
+    "Rock",
+    "Rock And Roll",
+    "Rockabilly"
    ]
   },
   {
