@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-29",
- "etag": "36493e4483fa",
- "count": 364,
+ "generated": "2026-12-30",
+ "etag": "5bd20106c6fd",
+ "count": 366,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -2261,6 +2261,47 @@
    "genres": [
     "Funk / Soul",
     "Pop"
+   ]
+  },
+  {
+   "id": "discogs:1924200",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T05:23:53Z",
+   "artist": "Bryan Adams",
+   "title": "(Everything I Do) I Do It For You",
+   "year": "2001",
+   "cover": "covers/f71cddb99cfa.jpg",
+   "release": "discogs:1924200",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "(Everything I Do) I Do It For You (Single Version)",
+     "len": 250.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "(Everything I Do) I Do It For You",
+     "len": 398.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Soundtrack",
+    "Pop Rock"
+   ],
+   "musicbrainz": "https://musicbrainz.org/release-group/1bcb9ec8-dc26-35b2-b98d-7f4f67215682",
+   "genres": [
+    "Rock",
+    "Ballad",
+    "Pop",
+    "Pop Rock"
    ]
   },
   {
@@ -16335,6 +16376,41 @@
    ]
   },
   {
+   "id": "discogs:15108777",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-30T05:23:17Z",
+   "artist": "Robert Arvon",
+   "title": "Hard Boiled Rose / Stay Close To Me",
+   "year": "1966",
+   "cover": "covers/52cdc0809022.jpg",
+   "release": "discogs:15108777",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Hard Boiled Rose",
+     "len": 166.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Stay Close To Me",
+     "len": 178.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": null,
+   "musicbrainz": null,
+   "genres": [
+    "Pop"
+   ]
+  },
+  {
    "id": "single:roberta kelly|trouble maker",
    "kind": "7\"",
    "rpm": 45,
@@ -21846,31 +21922,31 @@
      "n": "2",
      "title": "When the Swallows Come Back to Capistrano",
      "len": 178.3,
-     "heard": false
+     "heard": true
     },
     {
      "n": "3",
      "title": "Driftwood",
      "len": 188.5,
-     "heard": false
+     "heard": true
     },
     {
      "n": "4",
      "title": "It's a Sin to Tell a Lie",
      "len": 145.2,
-     "heard": false
+     "heard": true
     },
     {
      "n": "5",
      "title": "Ev'ry Night About This Time",
      "len": 197.8,
-     "heard": false
+     "heard": true
     },
     {
      "n": "6",
      "title": "When You Come to the End of the Day",
      "len": 184.4,
-     "heard": false
+     "heard": true
     },
     {
      "n": "7",
@@ -21921,8 +21997,8 @@
      "heard": false
     }
    ],
-   "last_played": null,
-   "plays": 0,
+   "last_played": "2026-12-28",
+   "plays": 1,
    "shelf": "Metal rack — newer records",
    "shelf_pos": 7.0,
    "genre": "Pop",
@@ -24430,13 +24506,13 @@
      "n": "B1",
      "title": "Color Me Once",
      "len": 250.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B2",
      "title": "Ghostrider",
      "len": 344.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B3",
@@ -24454,7 +24530,7 @@
      "n": "B5",
      "title": "Slip Slide Melting",
      "len": 345.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "C1",
