@@ -1,8 +1,8 @@
 {
  "version": 1,
- "generated": "2026-12-30",
- "etag": "ed4064481880",
- "count": 389,
+ "generated": "2026-12-31",
+ "etag": "12957857678e",
+ "count": 392,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -133,13 +133,13 @@
      "n": "A",
      "title": "Dancing Queen",
      "len": 230.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
      "title": "That's Me",
      "len": 195.0,
-     "heard": false
+     "heard": true
     }
    ],
    "last_played": null,
@@ -2391,7 +2391,7 @@
      "n": "A",
      "title": "(Everything I Do) I Do It For You (Single Version)",
      "len": 250.0,
-     "heard": false
+     "heard": true
     },
     {
      "n": "B",
@@ -9411,6 +9411,41 @@
    "musicbrainz": "https://musicbrainz.org/release-group/a0da3cf2-d87a-374d-aa9a-07630822cea3",
    "genres": [
     "Rock"
+   ]
+  },
+  {
+   "id": "discogs:15022933",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-31T02:22:48Z",
+   "artist": "Jerry Wallace",
+   "title": "In The Misty Moonlight / There She Goes",
+   "year": "1978",
+   "cover": "covers/7ea5a64c6dd2.jpg",
+   "release": "discogs:15022933",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "In The Misty Moonlight ",
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "There She Goes",
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Folk, World, & Country",
+   "styles": [
+    "Country"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Folk, World, & Country"
    ]
   },
   {
@@ -24387,6 +24422,44 @@
    ]
   },
   {
+   "id": "discogs:7502052",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-31T02:20:54Z",
+   "artist": "The Soul Surfers",
+   "title": "Cannon Ball / Home From Camp",
+   "year": "1963",
+   "cover": "covers/508e2b17e521.jpg",
+   "release": "discogs:7502052",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Cannon Ball",
+     "len": 110.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Home From Camp",
+     "len": 118.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Surf",
+    "Instrumental"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock"
+   ]
+  },
+  {
    "id": "rg:ab653f59-f7a2-3278-83e4-244530175b26",
    "kind": "LP",
    "rpm": 33,
@@ -24506,6 +24579,45 @@
    "musicbrainz": "https://musicbrainz.org/release-group/5dbfeca8-e231-405b-8a02-d913b0c8f2ea",
    "genres": [
     "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:3386779",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-31T02:23:07Z",
+   "artist": "The Tassels",
+   "title": "To A Soldier Boy / The Boy For Me",
+   "year": "1959",
+   "cover": "covers/602b9a02e037.jpg",
+   "release": "discogs:3386779",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "To A Soldier Boy",
+     "len": 144.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "The Boy For Me",
+     "len": 115.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Rock",
+   "styles": [
+    "Doo Wop",
+    "Ballad"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Rock",
+    "Pop"
    ]
   },
   {
