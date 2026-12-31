@@ -1,8 +1,8 @@
 {
  "version": 1,
  "generated": "2026-12-31",
- "etag": "12957857678e",
- "count": 392,
+ "etag": "f3e654b49148",
+ "count": 394,
  "albums": [
   {
    "id": "rg:9fec57ed-2bf4-3ac9-844b-6d0a67fd2910",
@@ -9019,6 +9019,43 @@
    "musicbrainz": "https://musicbrainz.org/release-group/9759904a-6c67-3979-9f96-3788963f7f37",
    "genres": [
     "Rock"
+   ]
+  },
+  {
+   "id": "rg:23625f27-5ad8-4206-a418-a69120e7e3bc",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-31T02:45:24Z",
+   "artist": "Jan & Arnie with Don Ralke’s Music",
+   "title": "Jennie Lee / Gotta Getta Date",
+   "year": "1958",
+   "cover": "covers/acde9c740d0e.jpg",
+   "release": "mb:3d2727f4-0a0d-4e16-a07a-86d27c875d07",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "Jennie Lee",
+     "len": 120.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "Gotta Getta Date",
+     "len": 150.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Pop",
+   "styles": null,
+   "musicbrainz": "https://musicbrainz.org/release-group/23625f27-5ad8-4206-a418-a69120e7e3bc",
+   "genres": [
+    "Pop",
+    "Rock",
+    "Rock And Roll"
    ]
   },
   {
@@ -22922,6 +22959,43 @@
      "n": "B",
      "title": "King Kong Pt. II",
      "len": 199.0,
+     "heard": false
+    }
+   ],
+   "last_played": null,
+   "plays": 0,
+   "shelf": null,
+   "shelf_pos": null,
+   "genre": "Funk / Soul",
+   "styles": [
+    "Funk"
+   ],
+   "musicbrainz": null,
+   "genres": [
+    "Funk / Soul"
+   ]
+  },
+  {
+   "id": "discogs:5291169",
+   "kind": "7\"",
+   "rpm": 45,
+   "added": "2026-12-31T02:44:46Z",
+   "artist": "The Jimmy Castor Bunch",
+   "title": "King Kong",
+   "year": "1975",
+   "cover": "covers/31cdce5a8036.jpg",
+   "release": "discogs:5291169",
+   "tracks": [
+    {
+     "n": "A",
+     "title": "King Kong Pt. I",
+     "len": 197.0,
+     "heard": false
+    },
+    {
+     "n": "B",
+     "title": "King Kong Pt. II",
+     "len": 165.0,
      "heard": false
     }
    ],
